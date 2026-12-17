@@ -279,6 +279,7 @@
    "once": true,
    "dialog": "intro_cut",
    "if": {
+    "flag": "prologue_done",
     "not_flag": "seen_intro"
    }
   }

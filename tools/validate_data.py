@@ -64,7 +64,7 @@ for fn in sorted(os.listdir(MAPS)):
                 err("%s: id 가 파일 이름과 다름" % fn)
             maps[m.get("id", fn[:-5])] = m
 
-flags_set = set()
+flags_set = {"prologue_done"}   # 엔진(world.gd 도입 전투)이 세운다
 flags_needed = []  # (where, flag)
 npc_ids = set()
 

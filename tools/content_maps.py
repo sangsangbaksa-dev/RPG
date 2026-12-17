@@ -174,7 +174,7 @@ def mulbit():
 
     m.start = (8, 18)
     m.triggers.append({"x": 6, "y": 17, "w": 5, "h": 3, "once": True, "dialog": "intro_cut",
-                       "if": {"not_flag": "seen_intro"}})
+                       "if": {"flag": "prologue_done", "not_flag": "seen_intro"}})
     m.exit(45, 16, "subway1", "got_lamp", "계단 아래가 새까맣다. 불빛 없이 내려갔다간 발목부터 젖는다.")
     m.exit(27, 0, "canal_road", "pump_down", "수로길 수문이 닫혀 있다. 지하철 배수 펌프가 돌아야 물이 빠진다.")
 

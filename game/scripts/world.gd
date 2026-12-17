@@ -24,6 +24,50 @@ var next_uid := 1
 var remote := false         # 온라인 손님이면 true
 var entry_pos := Vector2.ZERO
 var exit_lock := 0.0
+var _last_dt := 1.0 / 60.0
+
+# 도입 전투: 새 게임을 켜자마자 물빛동 데크에 쥐드론이 몰려온다. 조작은 싸우면서 익힌다.
+const PROLOGUE_WAVES := [
+	{"hint": "쥐드론이 데크로 올라온다! J로 렌치를 휘둘러라.", "foes": ["rat_drone", "rat_drone", "rat_drone"]},
+	{"hint": "더 온다. K로 펄스 권총, L로 옆으로 빠져라.", "foes": ["rat_drone", "rat_drone", "scrap_bot", "scrap_bot"]},
+	{"hint": "고철 로봇까지 끌고 왔다. 버텨!", "foes": ["scrap_bot", "rat_drone", "rat_drone", "scrap_bot", "rat_drone"]},
+]
+var prologue_wave := -1
+var prologue_wait := 0.0
+
+func start_prologue() -> void:
+	prologue_wave = 0
+	prologue_wait = 0.6
+
+func _tick_prologue(delta: float) -> void:
+	if prologue_wave < 0 or not enemies.is_empty():
+		return
+	prologue_wait -= delta
+	if prologue_wait > 0:
+		return
+	if prologue_wave >= PROLOGUE_WAVES.size():
+		prologue_wave = -1
+		G.set_flag("prologue_done")
+		heal_all()
+		if ui: ui.prologue_done()
+		return
+	var w: Dictionary = PROLOGUE_WAVES[prologue_wave]
+	if ui: ui.flash(str(w["hint"]))
+	var center: Vector2 = players[0].position
+	var n: int = w["foes"].size()
+	for i in n:
+		var ang := TAU * float(i) / n + randf() * 0.4
+		var pos := center
+		for r in [70.0, 56.0, 44.0, 32.0]:
+			var cand: Vector2 = center + Vector2(cos(ang), sin(ang)) * r
+			if not solid_px(cand) and not solid_px(cand + Vector2(0, -6)):
+				pos = cand
+				break
+		var e := spawn_enemy(str(w["foes"][i]), pos, 1.0 if players.size() == 1 else 1.5, next_uid)
+		next_uid += 1
+		e.aggro = true
+	prologue_wave += 1
+	prologue_wait = 1.2
 var snap_t := 0.0
 var tiles_tex: Texture2D
 var fx_tex: Texture2D
@@ -172,6 +216,7 @@ func _draw() -> void:
 
 # ---------- 매 프레임 ----------
 func _physics_process(delta: float) -> void:
+	_last_dt = delta
 	if map.is_empty():
 		return
 	var busy: bool = ui != null and ui.busy()
@@ -191,6 +236,7 @@ func _physics_process(delta: float) -> void:
 		_sim_enemies(delta)
 		_sim_bullets(delta)
 		_check_exits_and_triggers()
+		_tick_prologue(delta)
 	for p in players:
 		p.update_anim(delta)
 	for e in enemies:
@@ -555,7 +601,7 @@ func _interact(p) -> void:
 			return
 
 func _check_exits_and_triggers() -> void:
-	exit_lock -= get_physics_process_delta_time()
+	exit_lock -= _last_dt
 	for p in players:
 		if p.is_down():
 			continue

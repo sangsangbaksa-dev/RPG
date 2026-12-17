@@ -24,6 +24,9 @@ func _ready() -> void:
 	if args.has("--net-host") or args.has("--net-join"):
 		_net_test(args.has("--net-host"))
 		return
+	if args.has("--prologue-test"):
+		_prologue_test()
+		return
 	if args.has("--autoplay"):
 		_autoplay()
 		return
@@ -128,8 +131,10 @@ func _make_world(remote: bool) -> void:
 func _start(n: int) -> void:
 	G.new_game(n)
 	_make_world(false)
+	G.gun = "pulse_pistol"   # 첫 전투부터 쏘는 맛이 있어야 한다
 	world.load_map(G.map_id, G.map_pos)
-	ui._open_dialog(_intro(), "", [], [])
+	ui.flash("2100년 서울 물빛동. 기상탑 불이 꺼진 밤.")
+	world.start_prologue()
 
 func _intro() -> Array:
 	var out := []
@@ -404,3 +409,33 @@ func _auto_bfs(a: Vector2i, b: Vector2i) -> Array:
 		path.push_front(c2)
 		c2 = prev[c2]
 	return path
+
+# 도입 전투 점검: 새 게임을 켜고 봇이 세 파도를 다 치우는지 본다.
+func _prologue_test() -> void:
+	_start(1)
+	world.bot = true
+	var p = world.players[0]
+	var t := 0.0
+	var dt := 1.0 / 60.0
+	var lowest := 1.0
+	var seen := 0
+	while t < 90.0 and not G.flags.has("prologue_done"):
+		seen = max(seen, world.enemies.size())
+		var mv := Vector2.ZERO
+		var near = null
+		for e in world.enemies:
+			if near == null or e.position.distance_to(p.position) < near.position.distance_to(p.position):
+				near = e
+		if near != null:
+			var to: Vector2 = near.position - p.position
+			p.facing = to.normalized()
+			mv = to.normalized() if to.length() > 16 + near.radius() else Vector2.ZERO
+			p.input["attack"] = to.length() < 22 + near.radius()
+			p.input["shoot"] = to.length() > 30 and p.energy > 6
+		p.input["move"] = mv
+		world._physics_process(dt)
+		lowest = min(lowest, float(p.hp) / G.max_hp())
+		t += dt
+	for e in world.enemies: print("left ", e.kind, " hp", e.hp, " pos", e.position, " p", p.position)
+	print("PROLOGUE done=%s t=%.0fs wave=%d max_on_screen=%d lowest=%d%% lv=%d dialog=%s" % [G.flags.has("prologue_done"), t, world.prologue_wave, seen, int(lowest * 100), G.level, ui.dlg.visible])
+	get_tree().quit()

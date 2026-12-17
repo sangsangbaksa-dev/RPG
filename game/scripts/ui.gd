@@ -103,6 +103,13 @@ func _label(f: Font, size: int, pos: Vector2) -> Label:
 	l.position = pos
 	return l
 
+var intro_lines := []
+
+# 도입 전투가 끝나면 그제야 이야기를 짧게 들려준다.
+func prologue_done() -> void:
+	if not G.flags.get("seen_intro", false):
+		run_dialog("intro_cut", "")
+
 func busy() -> bool:
 	return dlg.visible or menu_panel.visible or _fading or _ending
 
