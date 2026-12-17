@@ -34,3 +34,12 @@ h2{margin:0 0 28px;font-size:30px;color:#fff}
 .small{font-size:13px;color:#8d8ab8}
 footer{padding:60px 5vw;text-align:center;border-top:1px solid #2c2450}footer p{color:#8d8ab8;font-size:13px;margin-top:20px}
 @media (max-width:600px){nav a:not(.cta-sm){display:none}.copy{padding:26px 20px}}
+.ship{position:absolute;left:58%;top:8%;width:180px;height:26px;background:#1b1730;clip-path:polygon(0 50%,22% 0,78% 0,100% 50%,70% 100%,30% 100%);box-shadow:0 0 0 1px #ff2a3d;animation:hover 6s ease-in-out infinite}
+.ship::after{content:"";position:absolute;left:50%;top:60%;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:#ff2a3d;box-shadow:0 0 18px 6px #ff2a3d}
+.beam{position:absolute;top:0;bottom:0;width:6px;background:linear-gradient(transparent,#ff4fd8 30%,rgba(255,79,216,.2));opacity:0;animation:beam 4s infinite}
+.b1{left:22%}.b2{left:47%;animation-delay:1.3s}.b3{left:76%;animation-delay:2.6s}
+@keyframes beam{0%,70%,100%{opacity:0}75%{opacity:.9}}
+@keyframes hover{50%{transform:translateY(8px)}}
+.missions{max-width:640px;margin:0 auto;padding-left:1.4em;line-height:1.9}
+.missions b{color:#ffd25e;margin-right:.5em}
+@media (prefers-reduced-motion:reduce){.ship,.beam{animation:none}}

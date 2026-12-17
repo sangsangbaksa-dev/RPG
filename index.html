@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>네온 구역 47 · 브라우저 3D 슈팅</title>
-<meta name="description" content="2147년 하늘섬 광장에서 반란 보안망을 막는 1인칭 웨이브 슈팅. 설치 없이 브라우저에서, 학교 컴퓨터에서도 돌아갑니다.">
+<meta name="description" content="궤도에서 내려온 로봇 군단에 맞서는 다섯 임무짜리 1인칭 스토리 슈팅. 설치 없이 브라우저에서, 학교 컴퓨터에서도 돌아갑니다.">
 <link rel="icon" href="favicon.svg">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
   <a class="logo" href="./">N47</a>
-  <nav><a href="#how">하는 법</a><a href="#spec">사양</a><a class="cta-sm" href="play/">플레이</a></nav>
+  <nav><a href="#story">이야기</a><a href="#how">하는 법</a><a href="#spec">사양</a><a class="cta-sm" href="play/">플레이</a></nav>
 </header>
 
 <section class="hero">
@@ -19,22 +19,35 @@
     <i style="--h:62%;--w:9%"></i><i style="--h:80%;--w:7%"></i><i style="--h:48%;--w:11%"></i><i style="--h:92%;--w:6%"></i>
     <i style="--h:56%;--w:10%"></i><i style="--h:74%;--w:8%"></i><i style="--h:40%;--w:12%"></i><i style="--h:86%;--w:7%"></i>
     <i style="--h:60%;--w:9%"></i><i style="--h:70%;--w:8%"></i>
+    <b class="ship"></b><b class="beam b1"></b><b class="beam b2"></b><b class="beam b3"></b>
     <b class="car c1"></b><b class="car c2"></b><b class="car c3"></b>
   </div>
   <div class="copy">
-    <p class="kicker">2147 · 상층 도시 하늘섬</p>
+    <p class="kicker">2147 · 상층 도시 하늘섬 · 침공 첫날</p>
     <h1>네온 구역 47</h1>
-    <p class="lead">새벽 세 시, 광장 보안망이 시민을 적으로 찍었다. 드론, 돌격 로봇, 중장갑 메크가 사방에서 몰려온다. 엄폐물 사이를 뛰며 몇 웨이브까지 버틸 수 있을까.</p>
+    <p class="lead">새벽 세 시 십이 분, 궤도에 붉은 균열이 열리고 빛기둥을 타고 로봇이 쏟아졌다. 몸통에 찍힌 건 이십 년 전 이 도시의 일련번호. 경비대 막내 한서리가 되어 다섯 번의 밤을 버텨라.</p>
     <a class="cta" href="play/">브라우저에서 바로 하기</a>
     <p class="note">설치 없음 · 로그인 없음 · 크롬/엣지</p>
   </div>
 </section>
 
+<section id="story" class="band">
+  <h2>다섯 개의 임무, 하나의 신호</h2>
+  <ol class="missions">
+    <li><b>강하</b> 시민이 지하로 대피할 때까지 광장을 지킨다.</li>
+    <li><b>끊긴 신호</b> 관제탑을 되찾는다. 돌격 소총 지급.</li>
+    <li><b>균열 아래</b> 첫 모선 아르고스가 내려온다. 레일건 지급.</li>
+    <li><b>회수의 밤</b> 도 대장이 쓰러지고, 앞줄은 이제 서리 몫.</li>
+    <li><b>마지막 신호</b> 침공 군단의 목소리 녹스와 마주한다.</li>
+  </ol>
+  <p class="small">임무 사이마다 대화 장면이 이어지고, 진행은 브라우저에 저장된다. 엔딩을 보면 끝없이 밀려오는 무한 방어가 열린다.</p>
+</section>
+
 <section id="how" class="band">
-  <h2>들어가자마자 싸운다</h2>
+  <h2>적과 무기</h2>
   <div class="cards">
-    <article><h3>웨이브 생존</h3><p>시작 버튼을 누르면 바로 첫 웨이브. 다섯 웨이브마다 경비 함선 아르고스가 내려온다.</p></article>
-    <article><h3>무기 셋</h3><p>무한 탄 펄스 권총으로 시작해 3웨이브에 돌격 소총, 6웨이브에 적을 꿰뚫는 레일건을 얻는다.</p></article>
+    <article><h3>침공 기체 넷</h3><p>좌표를 찍는 침공 드론, 달려드는 강습 안드로이드, 다리 넷의 강철 워커, 그리고 붉은 눈의 모선 아르고스.</p></article>
+    <article><h3>무기 셋</h3><p>무한 탄 펄스 권총, 연사 돌격 소총, 줄지은 적을 꿰뚫는 레일건. 셋 다 생김새와 반동이 다르다.</p></article>
     <article><h3>연속 처치</h3><p>2.5초 안에 다음 적을 잡으면 점수가 불어난다. 머리를 맞히면 피해 1.5배.</p></article>
     <article><h3>줍고 버티기</h3><p>쓰러진 적이 수리 키트, 탄창, 방어막을 떨군다. 최고 점수는 브라우저에 남는다.</p></article>
   </div>
@@ -48,9 +61,10 @@
 <section id="spec" class="band alt">
   <h2>학교 컴퓨터를 기준으로 만들었다</h2>
   <ul class="spec">
-    <li><b>내려받는 양 약 150KB</b> (압축 기준). 그림 파일도 소리 파일도 없다. 창문 무늬와 효과음은 실행할 때 코드로 그린다.</li>
-    <li><b>그림자, 실시간 조명 없음.</b> 빌딩 수십 채를 그리기 호출 한 번에 몰아 그린다.</li>
-    <li><b>자동 화질.</b> 프레임이 밀리면 렌더 해상도를 스스로 낮춘다. 시작 화면에서 낮음으로 고정할 수도 있다.</li>
+    <li><b>내려받는 양 약 170KB</b> (압축 기준). 그림 파일도 소리 파일도 없다. 창문 무늬와 효과음은 실행할 때 코드로 그린다.</li>
+    <li><b>그림자, 실시간 조명 없음.</b> 빌딩과 간판 수십 개를 한 번에 몰아 그리고, 적 한 종류는 부품을 한 덩어리로 합쳤다. 한 화면 그리기 횟수는 50 안팎.</li>
+    <li><b>화질 네 단계.</b> 낮음은 해상도 60%에 발광 효과 끔, 보통은 80%, 높음은 블룸까지. 자동은 프레임을 재며 해상도를 스스로 올리고 내린다.</li>
+    <li><b>빛나는 건 거의 공짜로.</b> 간판, 바닥 조명, 총알, 모선의 등은 더하기 합성 스프라이트라 후처리 없이도 번진다.</li>
     <li><b>내장 그래픽에서도.</b> 인텔 UHD 같은 내장 GPU를 염두에 두고 적 수를 20 안쪽으로 묶었다.</li>
   </ul>
   <p class="small">3D가 안 뜨면 브라우저 설정에서 "가능한 경우 그래픽 가속 사용"을 켜 주세요.</p>

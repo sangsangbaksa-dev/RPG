@@ -28,7 +28,7 @@ console.log(JSON.stringify({ afterKillAll_wave: g.wave, state: g.state, score: g
 // 조준 봇: 가장 가까운 적을 보고 쏘며 옆으로 걷는다. 웨이브가 어디까지 버티는지 본다.
 const keys = {};
 for (const run of [1, 2, 3]) {
-  g.newGame(); t = 0;
+  g.newGame(); const t0 = t;
   let strafe = 1;
   for (let i = 0; i < 60 * 600 && g.state === 'play'; i++) {
     const p = g.player.pos;
@@ -47,5 +47,17 @@ for (const run of [1, 2, 3]) {
     for (let k = 2; k >= 0; k--) if (g.player.owned[k] && (g.player.ammo[k] > 0 || g.player.reserve[k] > 0 || k === 0)) { g.player.weapon = k; break; }
     frame();
   }
-  console.log(JSON.stringify({ bot: run, reachedWave: g.wave, seconds: Math.round(t / 1000), state: g.state, score: g.score }));
+  console.log(JSON.stringify({ bot: run, reachedWave: g.wave, seconds: Math.round((t - t0) / 1000), state: g.state, score: g.score }));
 }
+// 스토리 모드: 컷신을 넘기고 적을 지우며 다섯 임무가 끝까지 이어지는지
+g.startStory(0);
+let cuts = 0;
+for (let i = 0; i < 60 * 400 && g.state !== 'end'; i++) {
+  if (g.state === 'cut') { g.endCut(); cuts++; }
+  else if (g.state === 'play') { g.player.hp = 100; if (i % 20 === 0) g.killAll(); }
+  frame();
+}
+console.log(JSON.stringify({ story: g.state, mission: g.mission + 1, cutscenes: cuts, score: g.score }));
+// 대략의 그리기 횟수: 보이는 메시·스프라이트 개수(인스턴스 묶음은 하나로)
+let calls = 0; g.scene.traverseVisible((o) => { if (o.isMesh || o.isSprite || o.isPoints) calls++; });
+console.log(JSON.stringify({ drawCallsApprox: calls }));
