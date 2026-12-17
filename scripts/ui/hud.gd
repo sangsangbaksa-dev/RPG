@@ -319,7 +319,10 @@ func show_ending() -> void:
 	l.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	l.add_theme_font_size_override("font_size", 10)
 	var t := int(GameState.s.playtime)
-	l.text = "AFTERGLOW 2100\n\n비가 그쳤다. 도시는 처음으로 자기 기억을 가졌다.\n\n플레이 시간 %d:%02d  ·  Lv.%d\n\n고마워, 운반자.\n\n[ESC] 메뉴로" % [t / 3600, (t / 60) % 60, GameState.s.level]
+	var epilogue := "비가 그쳤다. 기억은 주인에게 돌아갔고, 도시는 한동안 시끄러웠다."
+	if GameState.flag("end_erase"):
+		epilogue = "클라우드는 꺼졌다. 아무도 팔 기억이 없는 도시에서, 사람들은 다시 기억하기 시작했다."
+	l.text = "AFTERGLOW 2100\n\n" + epilogue + "\n\n플레이 시간 %d:%02d  ·  Lv.%d\n\n고마워, 운반자.\n\n[ESC] 메뉴로" % [t / 3600, (t / 60) % 60, GameState.s.level]
 	c.add_child(l)
 	open_panel(c)
 	create_tween().tween_property(c, "color:a", 0.92, 2.0)
