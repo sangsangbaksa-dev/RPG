@@ -275,6 +275,8 @@ const AUTO_ROUTE := [
 
 func _autoplay() -> void:
 	G.new_game(1)
+	G.gun = "pulse_pistol"
+	G.add_xp(30)   # 도입 전투 몫
 	_make_world(false)
 	world.bot = true
 	var bonus := float(OS.get_environment("AUTO_QUEST_CREDITS")) if OS.get_environment("AUTO_QUEST_CREDITS") != "" else 0.0

@@ -476,14 +476,14 @@ ENEMIES = dict([
     E("rat_drone", "쥐드론", 12, 3, 0, 55, 5, 2, "melee", drops=[["scrap", 0.3]]),
     E("scrap_bot", "고철 일꾼", 22, 4, 1, 35, 8, 4, "melee", drops=[["scrap", 0.5], ["fuse", 0.1]]),
     E("mud_crab", "진흙게", 25, 5, 1, 30, 9, 3, "charger", cd=1.6, drops=[["ration", 0.25]]),
-    E("boss_pump_king", "배수 펌프 관리기", 220, 10, 2, 30, 90, 60, "boss", rng=110, cd=1.4,
+    E("boss_pump_king", "배수 펌프 관리기", 160, 8, 2, 30, 90, 60, "boss", rng=110, cd=1.4,
       drops=[["medkit", 1.0]], flag="pump_down", size=32, boss=True),
     # 2장 (5~8)
     E("raider", "수로 약탈꾼", 38, 7, 1, 45, 13, 8, "melee", drops=[["ration", 0.3], ["scrap", 0.3]]),
     E("bio_slime", "생체 슬라임", 32, 6, 0, 25, 11, 4, "melee", drops=[["seed", 0.3]]),
     E("vine_beast", "덩굴짐승", 55, 9, 2, 35, 17, 6, "charger", cd=1.8, drops=[["seed", 0.15]]),
     E("spore_bat", "포자 박쥐", 28, 7, 0, 60, 13, 5, "ranged", rng=100, cd=1.6),
-    E("boss_mother_vine", "어머니 덩굴", 420, 15, 3, 20, 200, 120, "boss", rng=120, cd=1.3,
+    E("boss_mother_vine", "어머니 덩굴", 300, 12, 3, 20, 200, 120, "boss", rng=120, cd=1.3,
       drops=[["stim", 1.0]], flag="vine_down", size=32, boss=True),
     # 3장 (8~11)
     E("sand_worm", "모래벌레", 75, 12, 3, 50, 23, 8, "charger", cd=2.0, drops=[["scrap", 0.4]]),
@@ -492,14 +492,14 @@ ENEMIES = dict([
       drops=[["battery", 0.3]]),
     E("raider_chief", "약탈자 두목", 180, 14, 5, 40, 70, 60, "charger", cd=1.6, sprite="raider_gunner",
       drops=[["stim", 1.0]]),
-    E("boss_sand_titan", "모래 거인", 720, 20, 5, 30, 340, 200, "boss", rng=120, cd=1.5,
+    E("boss_sand_titan", "모래 거인", 520, 16, 5, 30, 340, 200, "boss", rng=120, cd=1.5,
       drops=[["stim", 1.0]], flag="titan_down", size=32, boss=True),
     # 4장 (11~14)
     E("cryo_ghoul", "얼음 귀신", 100, 15, 5, 35, 32, 10, "melee", drops=[["crystal", 0.35]]),
     E("frost_drone", "서리 드론", 85, 15, 4, 50, 32, 10, "ranged", rng=110, cd=1.4,
       drops=[["battery", 0.3], ["data_shard", 0.1]]),
     E("sentry_turret", "고정 포대", 95, 14, 6, 0, 28, 8, "turret", rng=130, cd=1.1, drops=[["scrap", 0.5]]),
-    E("boss_frost_warden", "냉각 관리자", 1150, 24, 7, 35, 480, 260, "boss", rng=130, cd=1.3,
+    E("boss_frost_warden", "냉각 관리자", 850, 19, 7, 35, 480, 260, "boss", rng=130, cd=1.3,
       drops=[["stim", 1.0]], flag="warden_down", size=32, boss=True),
     # 5~6장 (14~19)
     E("security_mech", "탑 경비 기계", 140, 19, 7, 40, 44, 15, "melee", drops=[["chip", 0.35], ["scrap", 0.4]]),
@@ -507,7 +507,7 @@ ENEMIES = dict([
       drops=[["battery", 0.35]]),
     E("elite_mech", "개조 경비 기계", 200, 23, 9, 45, 75, 40, "charger", cd=1.5, sprite="security_mech",
       drops=[["chip", 0.7], ["big_battery", 0.4]]),
-    E("boss_storm_core", "폭풍 핵", 1800, 32, 9, 25, 0, 0, "boss", rng=140, cd=1.1,
+    E("boss_storm_core", "폭풍 핵", 1300, 25, 9, 25, 0, 0, "boss", rng=140, cd=1.1,
       flag="core_down", size=32, boss=True),
 ])
 
