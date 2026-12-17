@@ -1,0 +1,40 @@
+name: 기억 — 옥상과 시장
+floor: "
+
+[markers]
+A spawn
+C spawn
+B exit ch6_station C
+1 trigger ch6_mem_enter
+2 trigger ch6_mem_roof
+3 trigger ch6_mem_market
+4 terminal yuna_lock 4 flag=ch6_lock req=quest:ch6_mother
+5 exit ch6_heart A
+6 trigger ch6_mem_room
+7 checkpoint
+8 sign sign_ch6_wall
+9 sign sign_ch6_laundry
+D door flag=ch6_lock hint=ch6_lock_door
+Y trigger ch6_mem_bye req=ch6_lock
+
+[grid]
+############################################
+#L""""""H""H""L#sssssssssssssss#"""""""""""#
+#""~~~"""""""""#sssssssssssscss#"""""5"""""#
+#""~~~"""""""""#sssssssssssssss#"""""""C"""#
+#""""""""2"""""#sspbsspbsspbsss#"""""""""""#
+#""""""""""""""#scssssssscsssss#"""""Y"""""#
+#""""""""""""""#sssssssssssssss#WWWWWDWWWWW#
+#""""""""""""""#sssssssssssssss#___________#
+#""""""""""""""#ssssdssssssssss#_c______4__#
+#""""""""""""""ssssssssssssssss____________#
+#B"A""1""""""""sssssss3ssssssss__6_________#
+#""""""""""""""ssssssssssssssss____________#
+#""""""""""""""#sssssssssssdsss#___________#
+#""""""""""""""#sssssssssssssss#___________#
+#"""""""9""""""#ssssscssssssscs#___________#
+#""""""""""""""#ssbpssbpssbpsss#___7_______#
+#"H""""""""""""#ssssssssassssss#________cc_#
+#"""""""""8""""#sssssssssssssss#___________#
+#L"""""""""""""#sssssssssssssss#L_________L#
+############################################

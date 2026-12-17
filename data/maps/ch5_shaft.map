@@ -1,0 +1,47 @@
+name: 궤도 승강기 — 수직 통로
+floor: ,
+
+[markers]
+A spawn
+C spawn
+B exit ch5_base C
+1 checkpoint
+3 checkpoint
+2 terminal brake 7 flag=ch5_brake req=quest:ch5_ascend
+4 chest energy_cell 1
+5 trigger ch5_top
+6 exit ch5_platform A
+7 chest medkit 2
+8 trigger ch5_shaft_ambush
+9 chest emp_grenade 2
+D door flag=ch5_brake hint=ch5_brake_door
+
+[grid]
+MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+M   |,,,,,,,u,,,,,,,,,,,,,,,,,cc,,,,,,,|   M
+M   |,,,,,,,,,,,,,,,m,,,,,,,,,,,,,,,,,,,   M
+M   ,7,,,,,,,,,,,,,,,,,,,,,,a,,,d,,,,C,6   M
+M   ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,   M
+M       +                                  M
+M       +                                  M
+M       5                                  M
+M       D                                  M
+M       +                                  M
+M       +                                  M
+M       +         ,,,,,,,,u,,,,,,,,,,,4,   M
+M       ++++++++++,,2,,,,,,,m,,,,,d,,,,,   M
+M                 ,,,,,,3,,,,,,,,a,,,,,,   M
+M                 |,,,c,,,,,,,,,,,,,,,,u   M
+M                                   +      M
+M ,u,,,                             +      M
+M ,,,,,+++++++++++++d++++++++++++++++      M
+M 9,,,,                             +      M
+M                                   8      M
+M                                   +      M
+M                                   +      M
+M   MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM+MMM   M
+M   ,EEEEE,,,,,,,,,,,,,,,,,,,,,,,,,,,,u,   M
+M   BEAEEE,,,,,,,,,,,,,,,,,,,,m,,,,,,,,,   M
+M   ,EEEEE,1,,,,,,,,a,,,,,,,,,,,,,,,,,,,   M
+M   ,EEEEE,,cc,,,,,,,,,,,,,,,,,,,,,,,,,,   M
+MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM

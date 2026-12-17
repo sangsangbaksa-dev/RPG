@@ -1,0 +1,25 @@
+{
+  "ch4_dive": {"title": "서버의 바다", "main": true, "steps": [
+    {"type": "reach", "target": "ch4_dock", "text": "침수된 데이터센터 하역장으로"},
+    {"type": "talk", "target": "seoha", "text": "서하와 작전 확인"},
+    {"type": "hack", "target": "drain_dock", "text": "동쪽 펌프실의 배수 단말기 해킹"}
+  ], "reward": {"credits": 60, "xp": 60}, "next": "ch4_yuna"},
+  "ch4_yuna": {"title": "유나가 잠든 곳", "main": true, "steps": [
+    {"type": "reach", "target": "ch4_racks", "text": "격벽을 지나 랙 홀로"},
+    {"type": "hack", "target": "index", "text": "유리 부스의 색인 단말기 해킹"},
+    {"type": "collect", "target": "data_shard", "count": 3, "text": "유나의 기억 조각 세 개 회수"},
+    {"type": "talk", "target": "yoon", "text": "기다리고 있던 윤 경위와 이야기하기"}
+  ], "reward": {"credits": 100, "xp": 90}, "next": "ch4_hydra"},
+  "ch4_hydra": {"title": "냉각 코어", "main": true, "steps": [
+    {"type": "reach", "target": "ch4_core", "text": "동쪽 끝 냉각 코어로"},
+    {"type": "kill", "target": "hydra", "text": "히드라 쓰러뜨리기"}
+  ], "reward": {"credits": 120, "xp": 120, "flag": "ch4_done"}, "next": "ch5_climb"},
+  "ch4_rats": {"title": "밀항자의 쥐잡이", "steps": [
+    {"type": "kill", "target": "rat", "count": 10, "text": "하역장과 랙 홀의 변이 쥐 처치"},
+    {"type": "talk", "target": "kkangtong", "text": "깡통에게 알려주기"}
+  ], "reward": {"credits": 60, "xp": 40, "items": {"emp_grenade": 2}}},
+  "ch4_sutra": {"title": "랙 속의 법당", "steps": [
+    {"type": "hack", "target": "sutra", "text": "동쪽 구역 구석의 독경 서버 전원 살리기"},
+    {"type": "talk", "target": "monk", "text": "무명 스님에게 돌아가기"}
+  ], "reward": {"credits": 120, "xp": 50, "items": {"implant_chip": 1}}}
+}

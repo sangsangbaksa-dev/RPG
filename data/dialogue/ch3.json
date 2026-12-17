@@ -1,0 +1,145 @@
+{
+  "ch3_lobby_enter": [
+    {"who": "sys", "text": "대리석 바닥. 물 한 방울 없다. 같은 도시라는 게 안 믿긴다."},
+    {"who": "sys", "text": "안내 방송: 해민 아콜로지에 오신 것을 환영합니다. 오늘도 잊고 싶은 일이 있으신가요?"},
+    {"who": "raon", "text": "있지. 여기 온 거."},
+    {"who": "radio", "text": "서하야. 북쪽 보안 게이트 단말기를 따면 엘리베이터까지 길이 열려. 위층 기록실에서 원본 위치 찾아."}
+  ],
+  "sign_lobby": [{"who": "sys", "text": "홀로그램 광고: '해민 클라우드 — 당신 대신 기억합니다. 무이자 할부 가능.'"}],
+  "gate_locked": [{"who": "sys", "text": "보안 게이트. 직원 인증이 필요하다. 옆에 단말기가 있다."}],
+  "ch3_security_beat": [
+    {"who": "sys", "text": "경보는 울리지 않는다. 대신 포탑들이 조용히 고개를 돌린다."},
+    {"who": "raon", "text": "차라리 울리지."}
+  ],
+
+  "monk_ch3": {"variants": [
+    {"req": "quest:ch3_pilgrims:done", "id": "monk_ch3_done"},
+    {"req": "quest:ch3_pilgrims", "id": "monk_ch3_wait"},
+    {"req": "", "id": "monk_ch3_first"}
+  ]},
+  "monk_ch3_first": [
+    {"who": "monk", "text": "또 만났군. 순례일세. 신도들이 위층 업로드실로 올라가는 날이야."},
+    {"who": "monk", "text": "그런데 내려오는 사람이 없어. 업로드가 원래 이렇게 오래 걸리나?"},
+    {"who": "raon", "text": "스님도 알잖아요."},
+    {"who": "monk", "text": "…알고 싶지 않은 걸 아는 것도 수행이지. 안드로이드들이 사람들을 데려가네. 몇 대만 멈춰주게.", "choices": [
+      {"text": "멈출게요.", "do": ["quest:ch3_pilgrims"]},
+      {"text": "구름이 지켜주겠죠.", "do": ["end"]}
+    ]}
+  ],
+  "monk_ch3_wait": [{"who": "monk", "text": "여섯 대쯤 멈추면 줄이 끊길 걸세. 내 계산은 늘 대충이지만."}],
+  "monk_ch3_done": [
+    {"who": "monk", "text": "줄이 흩어졌네. 다들 집에 갔어. 잊고 싶던 걸 그대로 안고."},
+    {"who": "monk", "text": "그 산탄총은 어느 순례자가 두고 간 걸세. 나보다는 자네 손에 어울려."},
+    {"who": "monk", "text": "링은 아직 못 벗겠네. 습관이란 게 무서워."}
+  ],
+
+  "ch3_offices_enter": [
+    {"who": "sys", "text": "카펫이 발소리를 먹는다. 복도 끝까지 같은 화분, 같은 그림."},
+    {"who": "raon", "text": "복도에 누가 서 있다. 보안국 제복."}
+  ],
+  "door_badge": [{"who": "sys", "text": "기록실 동쪽 보안문. 경위급 이상 권한 필요."}],
+  "labs_locked": [{"who": "raon", "text": "연구층 엘리베이터. 어느 칸으로 가야 할지도 모른다. 기록실부터."}],
+
+  "yoon_ch3": {"variants": [
+    {"req": "ch3_yoon_met", "id": "yoon_ch3_again"},
+    {"req": "ch2_yoon_saved", "id": "yoon_ch3_saved"},
+    {"req": "ch2_yoon_robbed", "id": "yoon_ch3_robbed"},
+    {"req": "", "id": "yoon_ch3_neutral"}
+  ]},
+  "yoon_ch3_saved": [
+    {"who": "yoon", "text": "살아 있었네. 나도."},
+    {"who": "yoon", "text": "로비 게이트 뚫린 거, 다 봤다. 보고서는 아직 안 썼고."},
+    {"who": "raon", "text": "도와줄 거예요?"},
+    {"who": "yoon", "text": "기록실 동쪽 보안문 열어뒀다. 곧장 들어가. 카메라는 사 분 뒤에 돌아온다.", "do": ["flag:ch3_yoon_pass", "flag:ch3_yoon_met", "give:medkit:1"]},
+    {"who": "yoon", "text": "빚은 이걸로 끝이다. …연구층엔 가지 마. 갈 거지만."}
+  ],
+  "yoon_ch3_robbed": [
+    {"who": "yoon", "text": "얼굴 기억한다고 했지."},
+    {"who": "yoon", "text": "지갑은?", "choices": [
+      {"text": "돌려준다.", "do": ["credits:-60", "flag:ch3_yoon_pass", "flag:ch3_yoon_met"], "goto": "yoon_ch3_repaid"},
+      {"text": "다 썼어요.", "do": ["flag:ch3_yoon_met"], "goto": "yoon_ch3_spent"}
+    ]}
+  ],
+  "yoon_ch3_repaid": [
+    {"who": "yoon", "text": "…하층도시 애들은 이상해."},
+    {"who": "yoon", "text": "기록실 동쪽 문 열어둔다. 이번 한 번이다."}
+  ],
+  "yoon_ch3_spent": [
+    {"who": "yoon", "text": "그럴 줄 알았다."},
+    {"who": "yoon", "text": "서쪽 정비 통로로 가. 꼭대기 따라가면 기록실 뒷문이다. 포탑이 너 아주 좋아할 거다."}
+  ],
+  "yoon_ch3_neutral": [
+    {"who": "yoon", "text": "터널에서 날 못 본 척한 사람이네. 그럼 나도 똑같이 하지.", "req": "ch2_yoon_left"},
+    {"who": "yoon", "text": "외부인이네. 난 아무것도 못 봤다.", "req": "!ch2_yoon_left"},
+    {"who": "yoon", "text": "동쪽 보안문은 내 권한이라 못 열어준다. 서쪽 정비 통로는… 거긴 아무도 안 지키지. 포탑 빼고.", "do": ["flag:ch3_yoon_met"]}
+  ],
+  "yoon_ch3_again": [
+    {"who": "yoon", "text": "동쪽 문. 카메라 돌아온다.", "req": "ch3_yoon_pass,!ch3_records"},
+    {"who": "yoon", "text": "서쪽 정비 통로. 두 번 말 안 한다.", "req": "!ch3_yoon_pass,!ch3_records"},
+    {"who": "yoon", "text": "찾던 건 찾았나 보네. 얼굴이 그래.", "req": "ch3_records"}
+  ],
+
+  "ch3_records_beat": [
+    {"who": "sys", "text": "조회 결과: HAEMIN-ACQ-2091-0417. 담보 회수. 원본 보관: 연구층 B-7 저장고."},
+    {"who": "sys", "text": "기증자 성명: [비공개]. 기증자 나이: 9세. 보호자 서명: 확인됨."},
+    {"who": "raon", "text": "열 살이 뭘 기증해."},
+    {"who": "radio", "text": "서하야. 연구층 엘리베이터는 복도 동쪽 끝. 쌍둥이 경호 안드로이드 소문이 있어. 소문이 맞으면 곤란하고."}
+  ],
+
+  "shadow_ch3": {"variants": [
+    {"req": "quest:ch3_payroll:done", "id": "shadow_ch3_done"},
+    {"req": "ch3_payroll", "id": "shadow_ch3_report"},
+    {"req": "quest:ch3_payroll", "id": "shadow_ch3_wait"},
+    {"req": "", "id": "shadow_ch3_first"}
+  ]},
+  "shadow_ch3_first": [
+    {"who": "shadow", "text": "쉿. 청소부야. 대걸레 보이지? …상상력을 좀 써."},
+    {"who": "shadow", "text": "임원층 동쪽 끝에 인사 단말기가 있어. 급여 명부 말고 진짜 명부. 누가 뭘 팔았는지."},
+    {"who": "raon", "text": "그걸로 뭐 하게."},
+    {"who": "shadow", "text": "팔지. 내 직업이 그거야.", "choices": [
+      {"text": "따 올게.", "do": ["quest:ch3_payroll"]},
+      {"text": "청소나 해.", "do": ["end"]}
+    ]}
+  ],
+  "shadow_ch3_wait": [{"who": "shadow", "text": "동쪽 끝 방. 포탑 두 대. 아니, 세 대였나. 가보면 알아."}],
+  "shadow_ch3_report": [
+    {"who": "shadow", "text": "…좋아. 이거면 반년은 놀고먹겠다."},
+    {"who": "shadow", "text": "근데 배달부. 명부에 네 성이 있더라. 2091년. 미성년 담보, 보호자 서명."},
+    {"who": "raon", "text": "흔한 성이야."},
+    {"who": "shadow", "text": "그래. 흔하지."}
+  ],
+  "shadow_ch3_done": [{"who": "shadow", "text": "명부는 비싸게 팔렸어. 네 줄은 뺐다. 공짜로."}],
+
+  "ch3_labs_enter": [
+    {"who": "sys", "text": "냉기. 유리관마다 기억 저장 셀이 수천 개. 하나하나 이름표가 붙어 있다."},
+    {"who": "raon", "text": "도서관 같네. 빌려 간 사람이 절대 안 돌려주는."}
+  ],
+  "sign_cryo": [{"who": "sys", "text": "'기증 대기실.' 의자 열두 개. 그중 하나는 아이용이라 낮다."}],
+  "ch3_twins_intro": [
+    {"who": "sys", "text": "같은 얼굴의 안드로이드 둘이 동시에 고개를 든다."},
+    {"who": "sys", "text": "알파: 원본 저장고 접근 불가."},
+    {"who": "sys", "text": "오메가: 불가. 한 번 더 말해줄까?"},
+    {"who": "raon", "text": "둘이서 한 명만큼 말하네."}
+  ],
+  "archive_locked": [{"who": "sys", "text": "원본 저장고. 쌍둥이 둘의 생체 키가 동시에 꺼져야 잠금이 풀린다."}],
+  "ch3_memory": [
+    {"who": "sys", "text": "B-7. 셀 하나에 조각과 같은 번호. 원본이 재생된다.", "do": ["event:talk:yuna_memory"]},
+    {"who": "sys", "text": "옥상. 빨래줄. 작은 손이 내 손을 잡아끈다. '라온! 빨리 와, 비행선 지나간다!'"},
+    {"who": "sys", "text": "웃음소리. 그리고 내 목소리. '유나야, 뛰지 마. 넘어진다니까.'"},
+    {"who": "sys", "text": "기증자: 라온. 9세. 담보 사유: 가족 채무. 회수 품목: 동생에 대한 기억 일체."},
+    {"who": "raon", "text": "…유나. 내 동생이었구나. 그걸 십 년 동안 배달 다니면서 몰랐네."},
+    {"who": "radio", "text": "…라온. 서하야. 업링크 단말기 따. 원본은 내가 받아둘게. 우는 건 그다음에 해."}
+  ],
+  "lift_locked": [{"who": "raon", "text": "아직이다. 원본부터 내보내야 한다."}],
+  "ch3_end": [
+    {"who": "radio", "text": "받았어. 원본 안전해. 그리고… 유나 이름으로 된 기록이 하나 더 있어. 이 건물 말고 해민 서버 쪽에."},
+    {"who": "raon", "text": "어디."},
+    {"who": "radio", "text": "서버의 바다. 저 엘리베이터 끝까지 내려가면 해민 서버 부두야."},
+    {"who": "raon", "text": "바다라면 지겹게 봤는데."}
+  ],
+  "yoon_labs": [
+    {"who": "yoon", "text": "엘리베이터 권한 풀어놨다. 이건 빚 갚는 거 아니야."},
+    {"who": "yoon", "text": "나도 뭘 맡겼는지 궁금해져서. 보안국 입사할 때 다들 하나씩 맡기거든."},
+    {"who": "yoon", "text": "내려가면 해민 땅도 아니다. 조심해."}
+  ]
+}

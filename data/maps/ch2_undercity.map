@@ -1,0 +1,50 @@
+name: 하층도시
+floor: .
+dark: false
+
+[markers]
+A spawn
+K spawn
+B exit ch1_pumpworks A
+C exit ch2_tunnels A req=quest:ch2_drive locked=tunnels_locked
+1 trigger ch2_arrive
+2 checkpoint
+3 npc 4 noodle id=noodle
+4 npc 6 haeun_ch2 id=haeun
+5 npc 5 monk_ch2 id=monk
+6 npc 7 shadow_ch2 id=shadow
+7 sign sign_undercity
+8 npc 2 seoha id=seoha
+9 terminal relay 5 flag=ch2_relay req=quest:ch2_decode
+F terminal fuse 3 flag=ch2_fuse req=quest:ch2_decode
+D door flag=ch2_fuse hint=door_fuse
+I trigger ch2_relay_view
+J checkpoint
+0 chest medkit 1
+G chest emp_grenade 1
+
+[grid]
+########################################################
+#~~B...1...##.#####..#####..L...L.########:u:::::::c:::#
+#~~.A..1s.....#####..#####....5...########::::c::::::9:#
+#~~....1.s....ppppp..bbbbb........########::::::II:::::#
+#~~.s..1........3......4..........#.......######DD######
+#++..s.1.......................cc..........L...........#
+#......1...##.............7..........t......cc......####
+####...######......2................................####
+####...######L...................L....#####...#####....#
+####...######.c.........c.....|||#....#####...#####.d..#
+####...######.cc..................#...#####...#####....#
+####...######.................#..6#...ppppp...#####....#
+#ssssssssssss#######..#############...........bbbbb.cc.#
+#ss.ssssr.scs#######..#############........t...........#
+#sssssssssscs##pp.........bb#############..........L...#
+#~~~~++~~~~~~##.............#############..............#
+#~~~~++~~~~~~##...L.....L...#############...######..a..#
+#ssssssssssss##......8.....G#######.........######.....#
+#s.ssssssrsss##c............#######..c..d...||||||.....#
+#sssrsss.ssss##cc..........c#######...r..L.............#
+#ssssssssscss######################.r..........t..J....#
+#sFsssrsss.rs######################~~~~~..c.........K.C#
+#sssssssssss0######################~~~~~..............C#
+########################################################

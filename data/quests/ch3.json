@@ -1,0 +1,23 @@
+{
+  "ch3_infiltrate": {"title": "탑 안으로", "main": true, "steps": [
+    {"type": "reach", "target": "ch3_lobby", "text": "화물 통로로 해민 아콜로지 로비 진입"},
+    {"type": "hack", "target": "lobby_gate", "text": "보안 게이트 단말기 해킹"},
+    {"type": "reach", "target": "ch3_offices", "text": "엘리베이터로 임원층 올라가기"},
+    {"type": "talk", "target": "yoon", "text": "복도의 보안국 경위와 마주하기"},
+    {"type": "hack", "target": "records", "text": "기록실 단말기에서 원본 위치 찾기"}
+  ], "reward": {"credits": 120, "xp": 100}, "next": "ch3_twins"},
+  "ch3_twins": {"title": "원본 저장고 B-7", "main": true, "steps": [
+    {"type": "reach", "target": "ch3_labs", "text": "연구층으로 내려가기"},
+    {"type": "hack", "target": "lab_lock", "text": "기증 대기실 격리문 해제"},
+    {"type": "kill", "target": "twin_alpha", "text": "경호 안드로이드 알파와 오메가 처치"},
+    {"type": "talk", "target": "yuna_memory", "text": "원본 저장고 B-7 열람"},
+    {"type": "hack", "target": "uplink", "text": "업링크 단말기로 원본을 서하에게 전송"}
+  ], "reward": {"credits": 200, "xp": 160, "flag": "ch3_done"}, "next": "ch4_dive"},
+  "ch3_pilgrims": {"title": "내려오지 않는 순례자", "steps": [
+    {"type": "kill", "target": "android", "count": 6, "text": "신도를 데려가는 안드로이드 6대 멈추기"}
+  ], "reward": {"credits": 60, "xp": 60, "items": {"scatter_gun": 1}}},
+  "ch3_payroll": {"title": "진짜 명부", "steps": [
+    {"type": "hack", "target": "payroll", "text": "임원층 동쪽 끝 인사 단말기 해킹"},
+    {"type": "talk", "target": "shadow", "text": "휴게실의 그림자에게 넘기기"}
+  ], "reward": {"credits": 150, "xp": 50, "items": {"emp_grenade": 2}}}
+}

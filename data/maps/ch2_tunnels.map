@@ -1,0 +1,47 @@
+name: 배수 터널
+floor: s
+dark: false
+
+[markers]
+A spawn
+G spawn
+B exit ch2_undercity K
+C exit ch2_outpost A req=ch2_floodgate locked=floodgate_closed
+1 checkpoint
+J checkpoint
+2 trigger ch2_tunnels_enter
+3 npc 3 yoon_ch2 id=yoon
+4 terminal shrine 3 flag=ch2_shrine1 req=quest:ch2_shrines
+5 terminal shrine 4 flag=ch2_shrine2 req=quest:ch2_shrines
+6 terminal shrine 4 flag=ch2_shrine3 req=quest:ch2_shrines
+7 terminal tap 5 flag=ch2_tap req=quest:ch2_tap
+8 terminal floodgate 6 flag=ch2_floodgate req=quest:ch2_drive
+9 door flag=ch2_floodgate hint=floodgate_closed
+F sign sign_tunnel
+0 chest medkit 2
+D chest noodle_bowl 2
+I chest energy_cell 1
+
+[grid]
+##########################################################
+########~~sss4sssss####cc:::::::::7:####|ssss5ssss|#######
+########sssssssssss####c::::::::::::####sssssssssss#######
+########srsssssssss####:::::::::::::####ssdssssssss#######
+########ssssssssrss####:::t:::::::::####sssssssssds#######
+########sssrsssssss####::::::::::t::####sssssssssss#######
+########ssssssssss~####:D:::::::::::####sssssssssss#######
+#|||||||||||ss|||||||||||||||::|||||||||||||ss||||||######
+#ssss2ssssssssssssssFsssssssssssssssccsssssssssss8ss9::::#
+#Bsss2sssssssssssssssssssssssJssssssssssssssdsssssss9:::C#
+#BsAs2ssssssssssssssssssssssssssssrsssssssssssssssss9:G:C#
+#Bsss2ssssssssssrsssssssssssssssssssssssssssssssssss9:::C#
+#ssss2sssssssssssssssscssssssssssssssssssssssssdssss9::::#
+#~~~~~~~~++~~~~~~~~~~~~~~~~++~~~~~~~~~~~~~~~~++~~~~~~~~~~#
+#~~~~~~~~++~~~~~~~~~~~~~~~~++~~~~~~~~~~~~~~~~++~~~~~~~~~~#
+#~~~~~~~~++~~~~~~~~~~~~~~~~++~~~~~~~~~~~~~~~~++~~~~~~~~~~#
+#####ccsssssLssss####L...............L###csssssssssscc####
+#####ssssssssssss####....cc...........###ssssssssstsss####
+#####s3sssssss1ss####..........m......###ssstsssssssss####
+#####ssssssssssss####.............cc..###sssssssssssss####
+#####~~sssssssssc####.6.....c........0###ssssssrsssssI####
+##########################################################

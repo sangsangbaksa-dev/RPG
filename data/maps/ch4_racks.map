@@ -1,0 +1,53 @@
+name: 서버의 바다 — 랙 홀
+floor: :
+
+[markers]
+A spawn
+G spawn
+B exit ch4_dock C
+C exit ch4_core A req=quest:ch4_yuna:done locked=ch4_core_locked
+1 checkpoint
+K checkpoint
+2 terminal index 6 flag=ch4_index req=quest:ch4_yuna
+I trigger ch4_index_found req=ch4_index
+3 terminal drain_n 6 flag=ch4_drain_n
+4 terminal drain_s 7 flag=ch4_drain_s
+5 chest data_shard 1 req=ch4_index
+6 chest data_shard 1 req=ch4_index
+7 chest data_shard 1 req=ch4_index
+8 npc 5 monk_ch4 id=monk
+9 terminal sutra 7 flag=ch4_sutra_done req=quest:ch4_sutra
+D door flag=ch4_drain_n hint=ch4_flooded
+F door flag=ch4_drain_s hint=ch4_flooded
+Y npc 3 yoon_ch4 id=yoon req=ch4_index
+T trigger ch4_racks_ambush req=ch4_index
+R trigger ch4_racks_enter
+Q sign sign_ch4_racks
+
+[grid]
+########################################################
+#,L,,,,Q,#__::::::::::d::::::::::::u:#,,,,,,,,#L,,,,,,L#
+#,,,,,,,,#:8SS::SS::SS::SS~~SS::SS:::#,~~,,,5,#,,,,,,,,#
+#,,,,,,,,#::SS::SS::SS::SS~~SS::SS:4:#,~,,r,,,#,,,,,,,,#
+#,,,,,,,,#::SS::SSr:SS::SS~~SS::SS:::#,,r,,,,,#,,c,,,,,#
+#,,,,,,,,:::SSa:SS:rSS::SS~~SS::SS:::#,,,,,,,,#,,,,,,,,#
+#,,,,,,,,#::SS::SS::SS::SS~~SS::SS:::#,,,,~~,,#,,,,d,,,#
+#,,,,,cc,#::SS::SS::SS::SS~~SS::SS:::#,,,,,,,,#,,,,,,,,#
+#,,,,,,,,#::SS::SS::SS::SS~~SS::SS:::#,,,,,,r,#,,,,,,,,#
+#,,,,,,,,#::::::::::::::::::::a::::::#,,,,,,,,#,,,,,,,,#
+#,,,,,,,,#::::::::::::WWWWIWWWW::::::####D#####,,,Y,,,,#
+#,,,,,,,,#::::::::::::W_______W:::::::::::::::#,,,,,,,,#
+#B,A,,R,,:::::::::::::W_______W::::a::::::::::,,,,,,G,C#
+#,,,,,,,,#::::::::::::W_______W:::::::::::::::,,,,,,,,,#
+#,,,,,,,,#::::::::::::W___2___W::::::####F#####,,,,,,,,#
+#,,,1,,,,#::::::::::::WWWWWWWWW::::::#,,,,,,,,#,,,,,,,,#
+#,,,,,,,,#:u::::::::::r:::::::::::d::#,,,,,,,,#,K,,,,,,#
+#,,,,,,,,#::SS::SS::SS::SS::SS::SS:::#,,,,,~,,#,,,,,,,,#
+#,,,,,,,,#::SS::SS~~SS::SS::SS::SS:::#,,,,,,,,#,,,,,cc,#
+#,,,,,,,,#::SS::SS~~SS::SS::SS::SS:::#,,,,,,,,#,,,,,,,,#
+#,,,,,,,,:::SS:aSS~~SS::SS::SS::SS:::#,,a,,,,,#,,,a,,,,#
+#,,,,,,,,#:TSS::SS~~SS::SS::SS::SS:::#,~~,,,,,#,,,,,,,,#
+#,,,,,,,,#::SS::SS~~SS::SS::SS::SS:3:#,,~,,a,,#,,,,,,9,#
+#,,,,,,,,#7:SS::SS::SS::SS::SS::SS:::#,,,,,,6,#,,,,,,,,#
+#,L,,,,,,#:::::::::::::r::::m::::::::#,,,,,,,,#L,,,,,,,#
+########################################################

@@ -1,0 +1,36 @@
+name: MOTHER의 심장
+floor: :
+
+[markers]
+A spawn
+B exit ch6_memory C
+1 checkpoint
+2 trigger ch6_boss_intro
+3 boss mother
+4 trigger ch6_choice req=ch6_boss_down
+5 trigger ch6_last req=ch6_chosen
+Z ending req=ch6_boss_down
+
+[grid]
+MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+MMMMMMMMMMMMM::::::::::::::::::::::MMMMMMMMMMMMM
+MMMMMMMMMMMMM::::::::::::::::::::::MMMMMMMMMMMMM
+MMMMMMMMMMMMM::::::::::WW::::::::::MMMMML_____LM
+MMMMMMMMMMMMM::::H::::::::::::H::::MMMMM_______M
+ML,,,,,,LMMMM::::::::::::::::::::::MMMMM__5____M
+M,,,,,,,,MMMM::::::::::::::::::::::MMMMM_______M
+MB,A,,,,,:2:::::::::::::3::::::::::::4::____Z__M
+M,,,,,,,,MMMM::::::::::::::::::::::MMMMM_______M
+M,,,,1,,,MMMM::::::::::::::::::::::MMMMM_______M
+M,,,,,,,,MMMM::::::::::::::::::::::MMMMM_______M
+MMMMMMMMMMMMM::::H::::::::::::H::::MMMMML_____LM
+MMMMMMMMMMMMM::::::::::WW::::::::::MMMMMMMMMMMMM
+MMMMMMMMMMMMM::::::::::::::::::::::MMMMMMMMMMMMM
+MMMMMMMMMMMMM::::::::::::::::::::::MMMMMMMMMMMMM
+MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM

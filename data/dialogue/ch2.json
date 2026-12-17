@@ -1,0 +1,190 @@
+{
+  "ch2_arrive": [
+    {"who": "sys", "text": "배수로 끝. 위쪽 시장의 물이 전부 여기로 떨어진다."},
+    {"who": "raon", "text": "하층도시. 해 대신 광고판이 뜨는 동네."},
+    {"who": "radio", "text": "도착했냐. 서하는 광장 남쪽, 빨간 간판 뒤에 산다. 문은 없으니까 노크는 하지 마라."}
+  ],
+  "sign_undercity": [{"who": "sys", "text": "'클라우드 무료 체험! 슬픈 기억 하나 맡기면 라면 한 그릇.' 밑에 누가 '두 그릇은 줘야지'라고 써놨다."}],
+  "tunnels_locked": [{"who": "raon", "text": "터널로 내려갈 이유가 아직 없다. 서하부터 만나자."}],
+  "door_fuse": [{"who": "sys", "text": "옥상 계단 셔터. 전원이 나가 있다. 퓨즈함은 남서쪽 침수 구역 어딘가."}],
+  "ch2_relay_view": [
+    {"who": "raon", "text": "옥상에 올라오니 탑이 보인다. 해민 아콜로지. 구름에 닿은 척하는 건물."},
+    {"who": "raon", "text": "저기서 보면 여긴 바닥 무늬쯤 되겠지."}
+  ],
+
+  "seoha": {"variants": [
+    {"req": "quest:ch2_drive:done", "id": "seoha_after"},
+    {"req": "item:encrypted_drive", "id": "seoha_outpost_drive"},
+    {"req": "quest:ch2_drive", "id": "seoha_drive"},
+    {"req": "ch2_relay", "id": "seoha_decode"},
+    {"req": "quest:ch2_decode", "id": "seoha_wait"},
+    {"req": "", "id": "seoha_first"}
+  ]},
+  "seoha_first": [
+    {"who": "seoha", "text": "영감이 보낸 배달부? 들어와. 신발은 신고. 바닥이 더 더러워."},
+    {"who": "seoha", "text": "조각 줘봐. …해민 3세대 봉인이네. 영감이 왜 나한테 떠넘겼는지 알겠다."},
+    {"who": "raon", "text": "풀 수 있어?"},
+    {"who": "seoha", "text": "반은. 근데 여기 전기로는 해독기가 삼십 분마다 죽어."},
+    {"who": "seoha", "text": "북동쪽 옥상에 해민 중계기가 있어. 그거 따서 전력 좀 끌어와. 계단 셔터는 남서쪽 물바닥 퓨즈함에 물려 있고."},
+    {"who": "seoha", "text": "쥐 많아. 큰 거."}
+  ],
+  "seoha_wait": [
+    {"who": "seoha", "text": "퓨즈함은 남서쪽, 중계기는 북동쪽 옥상. 도시 대각선 한 번 왕복이면 끝나.", "req": "!ch2_fuse"},
+    {"who": "seoha", "text": "셔터 올라간 거 봤어. 이제 옥상 중계기만.", "req": "ch2_fuse"}
+  ],
+  "seoha_decode": [
+    {"who": "seoha", "text": "전력 들어왔다. 잠깐만… 됐어. 절반."},
+    {"who": "sys", "text": "화면에 흐릿한 영상. 옥상. 빨래줄. 누군가 웃는다. '…유나야, 뛰지 마.'"},
+    {"who": "seoha", "text": "기억 주인은 애야. 열 살쯤. 그리고 여기, 해민 보관 태그. '담보 회수 물품'."},
+    {"who": "raon", "text": "담보?"},
+    {"who": "seoha", "text": "빚 대신 기억을 떼 간 거지. 나머지 반쪽 키는 해민 전초기지 암호 드라이브에 있어. 남동쪽 배수 터널 지나서."},
+    {"who": "seoha", "text": "워든이 지키고 있어. 큰 놈. 아니, 진짜 커."}
+  ],
+  "seoha_drive": [
+    {"who": "seoha", "text": "터널 입구는 남동쪽 끝. 해민이 수문을 잠가놨으니까 동쪽 끝 단말기부터 따."},
+    {"who": "seoha", "text": "그리고 터널엔 해민 순찰도 가끔 돌아. 살아 있는 놈이든 아니든."}
+  ],
+  "seoha_after": [
+    {"who": "seoha", "text": "드라이브 사본은 내가 갖고 있어. 너는 탑에 가. 위에서 무전할게."},
+    {"who": "seoha", "text": "라면은 살아 나오면. 약속은 지켜."}
+  ],
+
+  "seoha_outpost": {"variants": [
+    {"req": "quest:ch2_drive:done", "id": "seoha_outpost_done"},
+    {"req": "item:encrypted_drive", "id": "seoha_outpost_drive"},
+    {"req": "", "id": "seoha_outpost_wait"}
+  ]},
+  "seoha_outpost_wait": [
+    {"who": "seoha", "text": "헉, 헉… 무전 듣고 뛰어왔어. 저거 진짜 네가 넘어뜨린 거야?"},
+    {"who": "seoha", "text": "금고는 동쪽. 워든이 꺼지면서 잠금도 같이 풀렸어. 드라이브 챙겨 와."}
+  ],
+  "seoha_outpost_drive": [
+    {"who": "seoha", "text": "그거야. 잠깐만 꽂을게. …키 맞물린다. 나머지 반."},
+    {"who": "sys", "text": "옥상의 아이가 돌아본다. 얼굴 자리가 비어 있다. 이름표 대신 바코드. HAEMIN-ACQ-2091-0417."},
+    {"who": "seoha", "text": "이건 사본이야. 원본은 해민 아콜로지 연구층에 있어."},
+    {"who": "seoha", "text": "워든 카드면 로비까지는 들어가. 북동쪽 화물 통로. 그 다음은 네 몫이고."},
+    {"who": "raon", "text": "배달비는 누가 주는데."},
+    {"who": "seoha", "text": "살아 나오면 내가 라면 사줄게. 곱빼기로."}
+  ],
+  "seoha_outpost_done": [
+    {"who": "seoha", "text": "화물 통로는 북동쪽. 카드 잃어버리지 마. 두 번은 못 구해."}
+  ],
+
+  "haeun_ch2": {"variants": [
+    {"req": "haeun_ch2_met", "id": "haeun_ch2_again"},
+    {"req": "", "id": "haeun_ch2_first"}
+  ]},
+  "haeun_ch2_first": [
+    {"who": "haeun", "text": "어, 시장 배달부. 나 진료소 여기로 옮겼어. 위는 이제 물값 안 받는데, 아픈 사람은 다 여기 있더라.", "do": ["heal", "flag:haeun_ch2_met", "give:medkit:1"]},
+    {"who": "haeun", "text": "저 스님 말은 반만 들어. 클라우드에 기억 맡겼다가 돌려받은 사람, 난 아직 못 봤어."}
+  ],
+  "haeun_ch2_again": [
+    {"who": "haeun", "text": "앉아. …또 무슨 짓을 하고 다닌 거야.", "do": ["heal"]},
+    {"who": "haeun", "text": "워든을 쓰러뜨렸다고? 그럼 그 상처가 이것밖에 안 되는 게 이상한 거네.", "req": "ch2_boss_down"}
+  ],
+
+  "monk_ch2": {"variants": [
+    {"req": "quest:ch2_shrines:done", "id": "monk_ch2_done"},
+    {"req": "ch2_shrine1,ch2_shrine2,ch2_shrine3", "id": "monk_ch2_report"},
+    {"req": "quest:ch2_shrines", "id": "monk_ch2_wait"},
+    {"req": "", "id": "monk_ch2_first"}
+  ]},
+  "monk_ch2_first": [
+    {"who": "monk", "text": "어서 오시게. 머리 위 이건 후광이 아니라 접속 링일세. 다들 헷갈리지."},
+    {"who": "monk", "text": "구름에 맡긴 기억은 썩지 않네. 잊는 건 사람의 일이고, 기억하는 건 구름의 일이지."},
+    {"who": "raon", "text": "보관료는 누가 내는데요?"},
+    {"who": "monk", "text": "…좋은 질문이군. 대답은 다음 생에 하겠네."},
+    {"who": "monk", "text": "터널의 기도 중계기 세 개가 끊겼네. 신도들이 접속을 못 해 울고 있어. 다시 이어주겠나?", "choices": [
+      {"text": "이어드릴게요.", "do": ["quest:ch2_shrines"]},
+      {"text": "구름한테 부탁해 보세요.", "do": ["end"]}
+    ]}
+  ],
+  "monk_ch2_wait": [
+    {"who": "monk", "text": "셋일세. 터널 북쪽 방 둘, 남쪽 큰 방 하나. 물이 차오르기 전에."}
+  ],
+  "monk_ch2_report": [
+    {"who": "monk", "text": "들리는군. 수백 명이 동시에 한숨 쉬는 소리."},
+    {"who": "monk", "text": "보시일세. 구름에서 떨어진 것도 좀 섞였고. 출처는 묻지 말게."}
+  ],
+  "monk_ch2_done": [
+    {"who": "monk", "text": "구름이 자네를 기억할 걸세. 좋든 싫든."}
+  ],
+
+  "shadow_ch2": {"variants": [
+    {"req": "quest:ch2_tap:done", "id": "shadow_ch2_done"},
+    {"req": "quest:ch2_tap", "id": "shadow_ch2_wait"},
+    {"req": "", "id": "shadow_ch2_first"}
+  ]},
+  "shadow_ch2_first": [
+    {"who": "shadow", "text": "또 보네, 배달부. 조각 냄새가 더 진해졌어."},
+    {"who": "shadow", "text": "거래 하나. 터널 북쪽 벽으로 해민 통신선이 지나가. 도청기 하나만 꽂아줘."},
+    {"who": "raon", "text": "내가 얻는 건?"},
+    {"who": "shadow", "text": "전초기지 환풍구. 거기로 들어가면 마당에서 총 맞을 일이 반으로 줄어.", "choices": [
+      {"text": "꽂아줄게.", "do": ["quest:ch2_tap"]},
+      {"text": "총 맞는 건 익숙해.", "do": ["end"]}
+    ]}
+  ],
+  "shadow_ch2_wait": [{"who": "shadow", "text": "터널 북쪽, 가운데 방. 통신 단자. 너라면 눈 감고도 해."}],
+  "shadow_ch2_done": [
+    {"who": "shadow", "text": "잘 들린다. 해민 놈들 회식 메뉴까지."},
+    {"who": "shadow", "text": "환풍구는 안쪽에서 풀어놨어. 전초기지 서쪽 벽, 쥐 냄새 나는 데."}
+  ],
+
+  "ch2_tunnels_enter": [
+    {"who": "raon", "text": "물 냄새, 녹 냄새, 그리고 쥐 냄새."},
+    {"who": "radio", "text": "서하야. 수문 단말기는 터널 동쪽 끝. 해민 드론이 돌고 있으니까 머리 숙이고 다녀."}
+  ],
+  "sign_tunnel": [{"who": "sys", "text": "벽 낙서: '여기서 잊은 것 — 엄마 생일, 첫 키스, 빚 액수(이건 잘 됨).'"}],
+  "floodgate_closed": [{"who": "sys", "text": "수문이 닫혀 있다. 근처 단말기로 열어야 한다."}],
+
+  "yoon_ch2": {"variants": [
+    {"req": "ch2_yoon_saved", "id": "yoon_ch2_saved_again"},
+    {"req": "ch2_yoon_robbed", "id": "yoon_ch2_robbed_again"},
+    {"req": "ch2_yoon_left", "id": "yoon_ch2_left_again"},
+    {"req": "", "id": "yoon_ch2_first"}
+  ]},
+  "yoon_ch2_first": [
+    {"who": "sys", "text": "해민 보안국 제복. 허벅지에 붕대 대신 청테이프가 감겨 있다."},
+    {"who": "yoon", "text": "…해민 사람 아니면 지나가. 해민 사람이면 더 빨리 지나가고."},
+    {"who": "raon", "text": "쥐한테 물렸어요?"},
+    {"who": "yoon", "text": "물린 게 아니라 깔린 거다. 정찰 나왔다가 팀이 날 두고 갔어. 규정상 그게 맞대.", "choices": [
+      {"text": "응급키트를 건넨다.", "req": "item:medkit", "do": ["take:medkit:1", "flag:ch2_yoon_saved"], "goto": "yoon_ch2_saved"},
+      {"text": "합성 라면이라도 건넨다.", "req": "item:noodle_bowl,!item:medkit", "do": ["take:noodle_bowl:1", "flag:ch2_yoon_saved"], "goto": "yoon_ch2_saved"},
+      {"text": "지갑이랑 배지를 챙긴다.", "do": ["credits:60", "flag:ch2_yoon_robbed"], "goto": "yoon_ch2_robbed"},
+      {"text": "못 본 걸로 한다.", "do": ["flag:ch2_yoon_left"], "goto": "yoon_ch2_left"}
+    ]}
+  ],
+  "yoon_ch2_saved": [
+    {"who": "yoon", "text": "…빚졌다. 이름은? 아니, 말하지 마. 모르는 게 서로 편해."},
+    {"who": "yoon", "text": "윤이다. 경위. 위에서 마주치면 아는 척 정도는 해주지."}
+  ],
+  "yoon_ch2_robbed": [
+    {"who": "yoon", "text": "잘 크네, 하층도시 애들은."},
+    {"who": "yoon", "text": "얼굴 기억했다. 배지는 가져가 봤자 못 써. 지갑은… 뭐, 수업료다."}
+  ],
+  "yoon_ch2_left": [
+    {"who": "yoon", "text": "현명하네. 나라도 그랬을 거다."}
+  ],
+  "yoon_ch2_saved_again": [{"who": "yoon", "text": "걸을 만해. 먼저 가. 해민 순찰이랑 같이 다니면 너한테 좋을 거 없다."}],
+  "yoon_ch2_robbed_again": [{"who": "yoon", "text": "더 가져갈 거 없다. 테이프라도 줄까?"}],
+  "yoon_ch2_left_again": [{"who": "yoon", "text": "못 본 거 아니었나?"}],
+
+  "ch2_outpost_enter": [
+    {"who": "sys", "text": "철조망, 탐조등, 해민 로고. 하층도시 한가운데 박힌 깨끗한 섬."},
+    {"who": "raon", "text": "택배 받는 데치고는 경비가 너무 세다."},
+    {"who": "radio", "text": "서하야. 안쪽 마당 문은 게이트 단말기로 열려. 환풍구 쪽이 열려 있으면 그쪽이 덜 아플 거고.", "req": "ch2_vent_tip"},
+    {"who": "radio", "text": "서하야. 안쪽 마당 문은 게이트 단말기로 열려. 정면 돌파네. 행운을 빌게.", "req": "!ch2_vent_tip"}
+  ],
+  "vent_closed": [{"who": "raon", "text": "환풍구 덮개가 안쪽에서 잠겨 있다. 누가 풀어주지 않으면 못 들어간다."}],
+  "ch2_boss_intro": [
+    {"who": "sys", "text": "격납고 조명이 차례로 켜진다. 2층 높이의 진압 기체가 고개를 든다."},
+    {"who": "sys", "text": "워든: 미등록 개체 감지. 해민 기억 자산 불법 소지. 회수한다."},
+    {"who": "raon", "text": "배달 중인데요."}
+  ],
+  "vault_locked": [{"who": "sys", "text": "금고 문. 워든의 권한으로 잠겨 있다."}],
+  "ch2_after_boss": [
+    {"who": "raon", "text": "워든 가슴판에서 카드 한 장이 떨어졌다. 해민 출입 카드."},
+    {"who": "radio", "text": "서하야! 지금 그쪽으로 가는 중. 금고 열렸으면 드라이브 챙겨. 나 거의 다 왔어."}
+  ],
+  "tower_locked": [{"who": "raon", "text": "아콜로지로 가는 화물 통로. 출입 카드도 있어야 하고, 서하한테 드라이브도 보여줘야 한다."}]
+}

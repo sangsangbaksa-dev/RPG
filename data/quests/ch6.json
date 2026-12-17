@@ -1,0 +1,13 @@
+{
+  "ch6_cores": {"title": "정거장", "main": true, "steps": [
+    {"type": "reach", "target": "ch6_station", "text": "궤도 정거장에 들어가기"},
+    {"type": "collect", "target": "memory_core", "count": 3, "text": "정거장 곳곳의 기억 코어 세 개 뽑기"}
+  ], "reward": {"credits": 80, "xp": 100}, "next": "ch6_mother"},
+  "ch6_mother": {"title": "MOTHER", "main": true, "steps": [
+    {"type": "hack", "target": "airlock", "text": "동쪽 에어록 단말기 해킹"},
+    {"type": "reach", "target": "ch6_memory", "text": "에어록 너머로"},
+    {"type": "hack", "target": "yuna_lock", "text": "기억 속 방의 잠금 풀기"},
+    {"type": "reach", "target": "ch6_heart", "text": "MOTHER의 심장으로"},
+    {"type": "kill", "target": "mother", "text": "MOTHER를 멈추기"}
+  ], "reward": {"xp": 200, "flag": "ch6_done"}}
+}

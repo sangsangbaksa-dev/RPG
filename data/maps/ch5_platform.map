@@ -1,0 +1,40 @@
+name: 궤도 승강기 — 상부 플랫폼
+floor: :
+
+[markers]
+A spawn
+C spawn
+B exit ch5_shaft C
+1 checkpoint
+2 trigger ch5_boss_intro
+3 boss prime
+4 npc 2 seoha_ch5 id=seoha req=ch5_boss_down
+5 trigger ch5_after_boss req=ch5_boss_down
+6 exit ch6_station A req=quest:ch5_prime:done locked=ch5_not_yet
+7 chest medkit 1
+
+[grid]
+MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+M                                                M
+M                                                M
+M                                                M
+M                                                M
+M             WWWWWWWWWWWWWWWWWWWWWWWWWW         M
+M             W::::::::::::::::::::::::W         M
+M             W:::::::::::H::::::::::::W         M
+ML,,,,,,,L    W::::::::::::::::::::::::W   L,,,,,M
+M,,,,,,7,,    W:::::cc:::::::::::cc::::W   ,,,,,,M
+M,,,,,,,,,    W::::::::::::::::::::::::W   ,,4,,,M
+M,,,,,,,,,++++:::::::::::::::::::::::::W   ,,,,,,M
+MB,A,,,,,,++2+:::::::::::::3::::::::::::+5+,,,C,6M
+M,,,,,,,,,++++:::::::::::::::::::::::::W   ,,,,,,M
+M,,,,1,,,,    W:::::cc:::::::::::cc::::W   ,,,,,,M
+M,,,,,,,,,    W::::::::::::::::::::::::W   ,,,,,,M
+M,,,,,,,,,    W:::::::::::::H::::::::::W   ,,,,,LM
+M             W::::::::::::::::::::::::W         M
+M             WWWWWWWWWWWWWWWWWWWWWWWWWW         M
+M                                                M
+M                                                M
+M                                                M
+M                                                M
+MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM

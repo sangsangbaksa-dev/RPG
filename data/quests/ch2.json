@@ -1,0 +1,26 @@
+{
+  "ch2_seoha": {"title": "하층도시의 해커", "main": true, "steps": [
+    {"type": "reach", "target": "ch2_undercity", "text": "양수장 배수로를 타고 하층도시로"},
+    {"type": "talk", "target": "seoha", "text": "광장 남쪽, 서하의 은신처 찾기"}
+  ], "reward": {"credits": 30, "xp": 30}, "next": "ch2_decode"},
+  "ch2_decode": {"title": "반쪽짜리 해독", "main": true, "steps": [
+    {"type": "hack", "target": "fuse", "text": "남서쪽 침수 구역의 퓨즈함 해킹"},
+    {"type": "hack", "target": "relay", "text": "북동쪽 옥상의 해민 중계기 해킹"},
+    {"type": "talk", "target": "seoha", "text": "서하에게 돌아가기"}
+  ], "reward": {"credits": 50, "xp": 50}, "next": "ch2_drive"},
+  "ch2_drive": {"title": "암호 드라이브", "main": true, "steps": [
+    {"type": "reach", "target": "ch2_tunnels", "text": "남동쪽 배수 터널로 내려가기"},
+    {"type": "hack", "target": "floodgate", "text": "터널 동쪽 끝 수문 열기"},
+    {"type": "reach", "target": "ch2_outpost", "text": "해민 전초기지 잠입"},
+    {"type": "kill", "target": "warden", "text": "격납고의 워든 쓰러뜨리기"},
+    {"type": "collect", "target": "encrypted_drive", "text": "금고에서 암호 드라이브 회수"},
+    {"type": "talk", "target": "seoha", "text": "서하에게 드라이브 보여주기"}
+  ], "reward": {"credits": 150, "xp": 120, "flag": "ch2_done"}, "next": "ch3_infiltrate"},
+  "ch2_shrines": {"title": "끊어진 기도", "steps": [
+    {"type": "hack", "target": "shrine", "count": 3, "text": "터널의 기도 중계기 3곳 재접속"},
+    {"type": "talk", "target": "monk", "text": "무명 스님에게 알리기"}
+  ], "reward": {"credits": 90, "xp": 50, "items": {"medkit": 2}}},
+  "ch2_tap": {"title": "그림자의 귀", "steps": [
+    {"type": "hack", "target": "tap", "text": "터널 북쪽 통신 단자에 도청기 꽂기"}
+  ], "reward": {"credits": 60, "xp": 40, "items": {"emp_grenade": 1}, "flag": "ch2_vent_tip"}}
+}

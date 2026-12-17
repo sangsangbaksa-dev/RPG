@@ -1,0 +1,24 @@
+{
+  "ch5_climb": {"title": "궤도 승강기", "main": true, "steps": [
+    {"type": "reach", "target": "ch5_base", "text": "승강기 기저부에 도착"},
+    {"type": "talk", "target": "yoon", "text": "입구의 윤 경위와 이야기하기"},
+    {"type": "hack", "target": "lift", "text": "동쪽 게이트의 승강기 제어 단말기 해킹"},
+    {"type": "kill", "target": "mech", "count": 3, "text": "진압 메크 세 대 처리"}
+  ], "reward": {"credits": 100, "xp": 90}, "next": "ch5_ascend"},
+  "ch5_ascend": {"title": "수직 통로", "main": true, "steps": [
+    {"type": "hack", "target": "brake", "text": "통로 중간층의 평형추 브레이크 풀기"},
+    {"type": "reach", "target": "ch5_platform", "text": "상부 플랫폼까지 오르기"}
+  ], "reward": {"credits": 80, "xp": 70}, "next": "ch5_prime"},
+  "ch5_prime": {"title": "마지막 문지기", "main": true, "steps": [
+    {"type": "kill", "target": "prime", "text": "진압 메크 프라임 쓰러뜨리기"},
+    {"type": "talk", "target": "seoha", "text": "서하와 합류"}
+  ], "reward": {"credits": 150, "xp": 150, "flag": "ch5_done"}, "next": "ch6_cores"},
+  "ch5_turrets": {"title": "그림자의 셈법", "steps": [
+    {"type": "kill", "target": "turret", "count": 5, "text": "기저부와 통로의 감시 포탑 파괴"},
+    {"type": "talk", "target": "shadow", "text": "그림자에게 보고"}
+  ], "reward": {"credits": 150, "xp": 60, "items": {"emp_grenade": 2}}},
+  "ch5_cells": {"title": "하은의 제세동기", "steps": [
+    {"type": "collect", "target": "energy_cell", "count": 3, "text": "에너지 셀 세 개 모으기"},
+    {"type": "talk", "target": "haeun", "text": "하은에게 가져가기"}
+  ], "reward": {"credits": 60, "xp": 60, "items": {"implant_chip": 1, "medkit": 2}}}
+}

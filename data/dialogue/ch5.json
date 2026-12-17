@@ -1,0 +1,354 @@
+{
+ "ch5_arrive": [
+  {
+   "who": "raon",
+   "text": "구름 위로 실 하나가 꽂혀 있다. 궤도 승강기. 저 끝에 내 열 살이 있다."
+  },
+  {
+   "who": "radio",
+   "text": "서하: 기저부 경비는 메크 위주야. 정면으로 붙지 말고, EMP 아껴 쓰지 마. 아끼다 죽으면 그게 제일 아까워."
+  }
+ ],
+ "yoon_ch5": {
+  "variants": [
+   {
+    "req": "ch5_yoon_talked",
+    "id": "yoon_ch5_again"
+   },
+   {
+    "req": "ch4_trust_yoon",
+    "id": "yoon_ch5_trust"
+   },
+   {
+    "req": "",
+    "id": "yoon_ch5_cold"
+   }
+  ]
+ },
+ "yoon_ch5_trust": [
+  {
+   "who": "yoon",
+   "text": "왔군. 근무 조 바꿔놨다. 게이트 단말기엔 내 정비 계정으로 백도어 열어뒀어. 금방 뚫릴 거다."
+  },
+  {
+   "who": "yoon",
+   "text": "문제는 메크야. 걔넨 내 말 안 들어. 프로그램 말만 듣지."
+  },
+  {
+   "who": "raon",
+   "text": "왜 도와줘요? 진짜로."
+  },
+  {
+   "who": "yoon",
+   "text": "내 기억도 저 위에 있어. 뭘 팔았는지도 기억 안 나. 그게 제일 무섭더라.",
+   "do": [
+    "flag:ch5_yoon_talked"
+   ]
+  }
+ ],
+ "yoon_ch5_cold": [
+  {
+   "who": "yoon",
+   "text": "안 믿는다며. 그럼 도와달라고도 하지 마."
+  },
+  {
+   "who": "yoon",
+   "text": "게이트 단말기는 본사 암호 그대로다. 어렵게 해봐. 난 쏘지 않는 걸로 할 일 다 한 거야."
+  },
+  {
+   "who": "raon",
+   "text": "충분해요."
+  },
+  {
+   "who": "yoon",
+   "text": "…메크는 등 뒤 냉각팬이 약점이다. 이건 혼잣말이고.",
+   "do": [
+    "flag:ch5_yoon_talked"
+   ]
+  }
+ ],
+ "yoon_ch5_again": [
+  {
+   "who": "yoon",
+   "text": "게이트는 동쪽. 백도어 아직 살아 있다.",
+   "req": "ch4_trust_yoon"
+  },
+  {
+   "who": "yoon",
+   "text": "아직 여기 있냐. 순찰 돌 시간이다.",
+   "req": "!ch4_trust_yoon"
+  }
+ ],
+ "ch5_yard_ambush": [
+  {
+   "who": "sys",
+   "text": "야적장 조명이 붉게 바뀐다. 메크들의 유압 관절이 한꺼번에 펴진다."
+  },
+  {
+   "who": "raon",
+   "text": "환영 인사 한번 요란하네."
+  }
+ ],
+ "sign_ch5_base": [
+  {
+   "who": "sys",
+   "text": "'오늘의 기억 시세 — 첫 키스 1,200 / 졸업식 800 / 엄마 목소리 (품절)'"
+  }
+ ],
+ "ch5_lift_locked": [
+  {
+   "who": "raon",
+   "text": "승강기 문이 안 열린다. 게이트 제어 단말기부터."
+  }
+ ],
+ "haeun_ch5": {
+  "variants": [
+   {
+    "req": "ch5_haeun_thanked",
+    "id": "haeun_ch5_heal"
+   },
+   {
+    "req": "quest:ch5_cells:done",
+    "id": "haeun_ch5_done"
+   },
+   {
+    "req": "quest:ch5_cells",
+    "id": "haeun_ch5_wait"
+   },
+   {
+    "req": "",
+    "id": "haeun_ch5_first"
+   }
+  ]
+ },
+ "haeun_ch5_first": [
+  {
+   "who": "haeun",
+   "text": "앉아. 또 다쳤잖아. 넌 다치는 데 재능이 있어.",
+   "do": [
+    "heal"
+   ]
+  },
+  {
+   "who": "haeun",
+   "text": "승강기 노동자들 숙소가 여기 있어. 심장 멈춘 사람이 어제만 둘. 제세동기 배터리가 다 죽었고."
+  },
+  {
+   "who": "haeun",
+   "text": "에너지 셀 세 개. 안드로이드가 갖고 다니고, 창고에도 굴러다녀.",
+   "choices": [
+    {
+     "text": "구해올게.",
+     "do": [
+      "quest:ch5_cells"
+     ]
+    },
+    {
+     "text": "지금은 못 해.",
+     "do": [
+      "end"
+     ]
+    }
+   ]
+  }
+ ],
+ "haeun_ch5_wait": [
+  {
+   "who": "haeun",
+   "text": "셀은? 세 개 다 됐으면 이리 줘. 아니면 일단 앉아.",
+   "do": [
+    "heal"
+   ]
+  }
+ ],
+ "haeun_ch5_done": [
+  {
+   "who": "haeun",
+   "text": "이걸로 몇 명은 더 살아. 너 덕분이야. 그 칩은 내가 못 쓰니까 가져가.",
+   "do": [
+    "heal",
+    "flag:ch5_haeun_thanked"
+   ]
+  },
+  {
+   "who": "haeun",
+   "text": "위에 올라가서 유나 찾으면… 기억 돌려받는 거, 아플 수도 있어. 그래도 아픈 게 비어 있는 것보단 나아."
+  }
+ ],
+ "shadow_ch5": {
+  "variants": [
+   {
+    "req": "quest:ch5_turrets:done",
+    "id": "shadow_ch5_done"
+   },
+   {
+    "req": "quest:ch5_turrets",
+    "id": "shadow_ch5_wait"
+   },
+   {
+    "req": "",
+    "id": "shadow_ch5_first"
+   }
+  ]
+ },
+ "shadow_ch5_first": [
+  {
+   "who": "shadow",
+   "text": "놀라지 마. 난 원래 어디에나 있어. 그래서 이름이 그림자야."
+  },
+  {
+   "who": "shadow",
+   "text": "제안 하나. 기저부랑 통로에 감시 포탑이 깔렸지. 다섯 개만 꺼줘. 그 사이 내 물건 하나가 승강기를 타."
+  },
+  {
+   "who": "raon",
+   "text": "물건이 뭔데."
+  },
+  {
+   "who": "shadow",
+   "text": "모르는 게 값이야. 크레딧은 넉넉히.",
+   "choices": [
+    {
+     "text": "다섯 개.",
+     "do": [
+      "quest:ch5_turrets"
+     ]
+    },
+    {
+     "text": "네 물건까지 챙길 여유 없어.",
+     "do": [
+      "end"
+     ]
+    }
+   ]
+  }
+ ],
+ "shadow_ch5_wait": [
+  {
+   "who": "shadow",
+   "text": "포탑 다섯. 셀 줄 알지? 난 세고 있어."
+  }
+ ],
+ "shadow_ch5_done": [
+  {
+   "who": "shadow",
+   "text": "깔끔해. 약속한 거. 그리고 덤으로 정보 하나."
+  },
+  {
+   "who": "shadow",
+   "text": "MOTHER는 사람들이 기억 팔 때마다 '고맙다'고 로그를 남겨. 진심인지는 몰라. 기계 진심은 원래 그런 모양이니까."
+  }
+ ],
+ "ch5_brake_door": [
+  {
+   "who": "raon",
+   "text": "평형추가 통로를 막고 있다. 아래층 브레이크 단말기를 풀어야 해."
+  }
+ ],
+ "ch5_shaft_ambush": [
+  {
+   "who": "sys",
+   "text": "케이블이 울린다. 위에서 뭔가 내려오고 있다."
+  },
+  {
+   "who": "radio",
+   "text": "서하: 바람 세다. 캣워크에서 떨어지면 내가 못 받아줘."
+  }
+ ],
+ "ch5_top": [
+  {
+   "who": "raon",
+   "text": "브레이크 풀린 평형추가 아래로 떨어진다. 한참 뒤에야 소리가 난다."
+  },
+  {
+   "who": "raon",
+   "text": "구름이 발밑에 있다. 유나가 고래 같다던 그 구름."
+  }
+ ],
+ "ch5_boss_intro": [
+  {
+   "who": "sys",
+   "text": "플랫폼 한가운데, 메크 하나가 일어선다. 다른 것들보다 두 배는 크다."
+  },
+  {
+   "who": "sys",
+   "text": "프라임: 승인되지 않은 기억 반출. 대상의 기억을 회수한다. 대상 전체를 회수한다."
+  },
+  {
+   "who": "raon",
+   "text": "택배 반송은 수취인이 하는 거야."
+  }
+ ],
+ "ch5_after_boss": [
+  {
+   "who": "raon",
+   "text": "프라임이 무릎을 꿇고, 그대로 멈춘다. 승강기 케이블이 다시 위로 감기기 시작한다."
+  },
+  {
+   "who": "radio",
+   "text": "서하: 나 지금 플랫폼 동쪽이야. 숨 좀 돌리고 와."
+  }
+ ],
+ "seoha_ch5": {
+  "variants": [
+   {
+    "req": "quest:ch5_prime:done",
+    "id": "seoha_ch5_after"
+   },
+   {
+    "req": "",
+    "id": "seoha_ch5_first"
+   }
+  ]
+ },
+ "seoha_ch5_first": [
+  {
+   "who": "seoha",
+   "text": "엘리베이터 케이블 정비 사다리로 왔어. 다시는 안 해. 절대."
+  },
+  {
+   "who": "seoha",
+   "text": "정거장 들어가면 MOTHER 본체까지 기억 코어 세 개가 잠금이야. 다 뽑아야 에어록이 열려."
+  },
+  {
+   "who": "raon",
+   "text": "같이 가."
+  },
+  {
+   "who": "seoha",
+   "text": "난 여기서 업링크 잡아야 돼. 안 그러면 네가 뭘 하든 지상에 안 닿아. …무전은 계속 켜둘게.",
+   "req": "ch4_trust_yoon"
+  },
+  {
+   "who": "seoha",
+   "text": "윤 경위가 기저부 백도어로 내 회선을 숨겨주고 있어. 그 사람, 네 말대로 믿을 만했네.",
+   "req": "ch4_trust_yoon"
+  },
+  {
+   "who": "seoha",
+   "text": "난 여기서 업링크 잡아야 돼. 안 그러면 네가 뭘 하든 지상에 안 닿아. 해민 추적 피하면서 하려니 손이 열 개라도 모자라.",
+   "req": "!ch4_trust_yoon"
+  }
+ ],
+ "seoha_ch5_after": [
+  {
+   "who": "seoha",
+   "text": "가. 유나 데리러. 난 여기 있어."
+  }
+ ],
+ "ch5_not_yet": [
+  {
+   "who": "raon",
+   "text": "정거장 연결교가 잠겨 있다. 저 덩치부터 치워야 해."
+  }
+ ],
+ "haeun_ch5_heal": [
+  {
+   "who": "haeun",
+   "text": "또 왔네. 가만있어 봐.",
+   "do": [
+    "heal"
+   ]
+  }
+ ]
+}

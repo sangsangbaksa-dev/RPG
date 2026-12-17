@@ -1,0 +1,46 @@
+name: 궤도 정거장
+floor: ,
+
+[markers]
+A spawn
+C spawn
+1 checkpoint
+K checkpoint
+2 npc 4 noodle_ch6 id=noodle
+3 trigger ch6_arrive
+4 chest memory_core 1
+5 chest memory_core 1
+6 chest memory_core 1
+7 trigger ch6_echoes
+8 chest medkit 2
+9 terminal airlock 8 flag=ch6_airlock req=quest:ch6_mother
+T trigger ch6_airlock_near
+D door flag=ch6_airlock hint=ch6_airlock_door
+X exit ch6_memory A
+Q sign sign_ch6_station
+
+[grid]
+MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+M,,,,,,,,,,MMM,,,,,,,,,,,MMMMM,,,,,,,,,,,,uM,,,,,,,,uM
+M,,,,,,,,2,WMM,a,,,4,,,,,WMMMW,,cc,,,,d,,6,M,,,,,,,,,M
+M,,A,,3,,,,MMM,,,,,,d,,,,MMMMM,,,,a,,,,,,,,M,,,,,,,,,M
+M,,,,,,,,,,MMM,,cc,,,,,a,MMMMM,m,,,,,,,,c,,M,,,9,,,,,M
+M,,,,1,,,,,WMM,,,,,,,,,,,MMMMM,,,,,,,,,,,,,M,,,,,,,,,M
+M,,,,,,,,,,MMMMMMMM,MMMMMMMMMMMMMMMM,MMMMMMM,,,,,,a,,M
+M,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,M,,,,,,,,,M
+M,,,,,,,,,,,,,,,,,,,,,,,,,7,d,,,,,,,,,,,a,,,,T,,,,,,,M
+M,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,M
+MMMMMMMMM,MMMMMMMMMMMMMMMM,MMMMMMMMMMMMMMMMM,,,,,,,,,M
+MMMMMMMMM,MMMMMMMMMMMMMMMM,MMMMMMMMMMMMMMMMM,,K,,,,,,M
+MMMu,,,,,,,,,,,,MM_________________MMMMMMMMM,,,,,,,,,M
+MMM,,,,,,,,,,,,,MM_________________MMMMMMMMM,,,,,,,,,M
+MMM,,,,,,,,,,a,,MM____H_______H____MMMMMMMMMMMMMDMMMMM
+MMM,,cc,,,,,,,,,MM_________________MMMMMMMMM,,,,,,,,,M
+MMM,,,,,,,,,,,,,MM__Q______________MMMMMMMMM,,,,,,,,,M
+MMM,,,,,,,,,,,,,MM_________________MMMMMMMMM,,,,,,,,,M
+MMM,,,,,d,,,c,,,MM____H_______H____MMMMMMMMM,,,,,,,,,M
+MMM,,,,,,,,,,,,,MM_______________8_MMMMMMMMM,,,,C,,,,M
+MMM,5,,,,,,m,,,,MM_________________MMMMMMMMM,,,,,,,,,M
+MMM,,,,,,,,,,,,,MMMWWWWWWWWWWWWWWWMMMMMMMMMM,,,,X,,,,M
+MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM,,,,,,,,,M
+MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
