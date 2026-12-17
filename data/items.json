@@ -1,0 +1,19 @@
+{
+  "medkit":        {"name": "응급키트", "icon": 0, "type": "consumable", "heal": 35, "desc": "R로 사용. 체력 35 회복."},
+  "energy_cell":   {"name": "에너지 셀", "icon": 1, "type": "material", "desc": "고철상에게 팔린다."},
+  "data_shard":    {"name": "데이터 조각", "icon": 3, "type": "key", "desc": "누군가의 기억이 들어 있다."},
+  "keycard":       {"name": "출입 카드", "icon": 4, "type": "key", "desc": "해민 보안 구역용."},
+  "shock_baton":   {"name": "전기 봉", "icon": 5, "type": "melee", "starter": true, "damage": 14, "cooldown": 0.32, "range": 20, "knockback": 90},
+  "pulse_pistol":  {"name": "펄스 권총", "icon": 6, "type": "gun", "starter": true, "damage": 8, "cooldown": 0.2, "energy": 6, "speed": 260, "spread": 0.04},
+  "rail_rifle":    {"name": "레일 라이플", "icon": 7, "type": "gun", "damage": 30, "cooldown": 0.65, "energy": 22, "speed": 460, "pierce": true},
+  "scatter_gun":   {"name": "산탄 방출기", "icon": 14, "type": "gun", "damage": 7, "cooldown": 0.5, "energy": 16, "speed": 230, "pellets": 5, "spread": 0.35},
+  "mono_blade":    {"name": "단분자 칼", "icon": 12, "type": "melee", "damage": 24, "cooldown": 0.28, "range": 24, "knockback": 60},
+  "armor_vest":    {"name": "방탄 조끼", "icon": 8, "type": "material", "desc": "고철상에게 팔린다."},
+  "emp_grenade":   {"name": "EMP 수류탄", "icon": 9, "type": "consumable", "desc": "Q로 투척. 기계를 멈춘다."},
+  "implant_chip":  {"name": "임플란트 칩", "icon": 10, "type": "key", "desc": "시술소에서 쓸 수 있다."},
+  "noodle_bowl":   {"name": "합성 라면", "icon": 11, "type": "consumable", "heal": 20, "desc": "R로 사용. 체력 20 회복."},
+  "scrap_metal":   {"name": "고철", "icon": 12, "type": "material", "desc": "흔하다."},
+  "encrypted_drive": {"name": "암호 드라이브", "icon": 13, "type": "key", "desc": "서하가 찾던 것."},
+  "drone_part":    {"name": "드론 부품", "icon": 14, "type": "material", "desc": "덕배 영감이 모은다."},
+  "memory_core":   {"name": "기억 코어", "icon": 15, "type": "key", "desc": "MOTHER의 일부."}
+}

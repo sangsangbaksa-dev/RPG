@@ -1,0 +1,82 @@
+{
+  "ch1_intro": [
+    {"who": "raon", "text": "비가 사흘째다. 시장 바닥에 물이 발목까지 찼다.", "do": ["give:data_shard:1"]},
+    {"who": "raon", "text": "오늘 배달은 하나. 덕배 영감 가게로 가는 작은 조각 하나. 보낸 사람도, 받는 사람도 이름이 없다."},
+    {"who": "radio", "text": "라온, 들리냐? 펌프가 또 죽었다. 물건 들고 가게로 와. 북쪽, 간판 파란 데."}
+  ],
+  "deokbae": {"variants": [
+    {"req": "ch1_done", "id": "deokbae_after"},
+    {"req": "quest:ch1_power:done", "id": "deokbae_go"},
+    {"req": "ch1_power", "id": "deokbae_report"},
+    {"req": "quest:ch1_power", "id": "deokbae_wait"},
+    {"req": "", "id": "deokbae_first"}
+  ]},
+  "deokbae_first": [
+    {"who": "deokbae", "text": "왔냐. 물건은… 그래, 그거다. 이리 줘봐."},
+    {"who": "deokbae", "text": "…이거 해민 암호다. 누가 이런 걸 택배로 보내. 미쳤지."},
+    {"who": "raon", "text": "안에 뭐가 들었는데요?"},
+    {"who": "deokbae", "text": "기억. 사람 머릿속에서 떼어낸 거. 지금은 그 얘기할 때가 아니고, 펌프부터 살려야 돼. 이대로면 내 가게가 수족관 된다."},
+    {"who": "deokbae", "text": "동쪽 창고에 펌프 단말기가 있다. 파이프 왕 패거리가 비번을 바꿔놨을 거야. 네가 좀 뚫어."},
+    {"who": "deokbae", "text": "아, 그리고 드론 부품 굴러다니는 거 보이면 좀 주워 와라. 값은 쳐줄게.", "do": ["quest:ch1_power", "quest:ch1_parts"]}
+  ],
+  "deokbae_wait": [
+    {"who": "deokbae", "text": "창고는 동쪽. 물 건너서 위로 올라가면 있다. 단말기 앞에서 E."}
+  ],
+  "deokbae_report": [
+    {"who": "deokbae", "text": "들린다, 펌프 소리. 잘했다."},
+    {"who": "deokbae", "text": "근데 파이프 왕 놈이 가만 안 있을 거다. 그놈이 양수장을 틀어쥐고 시장에 물값을 받아먹었거든."},
+    {"who": "deokbae", "text": "남동쪽 문으로 나가면 뒷골목이다. 수문 밸브 열고 양수장으로 들어가. 그 조각은… 끝나고 다시 보자."}
+  ],
+  "deokbae_go": [
+    {"who": "deokbae", "text": "뒷골목은 남동쪽이다. 쥐 조심하고.", "req": "!ch1_done"},
+    {"who": "deokbae", "text": "부품은 가져왔냐?", "req": "quest:ch1_parts,!quest:ch1_parts:done"}
+  ],
+  "deokbae_after": [
+    {"who": "deokbae", "text": "물이 빠지니까 시장 냄새가 돌아왔다. 좋은 건지 나쁜 건지."},
+    {"who": "deokbae", "text": "조각은 하층도시 서하한테 가져가. 해민 암호 푸는 데는 걔가 제일이다."}
+  ],
+  "kkangtong": {"variants": [
+    {"req": "quest:ch1_rats:done", "id": "kkangtong_done"},
+    {"req": "quest:ch1_rats", "id": "kkangtong_wait"},
+    {"req": "", "id": "kkangtong_first"}
+  ]},
+  "kkangtong_first": [
+    {"who": "kkangtong", "text": "형, 아니 누나? 아무튼 배달부! 뒷골목에 쥐들이 또 커졌어. 개만 해."},
+    {"who": "kkangtong", "text": "여덟 마리만 잡아주면 내가 아끼던 거 줄게. 진짜 아끼던 거.", "choices": [
+      {"text": "알았어, 잡아줄게.", "do": ["quest:ch1_rats"]},
+      {"text": "나중에.", "do": ["end"]}
+    ]}
+  ],
+  "kkangtong_wait": [{"who": "kkangtong", "text": "몇 마리 잡았어? 여덟 마리야, 여덟."}],
+  "kkangtong_done": [{"who": "kkangtong", "text": "EMP 그거 진짜 아끼던 거다. 드론한테 던지면 픽 하고 떨어져."}],
+  "sign_market": [{"who": "sys", "text": "'물값 1회 5크레딧. — 파이프 왕' 누군가 그 위에 '도둑놈'이라고 긁어놨다."}],
+  "market_gate_locked": [{"who": "raon", "text": "펌프부터 살려야 한다. 영감님 가게가 먼저다."}],
+  "alley_valve_locked": [{"who": "raon", "text": "수문이 닫혀 있다. 근처 밸브 단말기를 찾아야 해."}],
+  "pump_not_yet": [{"who": "raon", "text": "아직 끝나지 않았다."}],
+  "ch1_alley_enter": [
+    {"who": "raon", "text": "벽에 물값 영수증이 덕지덕지 붙어 있다. 이 골목은 전부 파이프 왕 거다."}
+  ],
+  "haeun_ch1": {"variants": [
+    {"req": "haeun_met", "id": "haeun_again"},
+    {"req": "", "id": "haeun_first"}
+  ]},
+  "haeun_first": [
+    {"who": "haeun", "text": "다쳤어? 여기 앉아. 돈은 됐어, 어차피 이 동네엔 돈 있는 사람이 없어.", "do": ["heal", "flag:haeun_met", "give:medkit:1"]},
+    {"who": "haeun", "text": "파이프 왕 패거리한테 맞은 애들 꿰매는 게 내 일과야. 끝내줄 거면 확실히 끝내줘."}
+  ],
+  "haeun_again": [{"who": "haeun", "text": "또 왔네. 가만있어 봐.", "do": ["heal"]}],
+  "shadow_ch1": [
+    {"who": "shadow", "text": "그거, 해민 조각이지? 냄새가 나."},
+    {"who": "shadow", "text": "요즘 해민이 '클라우드'에서 기억 몇 개를 잃어버렸다더라. 찾는 사람이 많을 거야. 조심해, 배달부."}
+  ],
+  "ch1_boss_intro": [
+    {"who": "sys", "text": "거대한 그림자가 펌프 사이에서 몸을 일으킨다."},
+    {"who": "sys", "text": "파이프 왕: 물값도 안 내고 들어온 게 너냐? 이 동네 물은 다 내 거다!"},
+    {"who": "raon", "text": "비는 공짜로 오던데."}
+  ],
+  "ch1_after_boss": [
+    {"who": "raon", "text": "양수장이 조용해졌다. 시장으로 흘러가던 물길이 열린다."},
+    {"who": "raon", "text": "주머니 속 조각이 따뜻하다. 아니, 빛나고 있다. 누군가의 웃음소리가 잠깐 들렸다. 아이 목소리."},
+    {"who": "radio", "text": "라온, 끝났으면 동쪽 배수로 타고 하층도시로 내려가. 서하가 기다린다."}
+  ]
+}

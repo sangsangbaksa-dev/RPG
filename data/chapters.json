@@ -1,0 +1,10 @@
+{
+  "chapters": [
+    {"id": 1, "title": "침수 시장", "maps": ["ch1_market", "ch1_alleys", "ch1_pumpworks"]},
+    {"id": 2, "title": "하층도시", "maps": ["ch2_undercity", "ch2_tunnels", "ch2_outpost"]},
+    {"id": 3, "title": "해민 아콜로지", "maps": ["ch3_lobby", "ch3_offices", "ch3_labs"]},
+    {"id": 4, "title": "서버의 바다", "maps": ["ch4_dock", "ch4_racks", "ch4_core"]},
+    {"id": 5, "title": "궤도 승강기", "maps": ["ch5_base", "ch5_shaft", "ch5_platform"]},
+    {"id": 6, "title": "MOTHER", "maps": ["ch6_station", "ch6_memory", "ch6_heart"]}
+  ]
+}

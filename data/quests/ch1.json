@@ -1,0 +1,20 @@
+{
+  "ch1_power": {"title": "물이 빠지지 않는 시장", "main": true, "steps": [
+    {"type": "hack", "target": "pump", "text": "동쪽 창고의 펌프 단말기를 해킹"},
+    {"type": "talk", "target": "deokbae", "text": "덕배 영감에게 돌아가기"}
+  ], "reward": {"credits": 40, "xp": 30}, "next": "ch1_pipeking"},
+  "ch1_pipeking": {"title": "파이프 왕", "main": true, "steps": [
+    {"type": "reach", "target": "ch1_alleys", "text": "남동쪽 문으로 뒷골목에 들어가기"},
+    {"type": "hack", "target": "valve", "text": "뒷골목 수문 밸브 열기"},
+    {"type": "reach", "target": "ch1_pumpworks", "text": "양수장으로"},
+    {"type": "kill", "target": "pipe_king", "text": "파이프 왕 쓰러뜨리기"}
+  ], "reward": {"credits": 80, "xp": 60, "flag": "ch1_done"}, "next": "ch2_seoha"},
+  "ch1_rats": {"title": "깡통의 부탁", "steps": [
+    {"type": "kill", "target": "rat", "count": 8, "text": "뒷골목 변이 쥐 처치"},
+    {"type": "talk", "target": "kkangtong", "text": "깡통에게 알려주기"}
+  ], "reward": {"credits": 30, "xp": 25, "items": {"emp_grenade": 1}}},
+  "ch1_parts": {"title": "영감의 고물 수집", "steps": [
+    {"type": "collect", "target": "drone_part", "count": 3, "text": "드론 부품 모으기"},
+    {"type": "talk", "target": "deokbae", "text": "덕배 영감에게 가져가기"}
+  ], "reward": {"credits": 70, "xp": 30, "items": {"medkit": 1}}}
+}

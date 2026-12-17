@@ -1,0 +1,14 @@
+{
+  "stock": [
+    {"id": "medkit", "name": "응급키트", "price": 25, "kind": "item", "desc": "체력 35 회복"},
+    {"id": "noodle_bowl", "name": "합성 라면", "price": 10, "kind": "item", "desc": "체력 20 회복"},
+    {"id": "emp_grenade", "name": "EMP 수류탄", "price": 40, "kind": "item", "desc": "주변 기계 정지", "requires": "ch1_boss_down"},
+    {"id": "kinetic_legs", "name": "운동 증폭 다리", "price": 120, "kind": "implant", "desc": "이동 속도 +12%"},
+    {"id": "cell_regulator", "name": "셀 조절기", "price": 160, "kind": "implant", "desc": "에너지 회복 +55%", "requires": "ch2_boss_down"},
+    {"id": "dermal_plating", "name": "피하 장갑", "price": 220, "kind": "implant", "desc": "최대 체력 +25, 피해 -15%", "requires": "ch2_boss_down"},
+    {"id": "neural_overclock", "name": "신경 오버클럭", "price": 320, "kind": "implant", "desc": "모든 피해 +20%", "requires": "ch4_boss_down"},
+    {"id": "scatter_gun", "name": "산탄 방출기", "price": 180, "kind": "item", "desc": "근거리 산탄총", "requires": "ch2_boss_down"},
+    {"id": "rail_rifle", "name": "레일 라이플", "price": 300, "kind": "item", "desc": "관통하는 고위력 탄", "requires": "ch3_done"},
+    {"id": "mono_blade", "name": "단분자 칼", "price": 260, "kind": "item", "desc": "빠르고 강한 근접 무기", "requires": "ch4_boss_down"}
+  ]
+}

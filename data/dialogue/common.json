@@ -1,0 +1,12 @@
+{
+  "_names": {"raon": "라온", "deokbae": "덕배 영감", "kkangtong": "깡통", "seoha": "서하", "yoon": "윤 경위",
+    "noodle": "누들봇", "monk": "무명 스님", "haeun": "하은", "shadow": "그림자", "mother": "MOTHER", "sys": "", "radio": "무전"},
+  "_portraits": {"raon": 0, "deokbae": 1, "kkangtong": 2, "seoha": 3, "yoon": 4, "noodle": 5, "monk": 6, "haeun": 7, "shadow": 8, "mother": 9},
+  "noodle": [
+    {"who": "noodle", "text": "어서 오세요. 오늘의 국물은 '진짜 돼지뼈 맛' 합성 육수입니다. 진짜는 아닙니다.", "choices": [
+      {"text": "물건 좀 보자.", "do": ["shop"]},
+      {"text": "됐어.", "do": ["end"]}
+    ]}
+  ],
+  "door_locked": [{"who": "sys", "text": "잠겨 있다. 어딘가에서 전원이나 권한을 얻어야 한다."}]
+}
