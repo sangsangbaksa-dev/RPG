@@ -15,6 +15,7 @@ try {
   renderer = new (globalThis.__n47Renderer || THREE.WebGLRenderer)({ canvas, antialias: false, powerPreference: 'low-power' });
 } catch (e) {
   $('nogl').hidden = false;
+  $('title').hidden = true;
   throw e;
 }
 const QUALITY = { low: 0.6, mid: 0.8, high: 1.0 };
