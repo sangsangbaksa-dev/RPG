@@ -1,0 +1,295 @@
+{
+ "id": "mapo_market",
+ "name": "옛 마포 시장",
+ "music": "town",
+ "dark": false,
+ "rows": [
+  "############################################",
+  "############################################",
+  "##BBWBBBBWBBBBWBBBBWBBBBWBBBBWBBBBWBBBBWBB##",
+  "##BBBBBBBBBBBPBBBBBBBBBBBBBBBBCBBBBBBBBBBB##",
+  "##:::::::::::::::::::::::::::x::::::::::::##",
+  "##::::kkkkkkk:::kkkkkkk:::kkkkkkk:::::::::##",
+  "##:::::::::::::::::::::::::::::::x::::::::##",
+  "##::::::::::::::::::::::::::::::::::::::::##",
+  "##::::::::::::::::::::::::::::::::::::::::.D",
+  "##::::::::::::::::::::::::::::::::::::::::##",
+  "##:::::::::::::::::x::::::::::::::::::::::##",
+  "##::::::::::::::::::::::::::::::::::::::::##",
+  "##:x::::::::::::::::::::::::::::::::::::::##",
+  "##________________________________________##",
+  "##___________________________________i___i##",
+  "##_______i______i_________________________##",
+  "##::::::::::::x::::::::::x::::::::::::::::##",
+  "##:::x:::::::::::::x::::::::::::::::::::::##",
+  "##::::::::::::::::::::::::::::::::::::::::##",
+  "##:::::::::v::::::::::::::::::::::::::::::##",
+  "::::::::::::::::::::::::::::::::::::::::::##",
+  "##:::::v::::::::::::::::::::::::::::::::::##",
+  "##:::::::::::::::::::::::v::::::::::::::::##",
+  "##::::::::::::::::::::::::::::::::::::::::##",
+  "##BBBBWBBBBBBBB:::::::::::::::BBBBBWBBBBBB##",
+  "##BBBBBBBBBBBBB:::::::::::::::BBBBBBBBBBBB##",
+  "##BBBBBBBBBBBBB:::::::::::::::BBBBBBBBBBBB##",
+  "##BBBBBBBBBBBBB:::::::::::::::BBBBBBBBBBBB##",
+  "#####################:::####################",
+  "######################:#####################"
+ ],
+ "player_start": [
+  22,
+  28
+ ],
+ "npcs": [
+  {
+   "id": "hwang",
+   "name": "황 회장",
+   "sprite": "npc_woman",
+   "x": 21,
+   "y": 9,
+   "dialog": [
+    {
+     "if": {
+      "quest_done": "mq05"
+     },
+     "id": "hw_after"
+    },
+    {
+     "if": {
+      "quest_ready": "mq05"
+     },
+     "id": "hw_vine_report"
+    },
+    {
+     "if": {
+      "quest_active": "mq05"
+     },
+     "id": "hw_vine_wait"
+    },
+    {
+     "if": {
+      "quest_ready": "mq04"
+     },
+     "id": "hw_fuse_report"
+    },
+    {
+     "if": {
+      "quest_active": "mq04"
+     },
+     "id": "hw_fuse_wait"
+    },
+    {
+     "if": {
+      "quest_active": "mq03"
+     },
+     "id": "hw_meet"
+    },
+    {
+     "id": "hw_default"
+    }
+   ],
+   "wander": false
+  },
+  {
+   "id": "noodle_park",
+   "name": "박 사장",
+   "sprite": "npc_man",
+   "x": 9,
+   "y": 6,
+   "dialog": [
+    {
+     "if": {
+      "quest_done": "s04"
+     },
+     "id": "s04_done"
+    },
+    {
+     "if": {
+      "quest_ready": "s04"
+     },
+     "id": "s04_ready"
+    },
+    {
+     "if": {
+      "quest_active": "s04"
+     },
+     "id": "s04_active"
+    },
+    {
+     "id": "s04_offer"
+    }
+   ],
+   "wander": false
+  },
+  {
+   "id": "guard_kang",
+   "name": "강 씨",
+   "sprite": "npc_guard",
+   "x": 38,
+   "y": 10,
+   "dialog": [
+    {
+     "if": {
+      "quest_done": "s05"
+     },
+     "id": "s05_done"
+    },
+    {
+     "if": {
+      "quest_ready": "s05"
+     },
+     "id": "s05_ready"
+    },
+    {
+     "if": {
+      "quest_active": "s05"
+     },
+     "id": "s05_active"
+    },
+    {
+     "id": "s05_offer"
+    }
+   ],
+   "wander": false
+  },
+  {
+   "id": "minjae",
+   "name": "민재",
+   "sprite": "npc_hacker",
+   "x": 34,
+   "y": 20,
+   "dialog": [
+    {
+     "if": {
+      "quest_done": "s06"
+     },
+     "id": "s06_done"
+    },
+    {
+     "if": {
+      "quest_ready": "s06"
+     },
+     "id": "s06_ready"
+    },
+    {
+     "if": {
+      "quest_active": "s06"
+     },
+     "id": "s06_active"
+    },
+    {
+     "id": "s06_offer"
+    }
+   ],
+   "wander": true
+  },
+  {
+   "id": "monk_haeun",
+   "name": "해운 스님",
+   "sprite": "npc_monk",
+   "x": 6,
+   "y": 19,
+   "dialog": [
+    {
+     "if": {
+      "quest_done": "s07"
+     },
+     "id": "s07_done"
+    },
+    {
+     "if": {
+      "quest_ready": "s07"
+     },
+     "id": "s07_ready"
+    },
+    {
+     "if": {
+      "quest_active": "s07"
+     },
+     "id": "s07_active"
+    },
+    {
+     "id": "s07_offer"
+    }
+   ],
+   "wander": false
+  },
+  {
+   "id": "mapo_merchant",
+   "name": "고 씨네 잡화",
+   "sprite": "npc_merchant",
+   "x": 19,
+   "y": 6,
+   "dialog": [
+    {
+     "id": "mapo_shop_talk"
+    }
+   ],
+   "wander": false
+  },
+  {
+   "id": "mapo_doctor",
+   "name": "약방 할아버지",
+   "sprite": "npc_doctor",
+   "x": 29,
+   "y": 6,
+   "dialog": [
+    {
+     "id": "mapo_heal"
+    }
+   ],
+   "wander": false
+  }
+ ],
+ "enemies": [],
+ "exits": [
+  {
+   "x": 22,
+   "y": 29,
+   "to": "canal_road",
+   "tx": 40,
+   "ty": 1
+  },
+  {
+   "x": 43,
+   "y": 8,
+   "to": "greenhouse",
+   "requires_flag": "greenhouse_open",
+   "locked_text": "온실 문에 녹슨 전자 자물쇠가 걸려 있다. 출입 카드가 있어야 한다.",
+   "tx": 1,
+   "ty": 15
+  },
+  {
+   "x": 0,
+   "y": 20,
+   "to": "landfill_camp",
+   "requires_flag": "vine_down",
+   "locked_text": "남쪽 매립지로 가는 길. 황 회장이 '아직 아니다' 하고 줄을 쳐 놨다.",
+   "tx": 38,
+   "ty": 12
+  }
+ ],
+ "chests": [
+  {
+   "id": "mapo_c1",
+   "x": 40,
+   "y": 22,
+   "item": "fuse",
+   "n": 1
+  },
+  {
+   "id": "mapo_c2",
+   "x": 3,
+   "y": 22,
+   "item": "ration",
+   "n": 3
+  }
+ ],
+ "signs": [
+  {
+   "x": 22,
+   "y": 12,
+   "text": "옛 마포 농수산물시장. 지금은 물 위 시장."
+  }
+ ],
+ "triggers": []
+}

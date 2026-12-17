@@ -1,0 +1,32 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+config/name="잔광 2100"
+config/description="2100년 서울, 물에 잠긴 도시의 도트 액션 RPG"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.3")
+config/icon="res://assets/sprites/chars/player1.png"
+
+[autoload]
+DB="*res://scripts/db.gd"
+G="*res://scripts/game.gd"
+Net="*res://scripts/net.gd"
+
+[display]
+window/size/viewport_width=320
+window/size/viewport_height=180
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="viewport"
+window/stretch/scale_mode="integer"
+
+[gui]
+theme/custom_font="res://assets/fonts/Galmuri9.ttf"
+theme/default_font_antialiasing=0
+theme/default_font_hinting=0
+
+[rendering]
+textures/canvas_textures/default_texture_filter=0
+2d/snap/snap_2d_transforms_to_pixel=true
+environment/defaults/default_clear_color=Color(0.04,0.06,0.1,1)

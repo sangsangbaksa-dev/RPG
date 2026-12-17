@@ -1,0 +1,10 @@
+# Godot 4
+.godot/
+# *.import 파일은 리소스 설정이라 커밋한다.
+
+# 내보내기 결과
+build/
+
+# Python
+__pycache__/
+*.pyc

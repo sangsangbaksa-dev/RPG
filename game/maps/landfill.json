@@ -1,0 +1,170 @@
+{
+ "id": "landfill",
+ "name": "남쪽 매립지",
+ "music": "wild",
+ "dark": false,
+ "rows": [
+  "rrrrrrrrrrrrrrrrrrrrsrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+  "rrrrrrrrrrrrrrrrrrrrsrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+  "rrssssusssssssrsssssssssssssrssssssssssssrssssssssssrr",
+  "rrssssssssssssssssssssssssssssssssssssssssusssssssssrr",
+  "rrssssssssusssssssssssssssssssssssssssssssususssssssrr",
+  "rrsssssssssssssssssssrssssssssssssssssssssssrsssssrsrr",
+  "rrsssrssrcsssssssssssssssssssssssrssRRRRRRRRRRRRRsssrr",
+  "rrsssssssssssssssssssssssssssssssussssssssssssssssssrr",
+  "rrssssssssRRRRRRRRRRRRRRRsssssssssssssssssssssssssssrr",
+  "rrssssssssrssssssssssssssssssrssssssssssssssssssssssrr",
+  "rrsussssssrsssssssssssssssssssssssssssusssssssssssssrr",
+  "rrssssssrsssscssssssssssssssssssssssssssssssssssrsssrr",
+  "rrssssssssssssssssssssssssssssssrsssssssssssssssrrssrr",
+  "rrsssssssssssssssssssusrusssssssssssusssssssssssssssrr",
+  "rrsssssssssssssssssssssssssscsRsssssssssscssssssssssrr",
+  "rrsussssssssssrsssssssssssssssRssussssssssssssssssssrr",
+  "rrssssssssssssssssssssssssssssRsssssssssssssssrsssssrr",
+  "rrsssssssssussssssssssssssssusRsssssssssssssrsssssssrr",
+  "rrssssssssssssusssssssssssssssRssssssrssssscsssusssrrr",
+  "rrsssusssssssrssssssssrsssssssRsssssssssssssssssssssrr",
+  "rrssssRRRRRRRRRRRRRsssssssssssRsssssssssuuuuuuussussrr",
+  "rrsssssssssussssssssssssssssssRsssssssssuuuuuuusssssrr",
+  "rrssssssssrsssssscssssssssssssRscsssssrsuuuuuuurssssrr",
+  "rrsssssussssssssssssssssssssssRsssssssssuuuuuuusssssrr",
+  "rrsssssssssussusssssssssssssssRsrsssssssuuuuuuusssssrr",
+  "rrsssssssssssssssssssssssssrssRssrssssssssssssssssssrr",
+  "rrsssssssssssssssscsssrsssssssRsssssssssssssssssssssss",
+  "rrsssssssssssssssssrrssssssssssssssrssssssssssssssssrr",
+  "rrsrrssssssssssssssssssrssssssssrsssssssssrsrsssssssrr",
+  "rrrsssssssssssssssssssssssssssssssssssssssusssssssssrr",
+  "rrssssssssssssssrsssssssssssssssusssssssssssrsssssssrr",
+  "rrsssssssssssssssrssssssssssssssssssssssssssssssssssrr",
+  "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+  "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr"
+ ],
+ "player_start": [
+  20,
+  1
+ ],
+ "npcs": [],
+ "enemies": [
+  {
+   "type": "sand_worm",
+   "x": 12,
+   "y": 14
+  },
+  {
+   "type": "sand_worm",
+   "x": 28,
+   "y": 28
+  },
+  {
+   "type": "sand_worm",
+   "x": 44,
+   "y": 10
+  },
+  {
+   "type": "sand_worm",
+   "x": 40,
+   "y": 28
+  },
+  {
+   "type": "dune_scav",
+   "x": 24,
+   "y": 4
+  },
+  {
+   "type": "dune_scav",
+   "x": 8,
+   "y": 26
+  },
+  {
+   "type": "dune_scav",
+   "x": 34,
+   "y": 20
+  },
+  {
+   "type": "dune_scav",
+   "x": 48,
+   "y": 16
+  },
+  {
+   "type": "dune_scav",
+   "x": 18,
+   "y": 12
+  },
+  {
+   "type": "raider_gunner",
+   "x": 26,
+   "y": 22
+  },
+  {
+   "type": "raider_gunner",
+   "x": 38,
+   "y": 8
+  },
+  {
+   "type": "raider_gunner",
+   "x": 46,
+   "y": 30
+  },
+  {
+   "type": "raider_chief",
+   "x": 48,
+   "y": 24
+  }
+ ],
+ "exits": [
+  {
+   "x": 20,
+   "y": 0,
+   "to": "landfill_camp",
+   "tx": 20,
+   "ty": 24
+  },
+  {
+   "x": 53,
+   "y": 26,
+   "to": "landfill_pit",
+   "requires_flag": "pit_route",
+   "locked_text": "구덩이로 내려가는 비탈. 곽 대장 말로는 아직 모래가 덜 굳었다.",
+   "tx": 1,
+   "ty": 11
+  }
+ ],
+ "chests": [
+  {
+   "id": "land_c1",
+   "x": 4,
+   "y": 30,
+   "item": "stim",
+   "n": 2
+  },
+  {
+   "id": "land_c2",
+   "x": 50,
+   "y": 3,
+   "item": "big_battery",
+   "n": 2
+  },
+  {
+   "id": "land_c3",
+   "x": 14,
+   "y": 4,
+   "item": "scrap",
+   "n": 5
+  },
+  {
+   "id": "land_c4",
+   "x": 3,
+   "y": 3,
+   "item": "armor_light",
+   "n": 1
+  }
+ ],
+ "signs": [
+  {
+   "x": 21,
+   "y": 3,
+   "text": "매립 3구역. 2070년대 서울 쓰레기, 여기서 잠듦."
+  }
+ ],
+ "triggers": []
+}

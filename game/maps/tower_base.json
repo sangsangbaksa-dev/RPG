@@ -1,0 +1,253 @@
+{
+ "id": "tower_base",
+ "name": "기상탑 앞 광장",
+ "music": "town",
+ "dark": false,
+ "rows": [
+  "RRRRRRRRRRRRRRRRRRRRRDRRRRRRRRRRRRRRRRRRRR",
+  "RRRRRRRRRRRRXXXXXXXXXoXXXXXXXXXRRRRRRRRRRR",
+  "RR:x::::::::XCXXXXXXXoXXXXXXXCX:::::::::RR",
+  "RR::::::::::XXXXXXXXXoXXXXXXXXX:::::::::RR",
+  "RR::::::x::::::::::::::::::::::i:::::::iRR",
+  "RR::::::::::::::::::::::::::::::::::::::RR",
+  "RR::::::::::::::::::::::::::::::::::::::RR",
+  "RR::::::::::::::::::::::::::::::::::::::RR",
+  "RR::::::::::::::::::::::::::::::::::::::RR",
+  "RR::::::::::::::::::::::::::::::::::::::RR",
+  "RR::::::::::::hhhhhhhhhhhhhh::::::::::::RR",
+  "RR::::::::::::hhhhhhhhhhhhhh::::::::::::RR",
+  "RR::::::::::c:hhhhhhhhhhhhhh::::::::::::RR",
+  "RR::::::::::i:hhhhhhhhhhhhhh::::::::::::RR",
+  "RR::::::x:::::hhhhhhhhhhhhhh::::::::::::::",
+  "RR::::::::::::hhhhhhhhhhhhhh::::::::::::RR",
+  "RR::::::::::::hhhhhhhhhhhhhh:x::::::::i:RR",
+  "RR::::::::::x:hhhhhhhhhhhhhh::::::::::::RR",
+  "RR::::::::::::hhhhhhhhhhhhhh::::::::::::RR",
+  "RR:::::::::::::::::i::::::::::::::::::::RR",
+  "RR::::::::::::::::::::::::::::::::::::::RR",
+  "RR::::::::::::::::::::::::::::::::::::::RR",
+  "RR::::::::::::::::::::::::::::::::::::::RR",
+  "RR::::::::::::::::::::::::::::::::::::::RR",
+  "RR::::::x:::::::::::::::::i::::::::::::cRR",
+  "RR:::::c::::::::::::::::::::::::::::::::RR",
+  "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+  "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR"
+ ],
+ "player_start": [
+  40,
+  14
+ ],
+ "npcs": [
+  {
+   "id": "dr_yun",
+   "name": "윤 박사",
+   "sprite": "npc_scientist",
+   "x": 21,
+   "y": 6,
+   "dialog": [
+    {
+     "if": {
+      "quest_active": "mq14"
+     },
+     "id": "yun_final"
+    },
+    {
+     "if": {
+      "quest_active": "mq13"
+     },
+     "id": "yun_chip_wait"
+    },
+    {
+     "if": {
+      "quest_active": "mq12"
+     },
+     "id": "yun_meet"
+    },
+    {
+     "id": "yun_default"
+    }
+   ],
+   "wander": false
+  },
+  {
+   "id": "sgt_oh",
+   "name": "오 하사",
+   "sprite": "npc_guard",
+   "x": 34,
+   "y": 8,
+   "dialog": [
+    {
+     "if": {
+      "quest_done": "s14"
+     },
+     "id": "s14_done"
+    },
+    {
+     "if": {
+      "quest_ready": "s14"
+     },
+     "id": "s14_ready"
+    },
+    {
+     "if": {
+      "quest_active": "s14"
+     },
+     "id": "s14_active"
+    },
+    {
+     "id": "s14_offer"
+    }
+   ],
+   "wander": false
+  },
+  {
+   "id": "sora",
+   "name": "연구원 소라",
+   "sprite": "npc_woman",
+   "x": 8,
+   "y": 8,
+   "dialog": [
+    {
+     "if": {
+      "quest_done": "s13"
+     },
+     "id": "s13_done"
+    },
+    {
+     "if": {
+      "quest_ready": "s13"
+     },
+     "id": "s13_ready"
+    },
+    {
+     "if": {
+      "quest_active": "s13"
+     },
+     "id": "s13_active"
+    },
+    {
+     "id": "s13_offer"
+    }
+   ],
+   "wander": false
+  },
+  {
+   "id": "bori",
+   "name": "보리",
+   "sprite": "npc_kid",
+   "x": 10,
+   "y": 20,
+   "dialog": [
+    {
+     "if": {
+      "quest_done": "s15"
+     },
+     "id": "s15_done"
+    },
+    {
+     "if": {
+      "quest_ready": "s15"
+     },
+     "id": "s15_ready"
+    },
+    {
+     "if": {
+      "quest_active": "s15"
+     },
+     "id": "s15_active"
+    },
+    {
+     "id": "s15_offer"
+    }
+   ],
+   "wander": true
+  },
+  {
+   "id": "monk_dowon",
+   "name": "도원 스님",
+   "sprite": "npc_monk",
+   "x": 32,
+   "y": 21,
+   "dialog": [
+    {
+     "if": {
+      "quest_active": "s15"
+     },
+     "id": "s15_complete"
+    },
+    {
+     "if": {
+      "quest_done": "s15"
+     },
+     "id": "dowon_after"
+    },
+    {
+     "id": "dowon_default"
+    }
+   ],
+   "wander": false
+  },
+  {
+   "id": "tower_merchant",
+   "name": "보급병 최 상병",
+   "sprite": "npc_merchant",
+   "x": 6,
+   "y": 14,
+   "dialog": [
+    {
+     "id": "tower_shop_talk"
+    }
+   ],
+   "wander": false
+  },
+  {
+   "id": "tower_medic",
+   "name": "의무병 나 일병",
+   "sprite": "npc_doctor",
+   "x": 36,
+   "y": 18,
+   "dialog": [
+    {
+     "id": "tower_heal"
+    }
+   ],
+   "wander": false
+  }
+ ],
+ "enemies": [],
+ "exits": [
+  {
+   "x": 41,
+   "y": 14,
+   "to": "cryo_gate",
+   "tx": 1,
+   "ty": 12
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "to": "tower_lower",
+   "requires_flag": "tower_open",
+   "locked_text": "탑 문이 닫혀 있다. 윤 박사가 열쇠를 갖고 있다.",
+   "tx": 24,
+   "ty": 28
+  }
+ ],
+ "chests": [
+  {
+   "id": "base_c1",
+   "x": 3,
+   "y": 24,
+   "item": "stim",
+   "n": 2
+  }
+ ],
+ "signs": [
+  {
+   "x": 18,
+   "y": 9,
+   "text": "기상탑 1호. 태풍 진로 조정 시설. 2079년 준공."
+  }
+ ],
+ "triggers": []
+}

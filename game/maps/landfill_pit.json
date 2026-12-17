@@ -1,0 +1,70 @@
+{
+ "id": "landfill_pit",
+ "name": "모래 구덩이",
+ "music": "boss",
+ "dark": false,
+ "rows": [
+  "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+  "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+  "rrrrrrrsssssssssssssssssssssssrr",
+  "rrrrrrrsrsssssssssssssssssssssrr",
+  "rrrrrrrssssssssssssssssssssssrrr",
+  "rrrrrrrsssssssssssssssssssssssrr",
+  "rrrrrrrsssssssssssssssssssssssrr",
+  "rrrrrrrsssssssssssssssssssssssrr",
+  "rrrrrrrssssssssuuuuussssssssssrr",
+  "rssssssssssrsssuuuuussssssssssrr",
+  "rssssssssssssssuuuuussssssssssrr",
+  "sssssssssssssssuuuuussssssssssrr",
+  "rssssssssssssssuuuuussssssssssrr",
+  "rssssssrsssssssuuuuussssssssssrr",
+  "rrrrrrrsssssssssssssrsssssssssrr",
+  "rrrrrrrsssssssssssssssssssssssrr",
+  "rrrrrrrsssssssssssssssssssssssrr",
+  "rrrrrrrsssssssssssssssssssssssrr",
+  "rrrrrrrssssssrssrssssssssrssssrr",
+  "rrrrrrrsssssssssssssssssssssssrr",
+  "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+  "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr"
+ ],
+ "player_start": [
+  1,
+  11
+ ],
+ "npcs": [],
+ "enemies": [
+  {
+   "type": "dune_scav",
+   "x": 10,
+   "y": 4
+  },
+  {
+   "type": "dune_scav",
+   "x": 10,
+   "y": 17
+  },
+  {
+   "type": "boss_sand_titan",
+   "x": 23,
+   "y": 11
+  }
+ ],
+ "exits": [
+  {
+   "x": 0,
+   "y": 11,
+   "to": "landfill",
+   "tx": 52,
+   "ty": 26
+  }
+ ],
+ "chests": [],
+ "signs": [
+  {
+   "x": 2,
+   "y": 10,
+   "text": "여기서부터는 모래가 움직인다."
+  }
+ ],
+ "triggers": []
+}

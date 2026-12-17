@@ -1,0 +1,500 @@
+{
+ "rat_drone": {
+  "name": "쥐드론",
+  "sprite": "rat_drone",
+  "hp": 12,
+  "atk": 3,
+  "def": 0,
+  "speed": 55,
+  "xp": 2,
+  "credits": 2,
+  "ai": "melee",
+  "range": 14,
+  "cooldown": 1.2,
+  "size": 16,
+  "drops": [
+   [
+    "scrap",
+    0.3
+   ]
+  ],
+  "on_death_flag": "",
+  "boss": false
+ },
+ "scrap_bot": {
+  "name": "고철 일꾼",
+  "sprite": "scrap_bot",
+  "hp": 22,
+  "atk": 4,
+  "def": 1,
+  "speed": 35,
+  "xp": 4,
+  "credits": 4,
+  "ai": "melee",
+  "range": 14,
+  "cooldown": 1.2,
+  "size": 16,
+  "drops": [
+   [
+    "scrap",
+    0.5
+   ],
+   [
+    "fuse",
+    0.1
+   ]
+  ],
+  "on_death_flag": "",
+  "boss": false
+ },
+ "mud_crab": {
+  "name": "진흙게",
+  "sprite": "mud_crab",
+  "hp": 25,
+  "atk": 5,
+  "def": 1,
+  "speed": 30,
+  "xp": 4,
+  "credits": 3,
+  "ai": "charger",
+  "range": 14,
+  "cooldown": 1.6,
+  "size": 16,
+  "drops": [
+   [
+    "ration",
+    0.25
+   ]
+  ],
+  "on_death_flag": "",
+  "boss": false
+ },
+ "boss_pump_king": {
+  "name": "배수 펌프 관리기",
+  "sprite": "boss_pump_king",
+  "hp": 160,
+  "atk": 8,
+  "def": 2,
+  "speed": 30,
+  "xp": 45,
+  "credits": 60,
+  "ai": "boss",
+  "range": 110,
+  "cooldown": 1.4,
+  "size": 32,
+  "drops": [
+   [
+    "medkit",
+    1.0
+   ]
+  ],
+  "on_death_flag": "pump_down",
+  "boss": true
+ },
+ "raider": {
+  "name": "수로 약탈꾼",
+  "sprite": "raider",
+  "hp": 38,
+  "atk": 7,
+  "def": 1,
+  "speed": 45,
+  "xp": 6,
+  "credits": 8,
+  "ai": "melee",
+  "range": 14,
+  "cooldown": 1.2,
+  "size": 16,
+  "drops": [
+   [
+    "ration",
+    0.3
+   ],
+   [
+    "scrap",
+    0.3
+   ]
+  ],
+  "on_death_flag": "",
+  "boss": false
+ },
+ "bio_slime": {
+  "name": "생체 슬라임",
+  "sprite": "bio_slime",
+  "hp": 32,
+  "atk": 6,
+  "def": 0,
+  "speed": 25,
+  "xp": 6,
+  "credits": 4,
+  "ai": "melee",
+  "range": 14,
+  "cooldown": 1.2,
+  "size": 16,
+  "drops": [
+   [
+    "seed",
+    0.3
+   ]
+  ],
+  "on_death_flag": "",
+  "boss": false
+ },
+ "vine_beast": {
+  "name": "덩굴짐승",
+  "sprite": "vine_beast",
+  "hp": 55,
+  "atk": 9,
+  "def": 2,
+  "speed": 35,
+  "xp": 8,
+  "credits": 6,
+  "ai": "charger",
+  "range": 14,
+  "cooldown": 1.8,
+  "size": 16,
+  "drops": [
+   [
+    "seed",
+    0.15
+   ]
+  ],
+  "on_death_flag": "",
+  "boss": false
+ },
+ "spore_bat": {
+  "name": "포자 박쥐",
+  "sprite": "spore_bat",
+  "hp": 28,
+  "atk": 7,
+  "def": 0,
+  "speed": 60,
+  "xp": 6,
+  "credits": 5,
+  "ai": "ranged",
+  "range": 100,
+  "cooldown": 1.6,
+  "size": 16,
+  "drops": [],
+  "on_death_flag": "",
+  "boss": false
+ },
+ "boss_mother_vine": {
+  "name": "어머니 덩굴",
+  "sprite": "boss_mother_vine",
+  "hp": 300,
+  "atk": 12,
+  "def": 3,
+  "speed": 20,
+  "xp": 100,
+  "credits": 120,
+  "ai": "boss",
+  "range": 120,
+  "cooldown": 1.3,
+  "size": 32,
+  "drops": [
+   [
+    "stim",
+    1.0
+   ]
+  ],
+  "on_death_flag": "vine_down",
+  "boss": true
+ },
+ "sand_worm": {
+  "name": "모래벌레",
+  "sprite": "sand_worm",
+  "hp": 75,
+  "atk": 12,
+  "def": 3,
+  "speed": 50,
+  "xp": 12,
+  "credits": 8,
+  "ai": "charger",
+  "range": 14,
+  "cooldown": 2.0,
+  "size": 16,
+  "drops": [
+   [
+    "scrap",
+    0.4
+   ]
+  ],
+  "on_death_flag": "",
+  "boss": false
+ },
+ "dune_scav": {
+  "name": "모래 약탈자",
+  "sprite": "dune_scav",
+  "hp": 62,
+  "atk": 11,
+  "def": 3,
+  "speed": 45,
+  "xp": 10,
+  "credits": 12,
+  "ai": "melee",
+  "range": 14,
+  "cooldown": 1.2,
+  "size": 16,
+  "drops": [
+   [
+    "scrap",
+    0.5
+   ],
+   [
+    "medkit",
+    0.1
+   ]
+  ],
+  "on_death_flag": "",
+  "boss": false
+ },
+ "raider_gunner": {
+  "name": "약탈자 사수",
+  "sprite": "raider_gunner",
+  "hp": 55,
+  "atk": 11,
+  "def": 2,
+  "speed": 40,
+  "xp": 10,
+  "credits": 12,
+  "ai": "ranged",
+  "range": 120,
+  "cooldown": 1.5,
+  "size": 16,
+  "drops": [
+   [
+    "battery",
+    0.3
+   ]
+  ],
+  "on_death_flag": "",
+  "boss": false
+ },
+ "raider_chief": {
+  "name": "약탈자 두목",
+  "sprite": "raider_gunner",
+  "hp": 180,
+  "atk": 14,
+  "def": 5,
+  "speed": 40,
+  "xp": 35,
+  "credits": 60,
+  "ai": "charger",
+  "range": 14,
+  "cooldown": 1.6,
+  "size": 16,
+  "drops": [
+   [
+    "stim",
+    1.0
+   ]
+  ],
+  "on_death_flag": "",
+  "boss": false
+ },
+ "boss_sand_titan": {
+  "name": "모래 거인",
+  "sprite": "boss_sand_titan",
+  "hp": 520,
+  "atk": 16,
+  "def": 5,
+  "speed": 30,
+  "xp": 170,
+  "credits": 200,
+  "ai": "boss",
+  "range": 120,
+  "cooldown": 1.5,
+  "size": 32,
+  "drops": [
+   [
+    "stim",
+    1.0
+   ]
+  ],
+  "on_death_flag": "titan_down",
+  "boss": true
+ },
+ "cryo_ghoul": {
+  "name": "얼음 귀신",
+  "sprite": "cryo_ghoul",
+  "hp": 100,
+  "atk": 15,
+  "def": 5,
+  "speed": 35,
+  "xp": 16,
+  "credits": 10,
+  "ai": "melee",
+  "range": 14,
+  "cooldown": 1.2,
+  "size": 16,
+  "drops": [
+   [
+    "crystal",
+    0.35
+   ]
+  ],
+  "on_death_flag": "",
+  "boss": false
+ },
+ "frost_drone": {
+  "name": "서리 드론",
+  "sprite": "frost_drone",
+  "hp": 85,
+  "atk": 15,
+  "def": 4,
+  "speed": 50,
+  "xp": 16,
+  "credits": 10,
+  "ai": "ranged",
+  "range": 110,
+  "cooldown": 1.4,
+  "size": 16,
+  "drops": [
+   [
+    "battery",
+    0.3
+   ],
+   [
+    "data_shard",
+    0.1
+   ]
+  ],
+  "on_death_flag": "",
+  "boss": false
+ },
+ "sentry_turret": {
+  "name": "고정 포대",
+  "sprite": "sentry_turret",
+  "hp": 95,
+  "atk": 14,
+  "def": 6,
+  "speed": 0,
+  "xp": 14,
+  "credits": 8,
+  "ai": "turret",
+  "range": 130,
+  "cooldown": 1.1,
+  "size": 16,
+  "drops": [
+   [
+    "scrap",
+    0.5
+   ]
+  ],
+  "on_death_flag": "",
+  "boss": false
+ },
+ "boss_frost_warden": {
+  "name": "냉각 관리자",
+  "sprite": "boss_frost_warden",
+  "hp": 850,
+  "atk": 19,
+  "def": 7,
+  "speed": 35,
+  "xp": 240,
+  "credits": 260,
+  "ai": "boss",
+  "range": 130,
+  "cooldown": 1.3,
+  "size": 32,
+  "drops": [
+   [
+    "stim",
+    1.0
+   ]
+  ],
+  "on_death_flag": "warden_down",
+  "boss": true
+ },
+ "security_mech": {
+  "name": "탑 경비 기계",
+  "sprite": "security_mech",
+  "hp": 140,
+  "atk": 19,
+  "def": 7,
+  "speed": 40,
+  "xp": 22,
+  "credits": 15,
+  "ai": "melee",
+  "range": 14,
+  "cooldown": 1.2,
+  "size": 16,
+  "drops": [
+   [
+    "chip",
+    0.35
+   ],
+   [
+    "scrap",
+    0.4
+   ]
+  ],
+  "on_death_flag": "",
+  "boss": false
+ },
+ "storm_wisp": {
+  "name": "폭풍 정령",
+  "sprite": "storm_wisp",
+  "hp": 120,
+  "atk": 20,
+  "def": 4,
+  "speed": 65,
+  "xp": 21,
+  "credits": 12,
+  "ai": "ranged",
+  "range": 110,
+  "cooldown": 1.2,
+  "size": 16,
+  "drops": [
+   [
+    "battery",
+    0.35
+   ]
+  ],
+  "on_death_flag": "",
+  "boss": false
+ },
+ "elite_mech": {
+  "name": "개조 경비 기계",
+  "sprite": "security_mech",
+  "hp": 200,
+  "atk": 23,
+  "def": 9,
+  "speed": 45,
+  "xp": 38,
+  "credits": 40,
+  "ai": "charger",
+  "range": 14,
+  "cooldown": 1.5,
+  "size": 16,
+  "drops": [
+   [
+    "chip",
+    0.7
+   ],
+   [
+    "big_battery",
+    0.4
+   ]
+  ],
+  "on_death_flag": "",
+  "boss": false
+ },
+ "boss_storm_core": {
+  "name": "폭풍 핵",
+  "sprite": "boss_storm_core",
+  "hp": 1300,
+  "atk": 25,
+  "def": 9,
+  "speed": 25,
+  "xp": 0,
+  "credits": 0,
+  "ai": "boss",
+  "range": 140,
+  "cooldown": 1.1,
+  "size": 32,
+  "drops": [],
+  "on_death_flag": "core_down",
+  "boss": true
+ }
+}

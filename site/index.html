@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>잔광 2100</title>
+<meta name="description" content="바다에 잠긴 2100년 서울을 걷는 2D 도트 액션 RPG. 혼자, 또는 둘이서.">
+<meta name="theme-color" content="#0e1a2b">
+<link rel="preload" href="fonts/Galmuri11-subset.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="strip">
+  <p class="strip-name">잔광 2100</p>
+  <nav aria-label="페이지 안 이동">
+    <ul>
+      <li><a href="#modes">같이 하기</a></li>
+      <li><a href="#route">가는 길</a></li>
+      <li><a href="#controls">조작</a></li>
+      <li><a href="#run">실행</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <figure class="poster" id="poster">
+    <img src="img/title_bg_2x.png" width="640" height="360"
+         alt="밤의 침수된 서울. 기둥 위에 올린 집들과 판자 길 너머로 불빛이 약해진 기상탑이 서 있다.">
+    <figcaption>
+      <h1><span class="t-ko">잔광 2100</span> <span class="t-en" lang="en">Afterglow 2100</span></h1>
+      <p class="tag">2D 도트 액션 RPG. 혼자, 또는 둘이서. 3~4시간.</p>
+    </figcaption>
+  </figure>
+
+  <div class="lede">
+    <p>2100년, 바다가 한강을 타고 올라와 서울의 아래층을 가져갔다. 물빛동 사람들은 기둥 위에 집을 얹고 판자 길로 이웃집을 오가며, 거리마다 정해진 시간에만 들어오는 전기를 기다린다. 폭풍을 붙잡아 두던 기상탑의 불빛이 흔들리기 시작한 밤, 물에 잠긴 것을 건져 먹고사는 수거꾼 하나가 장비를 챙긴다.</p>
+  </div>
+
+  <section id="modes" class="block" aria-labelledby="modes-h">
+    <h2 id="modes-h">같이 하기</h2>
+    <div class="block-body">
+      <p class="intro">이야기는 세 방식 모두 같다. 둘이 할 때는 수거꾼 두 사람이 같은 길을 함께 간다.</p>
+      <dl class="modes">
+        <div class="mode">
+          <dt>
+            <span class="sprite p1" role="img" aria-label="1P 수거꾼 캐릭터"></span>
+            혼자 하기
+          </dt>
+          <dd>처음부터 끝까지 혼자 걷는다. 여섯 장, 3~4시간 분량.</dd>
+        </div>
+        <div class="mode">
+          <dt>
+            <span class="sprites">
+              <span class="sprite p1" role="img" aria-label="1P 캐릭터"></span>
+              <span class="sprite p2" role="img" aria-label="2P 캐릭터"></span>
+            </span>
+            한 화면에서 둘이서
+          </dt>
+          <dd>키보드 하나를 반으로 나눈다. 1P는 왼손 쪽, 2P는 방향키와 숫자패드. 게임패드를 꽂으면 각자 하나씩 쓰면 된다.</dd>
+        </div>
+        <div class="mode">
+          <dt>
+            <span class="sprites">
+              <span class="sprite p1" role="img" aria-label="1P 캐릭터"></span>
+              <span class="sprite p2" role="img" aria-label="2P 캐릭터"></span>
+            </span>
+            같은 공유기, 컴퓨터 두 대
+          </dt>
+          <dd>한 사람이 호스트로 방을 열고, 다른 사람이 그 컴퓨터의 IP 주소를 넣어 들어간다. 포트는 <code>24100</code>(UDP). 방화벽이 이 포트를 막고 있으면 연결되지 않는다.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="route" class="block" aria-labelledby="route-h">
+    <h2 id="route-h">가는 길</h2>
+    <div class="block-body">
+      <p class="intro">물 밑에서 시작해 구름 밑에서 끝난다. 아래 그림은 도시를 옆에서 자른 모양으로, 가장 아래가 1장이다.</p>
+      <div class="climb">
+        <ol class="route">
+          <li class="stop under">
+            <span class="ch">1장</span>
+            <h3>물빛동, 침수 지하철</h3>
+            <p>기둥 위 마을과, 그 아래 물에 잠긴 옛 지하철 터널. 등불 없이는 아무도 내려가지 않는다.</p>
+          </li>
+          <li class="stop">
+            <span class="ch">2장</span>
+            <h3>옛 마포 시장, 바이오 온실</h3>
+            <p>지붕만 물 위로 남은 시장 골목. 그 옆 온실에서는 아무도 돌보지 않는 덩굴이 유리를 밀어내고 있다.</p>
+          </li>
+          <li class="stop">
+            <span class="ch">3장</span>
+            <h3>남쪽 매립지</h3>
+            <p>떠밀려 온 고철이 산이 된 곳. 수거꾼에게는 일터고, 고장 난 드론들에게는 둥지다.</p>
+          </li>
+          <li class="stop">
+            <span class="ch">4장</span>
+            <h3>냉동 보관소</h3>
+            <p>전기가 끊긴 지 오래인데도 안쪽 칸 하나는 아직 차갑다.</p>
+          </li>
+          <li class="stop">
+            <span class="ch">5장</span>
+            <h3>기상탑 하층</h3>
+            <p>폭풍을 밀어내던 기계의 뱃속. 관리인들이 떠난 뒤로 경비 장치만 남아 교대 근무를 한다.</p>
+          </li>
+          <li class="stop top">
+            <span class="ch">6장</span>
+            <h3>기상탑 꼭대기</h3>
+            <p>바람이 가장 센 곳. 도시 전체의 불빛이 발밑에 보인다.</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="shots" class="block" aria-labelledby="shots-h">
+    <h2 id="shots-h">게임 화면</h2>
+    <div class="shots">
+      <figure><img src="img/shots/1_mulbit.png" width="320" height="180" alt="물빛동 데크 위에서 두 수거꾼이 첫 대화를 듣는 장면" loading="lazy"><figcaption>물빛동 3번 데크</figcaption></figure>
+      <figure><img src="img/shots/3_greenhouse.png" width="320" height="180" alt="바이오 온실 풀숲에서 덩굴 괴물과 마주친 장면" loading="lazy"><figcaption>바이오 온실</figcaption></figure>
+      <figure><img src="img/shots/4_landfill.png" width="320" height="180" alt="남쪽 매립지의 모래 길" loading="lazy"><figcaption>남쪽 매립지</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="controls" class="block" aria-labelledby="controls-h">
+    <h2 id="controls-h">조작</h2>
+    <div class="block-body">
+      <div class="table-wrap">
+        <table>
+          <caption>키보드 기준. 게임패드도 그대로 쓸 수 있다.</caption>
+          <thead>
+            <tr><th scope="col">동작</th><th scope="col">1P</th><th scope="col">2P (같은 키보드)</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">이동</th><td><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></td><td><kbd>↑</kbd><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd></td></tr>
+            <tr><th scope="row">근접 공격</th><td><kbd>J</kbd></td><td><kbd>숫자패드 1</kbd></td></tr>
+            <tr><th scope="row">총 쏘기 <small>에너지를 쓴다</small></th><td><kbd>K</kbd></td><td><kbd>숫자패드 2</kbd></td></tr>
+            <tr><th scope="row">대시</th><td><kbd>L</kbd></td><td><kbd>숫자패드 3</kbd></td></tr>
+            <tr><th scope="row">조사, 말 걸기</th><td><kbd>E</kbd> 또는 <kbd>Space</kbd></td><td><kbd>숫자패드 0</kbd> 또는 <kbd>Enter</kbd></td></tr>
+            <tr><th scope="row">가방</th><td><kbd>I</kbd></td><td class="shared">1P와 같이 씀</td></tr>
+            <tr><th scope="row">퀘스트 기록</th><td><kbd>Q</kbd></td><td class="shared">1P와 같이 씀</td></tr>
+            <tr><th scope="row">메뉴</th><td><kbd>Esc</kbd></td><td class="shared">1P와 같이 씀</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="run" class="block" aria-labelledby="run-h">
+    <h2 id="run-h">실행</h2>
+    <div class="block-body">
+      <p class="intro">아직 묶어 낸 실행 파일은 올리지 않았다. 지금은 Godot 편집기로 직접 연다.</p>
+      <ol class="steps">
+        <li>
+          <a href="https://godotengine.org/download/archive/4.3-stable/">Godot 4.3</a>을 설치한다. 일반판이면 된다(.NET판은 필요 없다).
+        </li>
+        <li>이 저장소를 내려받는다.</li>
+        <li>
+          저장소 폴더에서 아래 명령을 실행한다.
+          <pre><code>godot --path game</code></pre>
+          명령줄이 낯설면 Godot 프로젝트 관리자에서 <code>game/project.godot</code>를 가져와 실행해도 된다.
+        </li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>그림, 소리, 글꼴의 출처와 라이선스는 <a href="../CREDITS.md">CREDITS.md</a>에 있다. 이 페이지의 글꼴은 갈무리(Galmuri11)이며 <a href="fonts/OFL.txt">SIL 오픈 폰트 라이선스 1.1</a>을 따른다.</p>
+  <p class="aside">이 페이지는 배전 시간과 상관없이 열린다.</p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

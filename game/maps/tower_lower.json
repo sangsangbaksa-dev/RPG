@@ -1,0 +1,186 @@
+{
+ "id": "tower_lower",
+ "name": "기상탑 하층",
+ "music": "dungeon",
+ "dark": true,
+ "rows": [
+  "XXXXXXXXXXXXXXXXXXXXXXXXoXXXXXXXXXXXXXXXXXXXXXXX",
+  "XXXXXXXXXXXXXXXXXXXXXXXXoXXXXXXXXXXXXXXXXXXXXXXX",
+  "XXXXXXXXXXoooooooooooooooooooooooooooooXXXXXXXXX",
+  "XXXXXXXXXXoooooooooooooooooooooooooooooXXXXXXXXX",
+  "XXXXXXXXXXoooooooooooooooooooooooooooooXXXXXXXXX",
+  "XXXXXXXXXXoooooooooooooooooooooooooooooXXXXXXXXX",
+  "XXXXXXXXXXoooooooooooooooooooooooooooooXXXXXXXXX",
+  "XXXXXXXXXXoooooooooooooooooooooooooooooXXXXXXXXX",
+  "XXXXXX,,,,XXXXXXXXXXXXX,,,XXXXXXXXXXXX,,,,XXXXXX",
+  "XXXXXX,,XXXXXXXXXXXXXXX,,,XXXXXXXXXXXXXX,,XXXXXX",
+  "XXXXXX,,XXXXXXXXXXXXXXX,,,XXXXXXXXXXXXXX,,XXXXXX",
+  "XXXXXX,,XXXXXXXXXXXXXXX,,,XXXXXXXXXXXXXX,,XXXXXX",
+  "XXXXXX,,XXXXXXXXXXXXXXX,,,XXXXXXXXXXXXXX,,XXXXXX",
+  "XXXXXX,,XXXXXXXXXXXXXXX,,,XXXXXXXXXXXXXX,,XXXXXX",
+  "XXoooooooooooooXXXXXXXX,,,XXXXXXXXooooooooooooXX",
+  "XXoooooooooooooXXXXXXXX,,,XXXXXXXXooooooooooooXX",
+  "XXooSSSSSSSooooXXXXXXXX,,,XXXXXXXXooooooooooooXX",
+  "XXoooooooooooooXXXXXXXX,,,XXXXXXXXooSSSSSSSSooXX",
+  "XXoooooooooooooXXXXXXXX,,,XXXXXXXXooooooooooooXX",
+  "XXoooooooooooooXXXXXXXX,,,XXXXXXXXooooooooooooXX",
+  "XXooooSSSSSSSooXXXXXXXX,,,XXXXXXXXooooooooooooXX",
+  "XXoooooooooooooXXXXXXXX,,,XXXXXXXXooSSSSSSooooXX",
+  "XXoooooooooooooXXXoooooooooooooXXXooooooooooooXX",
+  "XXoooooooooooooXXXoooooooooooooXXXooooooooooooXX",
+  "XXooooooooooooo,,,ooooooooooooo,,,ooooooooooooXX",
+  "XXooooooooooooo,,,ooooooooooooo,,,ooooooooooooXX",
+  "XXoooooooooooooXXXoooooooooooooXXXooooooooooooXX",
+  "XXoooooooooooooXXXoooooooooooooXXXooooooooooooXX",
+  "XXXXXXXXXXXXXXXXXXoooooooooooooXXXXXXXXXXXXXXXXX",
+  "XXXXXXXXXXXXXXXXXXXXXXXXoXXXXXXXXXXXXXXXXXXXXXXX"
+ ],
+ "player_start": [
+  24,
+  28
+ ],
+ "npcs": [
+  {
+   "id": "robot7",
+   "name": "관리 로봇 7호",
+   "sprite": "npc_robot",
+   "x": 30,
+   "y": 4,
+   "dialog": [
+    {
+     "if": {
+      "quest_done": "mq13"
+     },
+     "id": "r7_after"
+    },
+    {
+     "if": {
+      "quest_ready": "mq13"
+     },
+     "id": "r7_report"
+    },
+    {
+     "if": {
+      "quest_active": "mq13"
+     },
+     "id": "r7_wait"
+    },
+    {
+     "id": "r7_default"
+    }
+   ],
+   "wander": false
+  }
+ ],
+ "enemies": [
+  {
+   "type": "security_mech",
+   "x": 8,
+   "y": 18
+  },
+  {
+   "type": "security_mech",
+   "x": 38,
+   "y": 24
+  },
+  {
+   "type": "security_mech",
+   "x": 24,
+   "y": 10
+  },
+  {
+   "type": "security_mech",
+   "x": 16,
+   "y": 4
+  },
+  {
+   "type": "storm_wisp",
+   "x": 40,
+   "y": 15
+  },
+  {
+   "type": "storm_wisp",
+   "x": 4,
+   "y": 24
+  },
+  {
+   "type": "storm_wisp",
+   "x": 34,
+   "y": 5
+  },
+  {
+   "type": "sentry_turret",
+   "x": 24,
+   "y": 16
+  },
+  {
+   "type": "sentry_turret",
+   "x": 12,
+   "y": 26
+  },
+  {
+   "type": "sentry_turret",
+   "x": 44,
+   "y": 19
+  },
+  {
+   "type": "elite_mech",
+   "x": 38,
+   "y": 3
+  },
+  {
+   "type": "elite_mech",
+   "x": 5,
+   "y": 15
+  }
+ ],
+ "exits": [
+  {
+   "x": 24,
+   "y": 29,
+   "to": "tower_base",
+   "tx": 21,
+   "ty": 1
+  },
+  {
+   "x": 24,
+   "y": 0,
+   "to": "tower_upper",
+   "requires_flag": "lower_restored",
+   "locked_text": "승강 통로가 멈춰 있다. 아래층 전력부터 살려야 한다.",
+   "tx": 22,
+   "ty": 26
+  }
+ ],
+ "chests": [
+  {
+   "id": "lower_c1",
+   "x": 3,
+   "y": 26,
+   "item": "chip",
+   "n": 1
+  },
+  {
+   "id": "lower_c2",
+   "x": 44,
+   "y": 26,
+   "item": "chip",
+   "n": 1
+  },
+  {
+   "id": "lower_c3",
+   "x": 11,
+   "y": 3,
+   "item": "medkit",
+   "n": 3
+  }
+ ],
+ "signs": [
+  {
+   "x": 22,
+   "y": 23,
+   "text": "하층 배전실. 정격 출력 18%. 경보 무시 중."
+  }
+ ],
+ "triggers": []
+}

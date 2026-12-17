@@ -1,0 +1,238 @@
+{
+ "id": "landfill_camp",
+ "name": "모래섬 캠프",
+ "music": "town",
+ "dark": false,
+ "rows": [
+  "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+  "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+  "RRsssssxssssssssssssssssssssssssssssssRR",
+  "RRssRRRRRRRRsssssssssssssssBWBBBBBBsssRR",
+  "RRsxRRRDRRRRsssssssssssssssBBBDBBBBsssRR",
+  "RRssssssssssssssssssssssssssssssssssssRR",
+  "RRssssssssssssssssssssssssssssssssssssRR",
+  "RRssssssssssssssssssssssssssssssssssssRR",
+  "RRsssssssssxssssssssssssssssssssssssssRR",
+  "RRssssssssssssssxsssssssssssssssssssssRR",
+  "RRssssssssssssssssssssssssscssssssssssRR",
+  "RRssssssssssssssssssssssssssssssssssssRR",
+  "________________________________________",
+  "RRssssssssssssssssssssssssssssssssscssRR",
+  "RRssssssssssssssssssssssssssssssssssssRR",
+  "RRssissssssssssssssissssssssssssssssssRR",
+  "RRssssssssssssssssssssssssssssssssssssRR",
+  "RRssssssssssssssssssssssssssskkkssssssRR",
+  "RRssssssssssssssssssssssssssssssssssssRR",
+  "RRssssssssssssxsssssssssxsssssssssssssRR",
+  "RRssssssssssssssssssssssisssssssssssssRR",
+  "RRsuuuuuuusssssssssssscsssssssssssxsssRR",
+  "RRsuuuuuuussssssssssssssssssssssssssssRR",
+  "RRsuuuuuuusssssssssssssssssssxssssssssRR",
+  "RRRRRRRRRRRRRRRRRRRRsRRRRRRRRRRRRRRRRRRR",
+  "RRRRRRRRRRRRRRRRRRRRsRRRRRRRRRRRRRRRRRRR"
+ ],
+ "player_start": [
+  38,
+  12
+ ],
+ "npcs": [
+  {
+   "id": "gwak",
+   "name": "곽 대장",
+   "sprite": "npc_guard",
+   "x": 20,
+   "y": 8,
+   "dialog": [
+    {
+     "if": {
+      "quest_done": "mq08"
+     },
+     "id": "gw_after"
+    },
+    {
+     "if": {
+      "quest_ready": "mq08"
+     },
+     "id": "gw_titan_report"
+    },
+    {
+     "if": {
+      "quest_active": "mq08"
+     },
+     "id": "gw_titan_wait"
+    },
+    {
+     "if": {
+      "quest_ready": "mq07"
+     },
+     "id": "gw_scav_report"
+    },
+    {
+     "if": {
+      "quest_active": "mq07"
+     },
+     "id": "gw_scav_wait"
+    },
+    {
+     "if": {
+      "quest_active": "mq06"
+     },
+     "id": "gw_meet"
+    },
+    {
+     "id": "gw_default"
+    }
+   ],
+   "wander": false
+  },
+  {
+   "id": "tak",
+   "name": "탁 영감",
+   "sprite": "npc_old_man",
+   "x": 8,
+   "y": 6,
+   "dialog": [
+    {
+     "if": {
+      "quest_done": "s08"
+     },
+     "id": "s08_done"
+    },
+    {
+     "if": {
+      "quest_ready": "s08"
+     },
+     "id": "s08_ready"
+    },
+    {
+     "if": {
+      "quest_active": "s08"
+     },
+     "id": "s08_active"
+    },
+    {
+     "id": "s08_offer"
+    }
+   ],
+   "wander": false
+  },
+  {
+   "id": "doctor_moon",
+   "name": "문 선생",
+   "sprite": "npc_doctor",
+   "x": 31,
+   "y": 6,
+   "dialog": [
+    {
+     "if": {
+      "quest_done": "s09"
+     },
+     "id": "s09_done"
+    },
+    {
+     "if": {
+      "quest_ready": "s09"
+     },
+     "id": "s09_ready"
+    },
+    {
+     "if": {
+      "quest_active": "s09"
+     },
+     "id": "s09_active"
+    },
+    {
+     "id": "s09_offer"
+    }
+   ],
+   "wander": false
+  },
+  {
+   "id": "captain_yeo",
+   "name": "여 선장",
+   "sprite": "npc_captain",
+   "x": 8,
+   "y": 19,
+   "dialog": [
+    {
+     "if": {
+      "quest_done": "s10"
+     },
+     "id": "s10_done"
+    },
+    {
+     "if": {
+      "quest_ready": "s10"
+     },
+     "id": "s10_ready"
+    },
+    {
+     "if": {
+      "quest_active": "s10"
+     },
+     "id": "s10_active"
+    },
+    {
+     "id": "s10_offer"
+    }
+   ],
+   "wander": false
+  },
+  {
+   "id": "camp_merchant",
+   "name": "보급 담당 은지",
+   "sprite": "npc_merchant",
+   "x": 30,
+   "y": 18,
+   "dialog": [
+    {
+     "id": "camp_shop_talk"
+    }
+   ],
+   "wander": false
+  }
+ ],
+ "enemies": [],
+ "exits": [
+  {
+   "x": 39,
+   "y": 12,
+   "to": "mapo_market",
+   "tx": 1,
+   "ty": 20
+  },
+  {
+   "x": 20,
+   "y": 25,
+   "to": "landfill",
+   "tx": 20,
+   "ty": 1
+  },
+  {
+   "x": 0,
+   "y": 12,
+   "to": "cryo_gate",
+   "requires_flag": "titan_down",
+   "locked_text": "서쪽 냉동 보관소 길. 모래 거인이 길목을 파헤쳐 놨다.",
+   "tx": 36,
+   "ty": 12
+  }
+ ],
+ "chests": [
+  {
+   "id": "camp_c1",
+   "x": 36,
+   "y": 22,
+   "item": "medkit",
+   "n": 2
+  }
+ ],
+ "signs": [
+  {
+   "x": 22,
+   "y": 13,
+   "text": "임시 캠프 '모래섬'. 물은 한 사람 하루 두 바가지."
+  }
+ ],
+ "triggers": []
+}

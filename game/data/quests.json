@@ -1,0 +1,490 @@
+{
+ "mq01": {
+  "title": "정전 사흘째 밤",
+  "desc": "북쪽 다리 건너 반장 사무실에 가서 마 반장을 만난다.",
+  "type": "talk",
+  "target": "ma_banjang",
+  "count": 1,
+  "reward": {
+   "xp": 6,
+   "credits": 10,
+   "items": []
+  },
+  "main": true
+ },
+ "mq02": {
+  "title": "배수 펌프를 멈춰라",
+  "desc": "침수 지하철 깊은 곳 배수 펌프실. 미쳐 돌아가는 펌프 관리 기계를 멈춘다.",
+  "type": "kill",
+  "target": "boss_pump_king",
+  "count": 1,
+  "reward": {
+   "xp": 36,
+   "credits": 80,
+   "items": [
+    [
+     "medkit",
+     2
+    ]
+   ]
+  },
+  "main": true
+ },
+ "s01": {
+  "title": "빨랫줄 도둑",
+  "desc": "옥 할머니네 빨래를 물어 간 쥐드론 다섯 마리를 혼내 준다.",
+  "type": "kill",
+  "target": "rat_drone",
+  "count": 5,
+  "reward": {
+   "xp": 12,
+   "credits": 20,
+   "items": [
+    [
+     "jacket",
+     1
+    ]
+   ]
+  },
+  "main": false
+ },
+ "s02": {
+  "title": "지하철에 핀 꽃",
+  "desc": "침수 지하철 동쪽 역무실에서 꽃을 찾아 단비에게 가져다준다.",
+  "type": "collect",
+  "target": "flower",
+  "count": 1,
+  "reward": {
+   "xp": 12,
+   "credits": 0,
+   "items": [
+    [
+     "pulse_pistol",
+     1
+    ],
+    [
+     "battery",
+     2
+    ]
+   ]
+  },
+  "main": false
+ },
+ "s03": {
+  "title": "끊어진 그물",
+  "desc": "지하철 물가에서 진흙게 네 마리를 잡는다.",
+  "type": "kill",
+  "target": "mud_crab",
+  "count": 4,
+  "reward": {
+   "xp": 14,
+   "credits": 30,
+   "items": [
+    [
+     "pipe_club",
+     1
+    ]
+   ]
+  },
+  "main": false
+ },
+ "mq03": {
+  "title": "물 위 시장으로",
+  "desc": "수로길을 지나 옛 마포 시장의 황 회장을 만난다.",
+  "type": "talk",
+  "target": "hwang",
+  "count": 1,
+  "reward": {
+   "xp": 18,
+   "credits": 30,
+   "items": []
+  },
+  "main": true
+ },
+ "mq04": {
+  "title": "퓨즈 세 개",
+  "desc": "온실 자물쇠를 살릴 퓨즈 세 개를 모은다. 수로길과 시장 구석을 뒤져 보자.",
+  "type": "collect",
+  "target": "fuse",
+  "count": 3,
+  "reward": {
+   "xp": 36,
+   "credits": 60,
+   "items": []
+  },
+  "main": true
+ },
+ "mq05": {
+  "title": "온실의 어머니 덩굴",
+  "desc": "온실을 집어삼킨 덩굴 관리 체계를 끊는다.",
+  "type": "kill",
+  "target": "boss_mother_vine",
+  "count": 1,
+  "reward": {
+   "xp": 78,
+   "credits": 150,
+   "items": [
+    [
+     "stim",
+     2
+    ]
+   ]
+  },
+  "main": true
+ },
+ "s04": {
+  "title": "고명 없는 국수",
+  "desc": "박 사장에게 씨앗 세 봉지를 가져다준다.",
+  "type": "collect",
+  "target": "seed",
+  "count": 3,
+  "reward": {
+   "xp": 24,
+   "credits": 60,
+   "items": [
+    [
+     "noodle",
+     3
+    ]
+   ]
+  },
+  "main": false
+ },
+ "s05": {
+  "title": "수로길의 휘파람",
+  "desc": "수로길 약탈꾼 여섯 명을 쫓아낸다.",
+  "type": "kill",
+  "target": "raider",
+  "count": 6,
+  "reward": {
+   "xp": 27,
+   "credits": 80,
+   "items": [
+    [
+     "armor_light",
+     1
+    ]
+   ]
+  },
+  "main": false
+ },
+ "s06": {
+  "title": "누나의 편지",
+  "desc": "온실 서쪽 실험실에서 민재 누나의 편지를 찾아온다.",
+  "type": "collect",
+  "target": "letter",
+  "count": 1,
+  "reward": {
+   "xp": 27,
+   "credits": 40,
+   "items": [
+    [
+     "pulse_rifle",
+     1
+    ],
+    [
+     "battery",
+     3
+    ]
+   ]
+  },
+  "main": false
+ },
+ "s07": {
+  "title": "지붕 위 박쥐",
+  "desc": "온실의 포자 박쥐 다섯 마리를 처리한다.",
+  "type": "kill",
+  "target": "spore_bat",
+  "count": 5,
+  "reward": {
+   "xp": 27,
+   "credits": 60,
+   "items": [
+    [
+     "stim",
+     3
+    ]
+   ]
+  },
+  "main": false
+ },
+ "mq06": {
+  "title": "모래섬 캠프",
+  "desc": "옛 마포 시장 서쪽 길로 남쪽 매립지 캠프에 가서 곽 대장을 만난다.",
+  "type": "talk",
+  "target": "gwak",
+  "count": 1,
+  "reward": {
+   "xp": 30,
+   "credits": 50,
+   "items": []
+  },
+  "main": true
+ },
+ "mq07": {
+  "title": "길목 정리",
+  "desc": "매립지 길목을 차지한 모래 약탈자 여섯을 몰아낸다.",
+  "type": "kill",
+  "target": "dune_scav",
+  "count": 6,
+  "reward": {
+   "xp": 60,
+   "credits": 100,
+   "items": []
+  },
+  "main": true
+ },
+ "mq08": {
+  "title": "모래 거인",
+  "desc": "매립지 구덩이 아래, 쓰레기를 뭉쳐 몸을 만든 굴착 기계를 쓰러뜨린다.",
+  "type": "kill",
+  "target": "boss_sand_titan",
+  "count": 1,
+  "reward": {
+   "xp": 126,
+   "credits": 220,
+   "items": [
+    [
+     "stim",
+     3
+    ]
+   ]
+  },
+  "main": true
+ },
+ "s08": {
+  "title": "고철 여덟 덩이",
+  "desc": "탁 영감에게 고철 여덟 덩이를 가져다준다.",
+  "type": "collect",
+  "target": "scrap",
+  "count": 8,
+  "reward": {
+   "xp": 48,
+   "credits": 40,
+   "items": [
+    [
+     "blade",
+     1
+    ]
+   ]
+  },
+  "main": false
+ },
+ "s09": {
+  "title": "녹슨 이빨",
+  "desc": "캠프 아이들을 문 모래벌레 네 마리를 처리한다.",
+  "type": "kill",
+  "target": "sand_worm",
+  "count": 4,
+  "reward": {
+   "xp": 51,
+   "credits": 150,
+   "items": [
+    [
+     "medkit",
+     5
+    ]
+   ]
+  },
+  "main": false
+ },
+ "s10": {
+  "title": "복순호 되찾기",
+  "desc": "매립지의 약탈자 두목을 쓰러뜨린다.",
+  "type": "kill",
+  "target": "raider_chief",
+  "count": 1,
+  "reward": {
+   "xp": 60,
+   "credits": 120,
+   "items": [
+    [
+     "armor_heavy",
+     1
+    ]
+   ]
+  },
+  "main": false
+ },
+ "mq09": {
+  "title": "얼어붙은 정문",
+  "desc": "냉동 보관소 정문 문지기 도 씨를 만난다.",
+  "type": "talk",
+  "target": "gatekeeper_do",
+  "count": 1,
+  "reward": {
+   "xp": 45,
+   "credits": 60,
+   "items": []
+  },
+  "main": true
+ },
+ "mq10": {
+  "title": "코드 조각",
+  "desc": "보관소 내부에 흩어진 봉인 코드 조각 세 개를 모은다.",
+  "type": "collect",
+  "target": "data_shard",
+  "count": 3,
+  "reward": {
+   "xp": 96,
+   "credits": 150,
+   "items": []
+  },
+  "main": true
+ },
+ "mq11": {
+  "title": "냉각 관리자",
+  "desc": "보관소 심장부에서 폭주하는 냉각 관리 기계를 멈춘다.",
+  "type": "kill",
+  "target": "boss_frost_warden",
+  "count": 1,
+  "reward": {
+   "xp": 195,
+   "credits": 300,
+   "items": [
+    [
+     "stim",
+     3
+    ],
+    [
+     "big_battery",
+     2
+    ]
+   ]
+  },
+  "main": true
+ },
+ "s11": {
+  "title": "푸른 결정체",
+  "desc": "냉동 보관소의 결정체 세 개를 석 영감에게 가져다준다.",
+  "type": "collect",
+  "target": "crystal",
+  "count": 3,
+  "reward": {
+   "xp": 90,
+   "credits": 100,
+   "items": [
+    [
+     "plasma_katana",
+     1
+    ]
+   ]
+  },
+  "main": false
+ },
+ "s12": {
+  "title": "동료를 쉬게",
+  "desc": "보관소의 서리 드론 여섯 대를 멈춘다.",
+  "type": "kill",
+  "target": "frost_drone",
+  "count": 6,
+  "reward": {
+   "xp": 90,
+   "credits": 120,
+   "items": [
+    [
+     "big_battery",
+     3
+    ]
+   ]
+  },
+  "main": false
+ },
+ "mq12": {
+  "title": "탑을 지은 사람",
+  "desc": "기상탑 앞 광장에서 윤 박사를 만난다.",
+  "type": "talk",
+  "target": "dr_yun",
+  "count": 1,
+  "reward": {
+   "xp": 75,
+   "credits": 100,
+   "items": []
+  },
+  "main": true
+ },
+ "mq13": {
+  "title": "제어 칩 네 개",
+  "desc": "기상탑 하층 배전 계통을 살릴 제어 칩 네 개를 모아 관리 로봇 7호에게 건넨다.",
+  "type": "collect",
+  "target": "chip",
+  "count": 4,
+  "reward": {
+   "xp": 150,
+   "credits": 200,
+   "items": []
+  },
+  "main": true
+ },
+ "s13": {
+  "title": "전하 덩어리 측정",
+  "desc": "기상탑의 폭풍 정령 여섯을 흩어 측정값을 얻는다.",
+  "type": "kill",
+  "target": "storm_wisp",
+  "count": 6,
+  "reward": {
+   "xp": 126,
+   "credits": 180,
+   "items": [
+    [
+     "rail_gun",
+     1
+    ],
+    [
+     "big_battery",
+     2
+    ]
+   ]
+  },
+  "main": false
+ },
+ "s14": {
+  "title": "경비대의 마지막 임무",
+  "desc": "기상탑의 개조 경비 기계 두 대를 멈춘다.",
+  "type": "kill",
+  "target": "elite_mech",
+  "count": 2,
+  "reward": {
+   "xp": 135,
+   "credits": 200,
+   "items": [
+    [
+     "exo_suit",
+     1
+    ]
+   ]
+  },
+  "main": false
+ },
+ "s15": {
+  "title": "떡 심부름",
+  "desc": "보리의 떡을 도원 스님에게 전한다.",
+  "type": "talk",
+  "target": "monk_dowon",
+  "count": 1,
+  "reward": {
+   "xp": 36,
+   "credits": 80,
+   "items": [
+    [
+     "stim",
+     2
+    ]
+   ]
+  },
+  "main": false
+ },
+ "mq14": {
+  "title": "폭풍 핵",
+  "desc": "기상탑 꼭대기의 폭풍 핵을 멈춘다.",
+  "type": "kill",
+  "target": "boss_storm_core",
+  "count": 1,
+  "reward": {
+   "xp": 0,
+   "credits": 0,
+   "items": []
+  },
+  "main": true
+ }
+}

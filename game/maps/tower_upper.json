@@ -1,0 +1,145 @@
+{
+ "id": "tower_upper",
+ "name": "기상탑 상층",
+ "music": "dungeon",
+ "dark": true,
+ "rows": [
+  "XXXXXXXXXXXXXXXXXXXXXXoXXXXXXXXXXXXXXXXXXXXX",
+  "XXXXXXXXXXXXXXXXXXXXXXoXXXXXXXXXXXXXXXXXXXXX",
+  "XXXXXXXXXXXXXXXXXXXXXXoXXXXXXXXXXXXXXXXXXXXX",
+  "XXX,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,XXX",
+  "XXX,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,XXX",
+  "XXX,,XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX,,XXX",
+  "XXX,,XooooXXXXXXXXXXXXXXXXXXXXXXXXooooX,,XXX",
+  "XXX,,XooooXXXXXXXXXXXXXXXXXXXXXXXXooooX,,XXX",
+  "XXX,,,oooohhhhhhhhhhhhhhhhhhhhhhhhoooo,,,XXX",
+  "XXX,,XoooohhhhhhhhhhhhhhhhhhhhhhhhooooX,,XXX",
+  "XXX,,XoooohhhSShhhhhhhhhhhhhhSShhhooooX,,XXX",
+  "XXX,,XXXXXhhhSShhhhhhhhhhhhhhSShhhXXXXX,,XXX",
+  "XXX,,XXXXXhhhhhhhhhhhhhhhhhhhhhhhhXXXXX,,XXX",
+  "XXX,,XXXXXhhhhhhhhhhhhhhhhhhhhhhhhXXXXX,,XXX",
+  "XXX,,XXXXXhhhhhhhhhhhhhhhhhhhhhhhhXXXXX,,XXX",
+  "XXX,,XXXXXhhhhhhhhhhhhhhhhhhhhhhhhXXXXX,,XXX",
+  "XXX,,XXXXXXXXXXXXXXXhhXXXXXXXXXXXXXXXXX,,XXX",
+  "XXX,,XXXXXXXXXXXXXXXhhXXXXXXXXXXXXXXXXX,,XXX",
+  "XXX,,XXXXXXXXXXXXXXXhhXXXXXXXXXXXXXXXXX,,XXX",
+  "XXX,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,XXX",
+  "XXX,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,XXX",
+  "XXXXXXXXXXXXXXXXXXXXXXoXXXXXXXXXXXXXXXXXXXXX",
+  "XXXXXXXXXXXXXXXXXXoooooooooXXXXXXXXXXXXXXXXX",
+  "XXXXXXXXXXXXXXXXXXoooooooooXXXXXXXXXXXXXXXXX",
+  "XXXXXXXXXXXXXXXXXXoooooooooXXXXXXXXXXXXXXXXX",
+  "XXXXXXXXXXXXXXXXXXoooooooooXXXXXXXXXXXXXXXXX",
+  "XXXXXXXXXXXXXXXXXXoooooooooXXXXXXXXXXXXXXXXX",
+  "XXXXXXXXXXXXXXXXXXXXXXoXXXXXXXXXXXXXXXXXXXXX"
+ ],
+ "player_start": [
+  22,
+  26
+ ],
+ "npcs": [],
+ "enemies": [
+  {
+   "type": "storm_wisp",
+   "x": 4,
+   "y": 12
+  },
+  {
+   "type": "storm_wisp",
+   "x": 30,
+   "y": 4
+  },
+  {
+   "type": "storm_wisp",
+   "x": 40,
+   "y": 12
+  },
+  {
+   "type": "storm_wisp",
+   "x": 16,
+   "y": 13
+  },
+  {
+   "type": "elite_mech",
+   "x": 22,
+   "y": 10
+  },
+  {
+   "type": "elite_mech",
+   "x": 10,
+   "y": 19
+  },
+  {
+   "type": "frost_drone",
+   "x": 30,
+   "y": 19
+  },
+  {
+   "type": "frost_drone",
+   "x": 14,
+   "y": 4
+  },
+  {
+   "type": "security_mech",
+   "x": 4,
+   "y": 5
+  },
+  {
+   "type": "security_mech",
+   "x": 39,
+   "y": 17
+  },
+  {
+   "type": "security_mech",
+   "x": 28,
+   "y": 13
+  }
+ ],
+ "exits": [
+  {
+   "x": 22,
+   "y": 27,
+   "to": "tower_lower",
+   "tx": 24,
+   "ty": 1
+  },
+  {
+   "x": 22,
+   "y": 0,
+   "to": "tower_top",
+   "tx": 18,
+   "ty": 22
+  }
+ ],
+ "chests": [
+  {
+   "id": "upper_c1",
+   "x": 35,
+   "y": 7,
+   "item": "big_battery",
+   "n": 2
+  },
+  {
+   "id": "upper_c2",
+   "x": 7,
+   "y": 7,
+   "item": "stim",
+   "n": 3
+  },
+  {
+   "id": "upper_c3",
+   "x": 32,
+   "y": 14,
+   "item": "exo_suit",
+   "n": 1
+  }
+ ],
+ "signs": [
+  {
+   "x": 23,
+   "y": 24,
+   "text": "상층. 바람 소리가 벽 안에서 난다."
+  }
+ ],
+ "triggers": []
+}

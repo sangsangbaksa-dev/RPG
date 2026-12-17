@@ -1,0 +1,147 @@
+{
+ "id": "greenhouse",
+ "name": "바이오 온실 B동",
+ "music": "dungeon",
+ "dark": false,
+ "rows": [
+  "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL",
+  "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL",
+  "LLllllllLLggggggggttgggggLLLLLLggggggggggggggL",
+  "LLllllllLLgggtgtgggggggggLLLLLLgggggggggggtggL",
+  "LLllllllLLgggggggggggggggLLLLLLggggggtgtggtggL",
+  "LLllllllllgggggggggggggggLLLLLLggggggggggggggL",
+  "LLllllllLLgggggggggggggtgLLLLLLgggggggggtggggL",
+  "LLllllllLLgggggggggggggggLLLLLLgggggggggggggtL",
+  "LLllllllLLgttggtggtggggggLLLLLLtgggggttggggggL",
+  "LLLLLLLLLLggggtggggggggggLLLLLLGGGGGGGgggggggL",
+  "LLLLLLLLLLggtgtgggtgggggtLLLLLLgggtgggggggtggL",
+  "LLLLLLLLLLgggggggggggggggLLLLLLggtggtggggggggL",
+  "LllllllllLgggggggggggggggLLLLLLggggggggggggggL",
+  "LllllllllLLLLLllLLLLLLLLLLLLLLLggggggtgggggggL",
+  "LlllllllllllyllllllllllllllllllgggggggggggtggL",
+  "lllllllllllllllllyllllllllllllyggggggggggggggL",
+  "LlllllllllllllllllllllllllllllltgggggggggggggL",
+  "LllylllllLLLLLllLLLLLLLLLLLLLLLggggggggggggggL",
+  "LllllllllLgggggtggggggtgtLLLLLLggggggggggggggL",
+  "LLLLLLLLLLgggggggggggggggLLLLLLggggggggggggggL",
+  "LLLLLLLLLLgggggggggggggggLLLLLLggggggggggggggL",
+  "LLLLLLLLLLgggggggggttggtgLLLLLLGGGGGGGgggtgggL",
+  "LLLLLLLLLLgggggggtgggggggLLLLLLggggggggggggggL",
+  "LLLLLLLLLLggggggggggtggtgLLLLLLgggggggggtggggL",
+  "LLLLLLLLLLgggggggggggggggLLLLLLgggggggggggggtL",
+  "LLLLLLLLLLggggggtgggtggggLLLLLLgggggggggtggggL",
+  "LLLLLLLLLLgggggggggggggggLLLLLLggggggggggggggL",
+  "LLLLLLLLLLggggggggtttggggLLLLLLggggggggggggggL",
+  "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL",
+  "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+ ],
+ "player_start": [
+  1,
+  15
+ ],
+ "npcs": [],
+ "enemies": [
+  {
+   "type": "bio_slime",
+   "x": 12,
+   "y": 5
+  },
+  {
+   "type": "bio_slime",
+   "x": 18,
+   "y": 24
+  },
+  {
+   "type": "bio_slime",
+   "x": 26,
+   "y": 15
+  },
+  {
+   "type": "vine_beast",
+   "x": 20,
+   "y": 8
+  },
+  {
+   "type": "vine_beast",
+   "x": 12,
+   "y": 21
+  },
+  {
+   "type": "vine_beast",
+   "x": 34,
+   "y": 24
+  },
+  {
+   "type": "spore_bat",
+   "x": 16,
+   "y": 10
+  },
+  {
+   "type": "spore_bat",
+   "x": 22,
+   "y": 25
+  },
+  {
+   "type": "spore_bat",
+   "x": 34,
+   "y": 6
+  },
+  {
+   "type": "spore_bat",
+   "x": 42,
+   "y": 25
+  },
+  {
+   "type": "boss_mother_vine",
+   "x": 40,
+   "y": 15
+  }
+ ],
+ "exits": [
+  {
+   "x": 0,
+   "y": 15,
+   "to": "mapo_market",
+   "tx": 42,
+   "ty": 8
+  }
+ ],
+ "chests": [
+  {
+   "id": "green_c1",
+   "x": 3,
+   "y": 3,
+   "item": "letter",
+   "n": 1
+  },
+  {
+   "id": "green_c2",
+   "x": 23,
+   "y": 3,
+   "item": "seed",
+   "n": 1
+  },
+  {
+   "id": "green_c3",
+   "x": 11,
+   "y": 26,
+   "item": "seed",
+   "n": 1
+  },
+  {
+   "id": "green_c4",
+   "x": 6,
+   "y": 7,
+   "item": "medkit",
+   "n": 2
+  }
+ ],
+ "signs": [
+  {
+   "x": 2,
+   "y": 13,
+   "text": "서울 시민 식량 온실 B동. 2094년부터 자동 관리."
+  }
+ ],
+ "triggers": []
+}

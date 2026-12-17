@@ -1,0 +1,88 @@
+{
+ "id": "tower_top",
+ "name": "기상탑 꼭대기",
+ "music": "final",
+ "dark": false,
+ "rows": [
+  "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+  "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+  "XXXooooooooooooooooooooooooooooooXXX",
+  "XXXooooooooooooooooooooooooooooooXXX",
+  "XXXooooooooooooooooooooooooooooooXXX",
+  "XXXooooXXooooooooooooooooooXXooooXXX",
+  "XXXooooXXooooooooooooooooooXXooooXXX",
+  "XXXoooooooooohhhhhhhhhhooooooooooXXX",
+  "XXXoooooooooohhhhhhhhhhooooooooooXXX",
+  "XXXoooooooooohhhhhhhhhhooooooooooXXX",
+  "XXXoooooooooohhhhhhhhhhooooooooooXXX",
+  "XXXoooooooooohhhhhhhhhhooooooooooXXX",
+  "XXXoooooooooohhhhhhhhhhooooooooooXXX",
+  "XXXooooooooooooooooooooooooooooooXXX",
+  "XXXooooXXooooooooooooooooooXXooooXXX",
+  "XXXooooXXooooooooooooooooooXXooooXXX",
+  "XXXooooooooooooooooooooooooooooooXXX",
+  "XXXooooooooooooooooooooooooooooooXXX",
+  "XXXooooooooooooooooooooooooooooooXXX",
+  "XXXXXXXXXXXXXXoooooooooXXXXXXXXXXXXX",
+  "XXXXXXXXXXXXXXoooooooooXXXXXXXXXXXXX",
+  "XXXXXXXXXXXXXXoooooooooXXXXXXXXXXXXX",
+  "XXXXXXXXXXXXXXoooooooooXXXXXXXXXXXXX",
+  "XXXXXXXXXXXXXXXXXXoXXXXXXXXXXXXXXXXX"
+ ],
+ "player_start": [
+  18,
+  22
+ ],
+ "npcs": [
+  {
+   "id": "kkori",
+   "name": "꼬리",
+   "sprite": "npc_robot",
+   "x": 16,
+   "y": 20,
+   "dialog": [
+    {
+     "if": {
+      "flag": "core_down"
+     },
+     "id": "ending_1"
+    },
+    {
+     "id": "kkori_warn"
+    }
+   ],
+   "wander": false
+  }
+ ],
+ "enemies": [
+  {
+   "type": "boss_storm_core",
+   "x": 18,
+   "y": 8
+  }
+ ],
+ "exits": [
+  {
+   "x": 18,
+   "y": 23,
+   "to": "tower_upper",
+   "tx": 22,
+   "ty": 1
+  }
+ ],
+ "chests": [],
+ "signs": [],
+ "triggers": [
+  {
+   "x": 3,
+   "y": 2,
+   "w": 30,
+   "h": 17,
+   "once": true,
+   "dialog": "ending_1",
+   "if": {
+    "flag": "core_down"
+   }
+  }
+ ]
+}

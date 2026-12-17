@@ -1,0 +1,64 @@
+{
+ "id": "cryo_core",
+ "name": "냉각 심장부",
+ "music": "boss",
+ "dark": true,
+ "rows": [
+  "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL",
+  "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL",
+  "LLLLLLffffffffffffffffffffffffffLL",
+  "LLLLLLffffffffffffffffffffffffffLL",
+  "LLLLLLffffffffffffffffffffffffffLL",
+  "LLLLLLffffQQffffffffffffffQQffffLL",
+  "LLLLLLffffQQffffffffffffffQQffffLL",
+  "LLLLLLffffffffffffffffffffffffffLL",
+  "LLLLLLffffffffffffffffffffffffffLL",
+  "L,,,,,ffffffffffffffffffffffffffLL",
+  "L,,,,,ffffffffffffffffffffffffffLL",
+  ",,,,,,ffffffffffffffffffffffffffLL",
+  "L,,,,,ffffffffffffffffffffffffffLL",
+  "L,,,,,ffffffffffffffffffffffffffLL",
+  "LLLLLLffffffffffffffffffffffffffLL",
+  "LLLLLLffffQQffffffffffffffQQffffLL",
+  "LLLLLLffffQQffffffffffffffQQffffLL",
+  "LLLLLLffffffffffffffffffffffffffLL",
+  "LLLLLLffffffffffffffffffffffffffLL",
+  "LLLLLLffffffffffffffffffffffffffLL",
+  "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL",
+  "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+ ],
+ "player_start": [
+  1,
+  11
+ ],
+ "npcs": [],
+ "enemies": [
+  {
+   "type": "sentry_turret",
+   "x": 30,
+   "y": 3
+  },
+  {
+   "type": "sentry_turret",
+   "x": 30,
+   "y": 18
+  },
+  {
+   "type": "boss_frost_warden",
+   "x": 24,
+   "y": 11
+  }
+ ],
+ "exits": [
+  {
+   "x": 0,
+   "y": 11,
+   "to": "cryo_vault",
+   "tx": 48,
+   "ty": 8
+  }
+ ],
+ "chests": [],
+ "signs": [],
+ "triggers": []
+}

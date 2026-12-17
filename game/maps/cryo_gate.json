@@ -1,0 +1,220 @@
+{
+ "id": "cryo_gate",
+ "name": "냉동 보관소 정문",
+ "music": "town",
+ "dark": false,
+ "rows": [
+  "LLLLLLLLLLLLLLLLLLLDLLLLLLLLLLLLLLLLLL",
+  "LLLLLLLLLLLLLLLLLLLfLLLLLLLLLLLLLLLLLL",
+  "LLffffffffffffffffffffffffffffffffffLL",
+  "LLffQQQQQfffffffffffffffffffQQQQQxffLL",
+  "LLffffffffffffffffffffffffffffffffffLL",
+  "LLffffffffffffffffffffffffffffffffffLL",
+  "LLffffffffffffTfffffffffTfffffffffffLL",
+  "LLffffffffffffffffffffffffffffffffffLL",
+  "LLffffffffffffffffffffffffffffffffffLL",
+  "LLffffffffffffffffffffffffffffffffffLL",
+  "LLffffffffffffffffffffffffffffffffffLL",
+  "LLffffffffffffffffffffffffffffffffffLL",
+  "ffffffffffffffffffffffffffffffffffffff",
+  "LLffffffffffffffffffffffffffffffffffLL",
+  "LLfxffffffffffffffffffffffffffffffffLL",
+  "LLffffffffffffffffffffffffffffffffffLL",
+  "LLfffffffffffffffffffffffffffffffxffLL",
+  "LLfffffffffffffffxffffffffffffffffffLL",
+  "LLfffffffffffffffxffffffffffffffffffLL",
+  "LLffffffffffffffffffffffffffffffffffLL",
+  "LLffffffffffffffffffffffffffffffffffLL",
+  "LLffffffffffffffffffffffffffffffffffLL",
+  "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL",
+  "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+ ],
+ "player_start": [
+  36,
+  12
+ ],
+ "npcs": [
+  {
+   "id": "gatekeeper_do",
+   "name": "도 씨",
+   "sprite": "npc_guard",
+   "x": 19,
+   "y": 4,
+   "dialog": [
+    {
+     "if": {
+      "quest_done": "mq11"
+     },
+     "id": "do_after"
+    },
+    {
+     "if": {
+      "quest_ready": "mq11"
+     },
+     "id": "do_warden_report"
+    },
+    {
+     "if": {
+      "quest_active": "mq11"
+     },
+     "id": "do_warden_wait"
+    },
+    {
+     "if": {
+      "quest_ready": "mq10"
+     },
+     "id": "do_shard_report"
+    },
+    {
+     "if": {
+      "quest_active": "mq10"
+     },
+     "id": "do_shard_wait"
+    },
+    {
+     "if": {
+      "quest_active": "mq09"
+     },
+     "id": "do_meet"
+    },
+    {
+     "id": "do_default"
+    }
+   ],
+   "wander": false
+  },
+  {
+   "id": "seok",
+   "name": "석 영감",
+   "sprite": "npc_old_man",
+   "x": 8,
+   "y": 16,
+   "dialog": [
+    {
+     "if": {
+      "quest_done": "s11"
+     },
+     "id": "s11_done"
+    },
+    {
+     "if": {
+      "quest_ready": "s11"
+     },
+     "id": "s11_ready"
+    },
+    {
+     "if": {
+      "quest_active": "s11"
+     },
+     "id": "s11_active"
+    },
+    {
+     "id": "s11_offer"
+    }
+   ],
+   "wander": false
+  },
+  {
+   "id": "fridge",
+   "name": "냉장고",
+   "sprite": "npc_robot",
+   "x": 28,
+   "y": 16,
+   "dialog": [
+    {
+     "if": {
+      "quest_done": "s12"
+     },
+     "id": "s12_done"
+    },
+    {
+     "if": {
+      "quest_ready": "s12"
+     },
+     "id": "s12_ready"
+    },
+    {
+     "if": {
+      "quest_active": "s12"
+     },
+     "id": "s12_active"
+    },
+    {
+     "id": "s12_offer"
+    }
+   ],
+   "wander": true
+  },
+  {
+   "id": "nurse_im",
+   "name": "임 간호사",
+   "sprite": "npc_woman",
+   "x": 12,
+   "y": 8,
+   "dialog": [
+    {
+     "id": "im_heal"
+    }
+   ],
+   "wander": false
+  },
+  {
+   "id": "cryo_merchant",
+   "name": "얼음장수 백 씨",
+   "sprite": "npc_merchant",
+   "x": 26,
+   "y": 8,
+   "dialog": [
+    {
+     "id": "cryo_shop_talk"
+    }
+   ],
+   "wander": false
+  }
+ ],
+ "enemies": [],
+ "exits": [
+  {
+   "x": 37,
+   "y": 12,
+   "to": "landfill_camp",
+   "tx": 1,
+   "ty": 12
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "to": "cryo_vault",
+   "requires_flag": "cryo_talked",
+   "locked_text": "두꺼운 철문. 문지기 도 씨가 손을 내젓는다.",
+   "tx": 19,
+   "ty": 30
+  },
+  {
+   "x": 0,
+   "y": 12,
+   "to": "tower_base",
+   "requires_flag": "warden_down",
+   "locked_text": "기상탑 가는 통로. 보관소 안 냉각이 멈추기 전엔 결빙으로 막혀 있다.",
+   "tx": 40,
+   "ty": 14
+  }
+ ],
+ "chests": [
+  {
+   "id": "gate_c1",
+   "x": 34,
+   "y": 20,
+   "item": "battery",
+   "n": 3
+  }
+ ],
+ "signs": [
+  {
+   "x": 20,
+   "y": 10,
+   "text": "국가 종자·유전자 냉동 보관소. 영하 18도 유지 중(이었음)."
+  }
+ ],
+ "triggers": []
+}

@@ -1,0 +1,165 @@
+{
+ "id": "cryo_vault",
+ "name": "냉동 보관소 내부",
+ "music": "dungeon",
+ "dark": true,
+ "rows": [
+  "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL",
+  "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL",
+  "LLfffffffffffffffffffQfffffffffLLLLLLLLLLLLLLLLLLL",
+  "LLfffQfQfffffffffffffffffffffffLLLLLLLLLLLLLLLLLLL",
+  "LLffffffQfffffQffffffffffffffffLLLLLLLLLLLLLLLLLLL",
+  "LLfffffffffffffffffffffffffffffLLLLLLLLLLLLLLLLLLL",
+  "LLfffffQffffffffQffffffffffffff,,,,,,,,,,,,,,,,,,L",
+  "LLffQffffffffffffffffffffffffff,,,,,,,,,,,,,,,,,,L",
+  "LLQfQffffffffffffffffffffffffff,,,,,,,,,,,,,,,,,,,",
+  "LLLLLfLLLLLLLLLLLL,,,LLLLLLLLLLLLLLLLLLL,,LLLLLLLL",
+  "LLLLLfLLLLLLLLLLLL,,,LLLLLLLLLLLLLLLLLLL,,LLLLLLLL",
+  "LLfffffffLLLLLLLLL,,,LLLLLLLLLLLLLLLLLLL,,LLLLLLLL",
+  "LLfffffffLLLLLLLLL,,,LLLLLfffffffffffffffffffffLLL",
+  "LLfffffffLLLLLLLLL,,,LLLLLffffffffffffffQffffffLLL",
+  "LLfffffffLLLLLLLLL,,,LLLLLfffffffffQQffffffffffLLL",
+  "LLfffffffLLLLLLLLL,,,LLLLLffffffffQffffffffffffLLL",
+  "LLLLLLLLLLLLLLLLLL,,,,,,,,fffffffffffffffffffffLLL",
+  "LLLLLLLLLLLLLLLLLL,,,,,,,,fQfffQfffffffffffffffLLL",
+  "LLSffffffffffLLLLL,,,LLLLLfffffffffffffffffffffLLL",
+  "LLfffffffffffLLLLL,,,LLLLLffffffQfffffffffffQffLLL",
+  "LLfffffffffffLLLLL,,,LLLLLfffffffffffffffffffffLLL",
+  "LLfffffffffffLLLLL,,,LLLLLfffffffffffffffffffffLLL",
+  "LLfffffffffffLLLLL,,,LLLLLfffffffQffffffffQffffLLL",
+  "LLfffffffffffLLLLL,,,LLLLLLLLLLLLLLLLLLLLLLLLLLLLL",
+  "LLfffSfffffffLfffffffffffLLLLLLLLLLLLLLLLLLLLLLLLL",
+  "LLffffffSffffLfffffffffffLLLLLLLLLLLLLLLLLLLLLLLLL",
+  "LLfffffffffffffffffffffffLLLLLLLLLLLLLLLLLLLLLLLLL",
+  "LLffffffffSffffffffffffffLLLLLLLLLLLLLLLLLLLLLLLLL",
+  "LLfffffffffffLfffffffffffLLLLLLLLLLLLLLLLLLLLLLLLL",
+  "LLfffffffffffLfffffffffffLLLLLLLLLLLLLLLLLLLLLLLLL",
+  "LLLLLLLLLLLLLLfffffffffffLLLLLLLLLLLLLLLLLLLLLLLLL",
+  "LLLLLLLLLLLLLLLLLLLfLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+ ],
+ "player_start": [
+  19,
+  30
+ ],
+ "npcs": [],
+ "enemies": [
+  {
+   "type": "cryo_ghoul",
+   "x": 8,
+   "y": 22
+  },
+  {
+   "type": "cryo_ghoul",
+   "x": 23,
+   "y": 29
+  },
+  {
+   "type": "cryo_ghoul",
+   "x": 10,
+   "y": 4
+  },
+  {
+   "type": "cryo_ghoul",
+   "x": 36,
+   "y": 17
+  },
+  {
+   "type": "frost_drone",
+   "x": 24,
+   "y": 5
+  },
+  {
+   "type": "frost_drone",
+   "x": 44,
+   "y": 14
+  },
+  {
+   "type": "frost_drone",
+   "x": 30,
+   "y": 20
+  },
+  {
+   "type": "frost_drone",
+   "x": 6,
+   "y": 26
+  },
+  {
+   "type": "sentry_turret",
+   "x": 19,
+   "y": 10
+  },
+  {
+   "type": "sentry_turret",
+   "x": 44,
+   "y": 7
+  },
+  {
+   "type": "sentry_turret",
+   "x": 33,
+   "y": 13
+  }
+ ],
+ "exits": [
+  {
+   "x": 19,
+   "y": 31,
+   "to": "cryo_gate",
+   "tx": 19,
+   "ty": 1
+  },
+  {
+   "x": 49,
+   "y": 8,
+   "to": "cryo_core",
+   "requires_flag": "cryo_pass",
+   "locked_text": "봉인 격벽. 코드 조각을 맞춰야 열린다.",
+   "tx": 1,
+   "ty": 11
+  }
+ ],
+ "chests": [
+  {
+   "id": "vault_c1",
+   "x": 3,
+   "y": 12,
+   "item": "data_shard",
+   "n": 1
+  },
+  {
+   "id": "vault_c2",
+   "x": 45,
+   "y": 21,
+   "item": "data_shard",
+   "n": 1
+  },
+  {
+   "id": "vault_c3",
+   "x": 3,
+   "y": 28,
+   "item": "data_shard",
+   "n": 1
+  },
+  {
+   "id": "vault_c4",
+   "x": 29,
+   "y": 3,
+   "item": "crystal",
+   "n": 1
+  },
+  {
+   "id": "vault_c5",
+   "x": 27,
+   "y": 21,
+   "item": "armor_heavy",
+   "n": 1
+  }
+ ],
+ "signs": [
+  {
+   "x": 16,
+   "y": 25,
+   "text": "B3 보관실. 벼 품종 4,112종. 하나라도 녹으면 끝."
+  }
+ ],
+ "triggers": []
+}

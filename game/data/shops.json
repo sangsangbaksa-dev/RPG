@@ -1,0 +1,47 @@
+{
+ "mulbit_shop": {
+  "name": "순덕이네 구멍가게",
+  "sells": [
+   "ration",
+   "medkit",
+   "battery",
+   "pipe_club",
+   "jacket",
+   "pulse_pistol"
+  ]
+ },
+ "mapo_shop": {
+  "name": "고 씨네 잡화",
+  "sells": [
+   "ration",
+   "medkit",
+   "stim",
+   "battery",
+   "noodle",
+   "blade",
+   "armor_light",
+   "pulse_rifle"
+  ]
+ },
+ "camp_shop": {
+  "name": "모래섬 공동 창고",
+  "sells": [
+   "medkit",
+   "stim",
+   "battery",
+   "big_battery",
+   "armor_heavy",
+   "plasma_katana"
+  ]
+ },
+ "tower_shop": {
+  "name": "경비대 보급 창고",
+  "sells": [
+   "stim",
+   "big_battery",
+   "rail_gun",
+   "exo_suit",
+   "storm_cleaver"
+  ]
+ }
+}
