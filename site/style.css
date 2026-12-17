@@ -417,3 +417,9 @@ pre {
 .shots figure { margin: 0; }
 .shots img { width: 100%; height: auto; display: block; border: 2px solid #f29d38; }
 .shots figcaption { font-size: 14px; margin-top: 6px; color: #4fbfb0; }
+
+.play-now { margin-top: .9rem; }
+.play-now a { display: inline-block; padding: .45rem .9rem; background: #f2c14e; color: #10141c; text-decoration: none; font-weight: 700; border: 2px solid #10141c; box-shadow: 3px 3px 0 #10141c; }
+.play-now a:hover, .play-now a:focus-visible { background: #ffd970; }
+.play-now span { display: block; margin-top: .4rem; font-size: .85em; opacity: .8; }
+.nav-play { color: #f2c14e !important; }

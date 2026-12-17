@@ -24,6 +24,9 @@ func _ready() -> void:
 	if args.has("--net-host") or args.has("--net-join"):
 		_net_test(args.has("--net-host"))
 		return
+	if args.has("--autoplay"):
+		_autoplay()
+		return
 	if args.has("--smoke"):
 		_smoke_test()
 		return
@@ -78,9 +81,10 @@ func _show_title() -> void:
 		title_items.append(["이어 하기 (둘이)", _continue.bind(2)])
 	title_items.append(["혼자 하기", _start.bind(1)])
 	title_items.append(["같은 화면에서 둘이 하기", _start.bind(2)])
-	title_items.append(["LAN 방 열기 (호스트)", _host])
-	title_items.append(["LAN 방 들어가기", _ask_ip])
-	title_items.append(["끝내기", func(): get_tree().quit()])
+	if not OS.has_feature("web"):   # 브라우저에선 ENet 소켓을 못 연다
+		title_items.append(["LAN 방 열기 (호스트)", _host])
+		title_items.append(["LAN 방 들어가기", _ask_ip])
+		title_items.append(["끝내기", func(): get_tree().quit()])
 	title_i = 0
 	_draw_title()
 
@@ -253,3 +257,150 @@ func _net_test(is_host: bool) -> void:
 		await get_tree().create_timer(1.0).timeout
 		print("CLIENT map=", G.map_id, " enemies=", world.enemies.size() if world else -1, " p2pos=", world.players[1].position if world else Vector2.ZERO)
 	get_tree().quit()
+
+# 자동 플레이: 장 순서대로 지도를 돌며 적을 모두 쓰러뜨려 본다. 난이도 점검용.
+const AUTO_ROUTE := [
+	[1, ["mulbit", "subway1", "subway2"], ["mulbit_shop"]],
+	[2, ["mapo_market", "canal_road", "greenhouse"], ["mulbit_shop", "mapo_shop"]],
+	[3, ["landfill_camp", "landfill", "landfill_pit"], ["mapo_shop", "camp_shop"]],
+	[4, ["cryo_gate", "cryo_vault", "cryo_core"], ["camp_shop"]],
+	[5, ["tower_base", "tower_lower"], ["camp_shop", "tower_shop"]],
+	[6, ["tower_upper", "tower_top"], ["tower_shop"]],
+]
+
+func _autoplay() -> void:
+	G.new_game(1)
+	_make_world(false)
+	world.bot = true
+	var bonus := float(OS.get_environment("AUTO_QUEST_CREDITS")) if OS.get_environment("AUTO_QUEST_CREDITS") != "" else 0.0
+	for ch in AUTO_ROUTE:
+		G.credits += int(bonus)
+		_auto_shop(ch[2])
+		for id in ch[1]:
+			var m := DB.map(id)
+			var st: Array = m.get("player_start", [1, 1])
+			world.load_map(id, Vector2i(int(st[0]), int(st[1])))
+			var r := _auto_clear()
+			print("CH%d %-14s Lv%2d atk%3d def%3d hp%3d | %s" % [ch[0], id, G.level, G.atk(), G.defense(), G.max_hp(), r])
+	print("AUTOPLAY DONE credits=", G.credits, " level=", G.level)
+	get_tree().quit()
+
+func _auto_shop(shops: Array) -> void:
+	for kind in ["weapon", "armor", "gun"]:
+		var best := ""
+		var best_v := -1
+		for sid in shops:
+			for it in DB.shops[sid]["sells"]:
+				var d: Dictionary = DB.items[it]
+				if d["type"] != kind or int(d["price"]) > G.credits:
+					continue
+				var v := int(d["atk"]) + int(d["def"])
+				if v > best_v:
+					best_v = v; best = it
+		var cur: String = {"weapon": G.weapon, "armor": G.armor, "gun": G.gun}[kind]
+		var cur_v := 0
+		if cur != "":
+			cur_v = int(DB.items[cur]["atk"]) + int(DB.items[cur]["def"])
+		if best != "" and best_v > cur_v:
+			G.credits -= int(DB.items[best]["price"])
+			if kind == "weapon": G.weapon = best
+			elif kind == "armor": G.armor = best
+			else: G.gun = best
+
+func _auto_clear() -> String:
+	var p = world.players[0]
+	var t := 0.0
+	var wipes := 0
+	var dmg_taken := 0
+	var last_hp: int = p.hp
+	var stuck := 0.0
+	var last_pos: Vector2 = p.position
+	var start_n: int = world.enemies.size()
+	var dt := 1.0 / 60.0
+	var lowest := 1.0
+	var boss_time := 0.0
+	while t < 150.0:
+		if ui.dlg.visible: ui.dlg.visible = false
+		if ui.menu_panel.visible: ui.close_menu()
+		var alive := []
+		for e in world.enemies:
+			if e.hp > 0: alive.append(e)
+		if alive.is_empty():
+			break
+		var target = alive[0]
+		for e in alive:
+			if e.position.distance_to(p.position) < target.position.distance_to(p.position):
+				target = e
+		if target.data.get("boss", false): boss_time += dt
+		var to: Vector2 = target.position - p.position
+		var dist := to.length()
+		var mv := _auto_step(p, target)
+		if dist < 18 + target.radius():
+			mv = to.normalized() * 0.01 if dist > 0 else Vector2.ZERO
+			p.facing = to.normalized()
+		p.input["move"] = mv
+		p.input["attack"] = dist < 22 + target.radius()
+		p.input["shoot"] = G.gun != "" and dist < 110 and dist > 30 and p.energy > G.max_energy() * 0.4
+		if p.input["shoot"]:
+			p.facing = to.normalized()
+		p.input["dash"] = p.hp < G.max_hp() * 0.3 and dist < 30
+		p.input["interact"] = false
+		world._physics_process(dt)
+		if p.hp < last_hp: dmg_taken += last_hp - p.hp
+		if p.hp > last_hp and last_hp <= 0: wipes += 1
+		lowest = min(lowest, float(p.hp) / G.max_hp())
+		if p.hp <= 0 and world.players.size() == 1:
+			pass
+		last_hp = p.hp
+		stuck = stuck + dt if p.position.distance_to(last_pos) < 0.2 and dist > 30 else 0.0
+		last_pos = p.position
+		if stuck > 6.0:
+			return "STUCK t=%.0fs left=%d/%d near %s" % [t, alive.size(), start_n, str(world.to_tile(p.position))]
+		t += dt
+	var left := 0
+	for e in world.enemies:
+		if e.hp > 0: left += 1
+	return "t=%3.0fs kills=%d/%d wipes=%d dmg=%d lowest=%d%% boss=%.0fs" % [t, start_n - left, start_n, wipes, dmg_taken, int(lowest * 100), boss_time]
+
+var _auto_path := []
+var _auto_goal := Vector2i(-99, -99)
+
+func _auto_step(p, target) -> Vector2:
+	var goal: Vector2i = world.to_tile(target.position)
+	var here: Vector2i = world.to_tile(p.position)
+	if goal != _auto_goal or _auto_path.is_empty() or Engine.get_physics_frames() % 30 == 0:
+		_auto_goal = goal
+		_auto_path = _auto_bfs(here, goal)
+	while not _auto_path.is_empty() and world.tile_center(_auto_path[0]).distance_to(p.position) < 4:
+		_auto_path.pop_front()
+	if _auto_path.is_empty():
+		return (target.position - p.position).normalized()
+	return (world.tile_center(_auto_path[0]) - p.position).normalized()
+
+func _auto_bfs(a: Vector2i, b: Vector2i) -> Array:
+	var exits := {}
+	for ex in world.map.get("exits", []):
+		exits[Vector2i(int(ex["x"]), int(ex["y"]))] = true
+	var prev := {a: a}
+	var q := [a]
+	var dirs := [Vector2i(1, 0), Vector2i(-1, 0), Vector2i(0, 1), Vector2i(0, -1)]
+	while not q.is_empty():
+		var c: Vector2i = q.pop_front()
+		if c == b:
+			break
+		for d in dirs:
+			var n: Vector2i = c + d
+			if prev.has(n) or exits.has(n) or prev.size() > 4000:
+				continue
+			if n != b and world.solid_px(world.tile_center(n)):
+				continue
+			prev[n] = c
+			q.append(n)
+	if not prev.has(b):
+		return []
+	var path := []
+	var c2: Vector2i = b
+	while c2 != a:
+		path.push_front(c2)
+		c2 = prev[c2]
+	return path

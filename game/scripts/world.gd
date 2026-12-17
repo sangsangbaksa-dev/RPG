@@ -28,6 +28,8 @@ var snap_t := 0.0
 var tiles_tex: Texture2D
 var fx_tex: Texture2D
 
+var bot := false   # 자동 플레이 점검용: 입력을 밖에서 넣는다
+
 func _ready() -> void:
 	tiles_tex = DB.texture("tiles.png")
 	fx_tex = DB.texture("fx.png")
@@ -182,7 +184,8 @@ func _physics_process(delta: float) -> void:
 		_tick_fx(delta)
 		_update_camera(false)
 		return
-	_read_local_input()
+	if not bot:
+		_read_local_input()
 	if not busy:
 		_sim_players(delta)
 		_sim_enemies(delta)
