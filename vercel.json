@@ -1,0 +1,6 @@
+{
+  "trailingSlash": true,
+  "headers": [
+    { "source": "/play/game.min.js", "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600" }] }
+  ]
+}

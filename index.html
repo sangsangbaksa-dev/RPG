@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>네온 구역 47 · 브라우저 3D 슈팅</title>
+<meta name="description" content="2147년 하늘섬 광장에서 반란 보안망을 막는 1인칭 웨이브 슈팅. 설치 없이 브라우저에서, 학교 컴퓨터에서도 돌아갑니다.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="./">N47</a>
+  <nav><a href="#how">하는 법</a><a href="#spec">사양</a><a class="cta-sm" href="play/">플레이</a></nav>
+</header>
+
+<section class="hero">
+  <div class="skyline" aria-hidden="true">
+    <i style="--h:62%;--w:9%"></i><i style="--h:80%;--w:7%"></i><i style="--h:48%;--w:11%"></i><i style="--h:92%;--w:6%"></i>
+    <i style="--h:56%;--w:10%"></i><i style="--h:74%;--w:8%"></i><i style="--h:40%;--w:12%"></i><i style="--h:86%;--w:7%"></i>
+    <i style="--h:60%;--w:9%"></i><i style="--h:70%;--w:8%"></i>
+    <b class="car c1"></b><b class="car c2"></b><b class="car c3"></b>
+  </div>
+  <div class="copy">
+    <p class="kicker">2147 · 상층 도시 하늘섬</p>
+    <h1>네온 구역 47</h1>
+    <p class="lead">새벽 세 시, 광장 보안망이 시민을 적으로 찍었다. 드론, 돌격 로봇, 중장갑 메크가 사방에서 몰려온다. 엄폐물 사이를 뛰며 몇 웨이브까지 버틸 수 있을까.</p>
+    <a class="cta" href="play/">브라우저에서 바로 하기</a>
+    <p class="note">설치 없음 · 로그인 없음 · 크롬/엣지</p>
+  </div>
+</section>
+
+<section id="how" class="band">
+  <h2>들어가자마자 싸운다</h2>
+  <div class="cards">
+    <article><h3>웨이브 생존</h3><p>시작 버튼을 누르면 바로 첫 웨이브. 다섯 웨이브마다 경비 함선 아르고스가 내려온다.</p></article>
+    <article><h3>무기 셋</h3><p>무한 탄 펄스 권총으로 시작해 3웨이브에 돌격 소총, 6웨이브에 적을 꿰뚫는 레일건을 얻는다.</p></article>
+    <article><h3>연속 처치</h3><p>2.5초 안에 다음 적을 잡으면 점수가 불어난다. 머리를 맞히면 피해 1.5배.</p></article>
+    <article><h3>줍고 버티기</h3><p>쓰러진 적이 수리 키트, 탄창, 방어막을 떨군다. 최고 점수는 브라우저에 남는다.</p></article>
+  </div>
+  <table class="keys">
+    <tr><td>W A S D</td><td>이동</td><td>마우스</td><td>조준, 클릭 사격</td></tr>
+    <tr><td>Space</td><td>점프 (상자 위로)</td><td>Shift</td><td>달리기</td></tr>
+    <tr><td>R</td><td>재장전</td><td>1 2 3 · 휠</td><td>무기 바꾸기</td></tr>
+  </table>
+</section>
+
+<section id="spec" class="band alt">
+  <h2>학교 컴퓨터를 기준으로 만들었다</h2>
+  <ul class="spec">
+    <li><b>내려받는 양 약 150KB</b> (압축 기준). 그림 파일도 소리 파일도 없다. 창문 무늬와 효과음은 실행할 때 코드로 그린다.</li>
+    <li><b>그림자, 실시간 조명 없음.</b> 빌딩 수십 채를 그리기 호출 한 번에 몰아 그린다.</li>
+    <li><b>자동 화질.</b> 프레임이 밀리면 렌더 해상도를 스스로 낮춘다. 시작 화면에서 낮음으로 고정할 수도 있다.</li>
+    <li><b>내장 그래픽에서도.</b> 인텔 UHD 같은 내장 GPU를 염두에 두고 적 수를 20 안쪽으로 묶었다.</li>
+  </ul>
+  <p class="small">3D가 안 뜨면 브라우저 설정에서 "가능한 경우 그래픽 가속 사용"을 켜 주세요.</p>
+</section>
+
+<footer>
+  <a class="cta" href="play/">지금 시작</a>
+  <p>3D 엔진 <a href="https://threejs.org">three.js</a> (MIT). 나머지 모델, 텍스처, 소리는 모두 코드로 직접 만들었다.</p>
+</footer>
+</body>
+</html>

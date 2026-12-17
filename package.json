@@ -1,0 +1,10 @@
+{
+  "name": "neon-sector-47",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "sh tools/build.sh",
+    "sim": "sh tools/build.sh && node tools/sim.mjs"
+  },
+  "devDependencies": { "esbuild": "0.28.2", "three": "0.187.0" }
+}
