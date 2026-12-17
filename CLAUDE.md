@@ -14,7 +14,11 @@
 
 ## 명령
 - 실행: `godot --path game`
-- 헤드리스 점검: `godot --headless --path game --quit-after 300`
+- 처음 한 번: `godot --headless --path game --import`
+- 헤드리스 점검(모든 지도·대화 불러 보기): `godot --headless --path game -- --smoke`
+- 화면 찍기: `xvfb-run -a godot --path game --rendering-driver opengl3 -- --shot /tmp/shots`
+- 온라인 점검: `godot --headless --path game -- --net-host` 를 띄우고 다른 창에서 `-- --net-join`
+- 콘텐츠 원본은 `tools/build_content.py`, `tools/content_maps.py`. JSON 을 직접 고치면 다음 빌드 때 덮인다.
 - 데이터 검사: `python3 tools/validate_data.py`
 - 에셋 다시 만들기: `python3 tools/make_sprites.py && python3 tools/make_audio.py`
 

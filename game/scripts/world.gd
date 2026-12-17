@@ -353,6 +353,8 @@ func _nearest_player(pos: Vector2) -> Variant:
 	return best
 
 func _sim_enemies(delta: float) -> void:
+	if exit_lock > -1.2:
+		return   # 지도에 막 들어왔을 때 숨 돌릴 틈
 	for e in enemies.duplicate():
 		var d: Dictionary = e.data
 		var target = _nearest_player(e.position)
@@ -363,7 +365,7 @@ func _sim_enemies(delta: float) -> void:
 		var ai := str(d.get("ai", "melee"))
 		var spd := float(d.get("speed", 40))
 		var boss: bool = d.get("boss", false)
-		if not e.aggro and dist < (200.0 if boss else 96.0):
+		if not e.aggro and dist < (150.0 if boss else 96.0):
 			e.aggro = true
 		if not e.aggro:
 			continue

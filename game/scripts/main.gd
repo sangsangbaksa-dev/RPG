@@ -21,6 +21,9 @@ func _ready() -> void:
 	Net.failed.connect(func(t): status.text = t)
 	Net.peer_left.connect(_on_peer_left)
 	var args := OS.get_cmdline_user_args()
+	if args.has("--net-host") or args.has("--net-join"):
+		_net_test(args.has("--net-host"))
+		return
 	if args.has("--smoke"):
 		_smoke_test()
 		return
@@ -71,7 +74,8 @@ func _show_title() -> void:
 	add_child(title)
 	title_items = []
 	if G.has_save():
-		title_items.append(["이어 하기", _continue])
+		title_items.append(["이어 하기", _continue.bind(1)])
+		title_items.append(["이어 하기 (둘이)", _continue.bind(2)])
 	title_items.append(["혼자 하기", _start.bind(1)])
 	title_items.append(["같은 화면에서 둘이 하기", _start.bind(2)])
 	title_items.append(["LAN 방 열기 (호스트)", _host])
@@ -129,13 +133,11 @@ func _intro() -> Array:
 		out.append({"who": "", "text": str(l)})
 	return out
 
-func _continue() -> void:
-	var n := G.players
+func _continue(n: int) -> void:
 	if not G.load_game():
 		status.text = "저장 파일을 못 읽었다."
 		return
-	G.players = n if n > 0 else 1
-	G.players = 1
+	G.players = n
 	_make_world(false)
 	world.load_map(G.map_id, G.map_pos)
 
@@ -226,4 +228,28 @@ func _shots(dir: String) -> void:
 		get_viewport().get_texture().get_image().save_png("%s/%d_%s.png" % [dir, i, id])
 		ui.dlg.visible = false
 		i += 1
+	get_tree().quit()
+
+# 온라인 점검: 한 프로세스는 호스트, 다른 하나는 손님.
+func _net_test(is_host: bool) -> void:
+	status = Label.new()
+	if is_host:
+		G.new_game(2)
+		Net.host()
+		G.players = 2
+		_make_world(false)
+		world.load_map("subway1", Vector2i(2, 5))
+		await get_tree().create_timer(10.0).timeout
+		print("HOST peers=", multiplayer.get_peers(), " p2pos=", world.players[1].position)
+	else:
+		Net.join("127.0.0.1")
+		await get_tree().create_timer(2.0).timeout
+		var t := 0.0
+		while t < 2.5:
+			Input.action_press("p1_right")
+			await get_tree().process_frame
+			t += get_process_delta_time()
+		Input.action_release("p1_right")
+		await get_tree().create_timer(1.0).timeout
+		print("CLIENT map=", G.map_id, " enemies=", world.enemies.size() if world else -1, " p2pos=", world.players[1].position if world else Vector2.ZERO)
 	get_tree().quit()
